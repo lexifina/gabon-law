@@ -1,0 +1,6 @@
+# Journal officiel n°27 du 1975-10-01
+
+Source : https://www.journal-officiel.ga/14393-journal-officiel-n27-numero-special-/
+
+- MINISTERE DU PLAN, DU DEVELOPPEMENT ET DE L&#39;AMENAGEMENT DU TERRITOIRE — [Décret N° 2190/PR du 09/10/1975 portant ratification de l'accord de prêt n" 1084/GA du 7 février 1975 entre la République gabonaise et la B.I.R.D.](../../../decrets/1975/10/2190-pr-portant-ratification-de-l-accord-de-pret-n-1084/index.md)
+- MINISTERE DU PLAN, DU DEVELOPPEMENT ET DE L&#39;AMENAGEMENT DU TERRITOIRE — [Ordonnance N° 52/75 du 01/09/1975 portant autorisation de ratification de l'accord de prêt n°1084/GA du 7 février 1975 entre la République gabonaise et la B .I.R.D.](../../../ordonnances/1975/52-75-portant-autorisation-de-ratification-de-l-accord/index.md)
