@@ -3,3 +3,11 @@
 Source : https://www.journal-officiel.ga/14392-journal-officiel-n12-numero-special-/
 
 - MINISTERE DE L’ECONOMIE ET DES FINANCES — [Décret N° 368/PR-MINECOFIN-MFPRA du 02/05/2021 portant revalorisation des salaires des agents auxiliaires de l'Etat.](../../../decrets/2021/05/368-pr-minecofin-mfpra-portant-revalorisation-des-salaires-des-agents/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 388/PR du 17/04/1975 fixant la composition du Gouvernement,](../../../decrets/1975/04/388-pr-fixant-la-composition-du-gouvernement/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 389/PR du 17/04/1975 portant nomination de secrétaires d'Etat.](../../../decrets/1975/04/389-pr-portant-nomination-de-secretaires-d-etat/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 374/PR du 16/04/1975 nommant le Premier Ministre.](../../../decrets/1975/04/374-pr-nommant-le-premier-ministre/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 375/PR du 16/04/1975 portant nomination du Président de la Cour suprême.](../../../decrets/1975/04/375-pr-portant-nomination-du-president-de-la-cour-supreme/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 376/PR du 16/04/1975 portant nomination d'un Haut Conseiller d'Etat.](../../../decrets/1975/04/376-pr-portant-nomination-d-un-haut-conseiller-d-etat/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 377/PR du 16/04/1975 portant nomination du Président du Conseil municipal de Libreville.](../../../decrets/1975/04/377-pr-portant-nomination-du-president-du-conseil/index.md)
+- Ministère de l'Economie et des Finances — [Décret N° 369/PR-MINECOFIN-MFPRA du 16/04/1975 portant relèvement des traitements des fonctionnaires.](../../../decrets/1975/04/369-pr-minecofin-mfpra-portant-relevement-des-traitements-des/index.md)
+- Ministère de l'Economie et des Finances — [Ordonnance N° 12/75 du 04/03/1975 accordant l'aval de l'Etat à un emprunt d'un milliard de francs CFA contracté par la Compagnie forestière du Gabon auprès d'un Consortium des Banques.](../../../ordonnances/1975/12-75-accordant-l-aval-de-l-etat-a-un-emprunt-d-un/index.md)
