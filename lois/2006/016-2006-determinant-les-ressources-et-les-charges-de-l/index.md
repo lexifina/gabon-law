@@ -1,0 +1,64 @@
+# Loi N° 016/2006 du 29/12/2006 déterminant les ressources et les charges de l’Etat pour l’année 2007
+
+- Nature: Loi
+- Numéro: 016/2006
+- Date du texte: 2006-12-29
+- Autorité: Assemblée Nationale
+- Publication: Journal officiel n°12 du 2006-12-01
+- Source: https://www.journal-officiel.ga/7436-016-2006-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PARTIE I: DISPOSITIONS RELATIVES A L'EQUILIBRE FINANCIER
+- TITRE I: EVALUATION DES VOIES ET MOYENS
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- PARTIE 1 : Ressources Propres
+- Titre 1 : Ressources courantes
+- TITRE 2 : Ressources exceptionnelles
+- PARTIE 2 : RESSOURCES D’EMPRUNTS
+- Titre 4 : Emprunts liés
+- Titre 5 : Emprunts d’équilibre
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- PARTIE 1 : CHARGE DE DETTE PUBLIQUE
+- PARTIE 2 : DEPENSES DE FONCTIONNEMENT
+- PARTIE 3 : DEPENSES D’INVESTISSEMENT
+- PARTIE 4 : PRETS ET AVANCES
+  - [Article 7](art-007.md)
+- PARTIE I SERVICE DE LA DETTE PUBLIQUE
+- Titre 1 : Remboursement des emprunts et des crédits fournisseurs
+- Titre 2 : Intérêts sur emprunts et crédits fournisseurs
+- PARTIE II : FONCTIONNEMENT
+- Titre 3 : Personnel permanent
+- Titre 4 : Main d’œuvre non permanente
+- Titre 5 : Biens et services
+- Titre 6 : Transferts et interventions
+- PARTIE III et Titre 7 : INVESTISSEMEMENTS
+- PARTIE IV : PRETS ET AVANCES
+- Titre 9 : prêts et avances
+- TITRE II : DISPOSITIONS FISCALES
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- PARTIE II : EMPLOI DES CREDITS
+- TITRE UNIQUE : REPARTITION, AFFECTATION ET UTILISATION DES CREDITS
+  - [Article 13](art-013.md)
+- TITRE I : SERVICE DE LA DETTTE (en F CFA)
+  - [Article 14](art-014.md)
+- Titre 3: SOLDE PERMANENTE (en F CFA)
+- Titre 4: MAIN D'OEUVRE NON PERMANENTE (en F CFA)
+- Titre 4: MAIN D'OEUVRE NON PERMANENTE (en F CFA)
+- Titre 5 : BIENS ET SERVICES (en FCFA)
+- Titre 5: BIENS ET SERVICES (en Fcfa)
+- Titre 6 : TRANSFERTS ET INTERVENTIONS (en Fcfa)
+- Titre 6 : TRANSFERTS ET INTERVENTIONS (en Fcfa)
+- Titre 7 : DEPENSES DE DEVELOPPEMENT (en FCFA)
+- Titre 7 : DEPENSES DE DEVELOPPEMENT (en CFA)
+- Titre 8: DEPENSES D'EQUIPEMENT (en Fcfa)
+- Titre 8 : DEPENSES D'EQUIPEMENT (en FCFA)
+  - [Article 15](art-015.md)
