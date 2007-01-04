@@ -1,0 +1,150 @@
+# Ordonnance N° 0002/2007/PR du 04/01/2007 instituant un Régime Obligatoire d'Assurance Maladie et de Garantie Sociale en République Gabonaise.
+
+- Nature: Ordonnance
+- Numéro: 0002/2007/PR
+- Date du texte: 2007-01-04
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°1 du 2007-01-01
+- Source: https://www.journal-officiel.ga/7941-0002-2007-pr-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+- TITRE I: DISPOSITIONS GENERALES
+- CHAPITRE 1 : DU CHAMP D’APPLICATION
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- CHAPITRE 2 : DES DEFINITIONS
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- CHAPITRE 3 : DES PRINCIPES
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- TITRE II : DE L'ORGANISATION
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- CHAPITRE 1 : Du REGIME JURIDIQUE DE LA CAISSE
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- CHAPITRE 2 : DES ORGANES DE LA CAISSE
+  - [Article 19](art-019.md)
+- Section 1 : Du Conseil d'Administration
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Section 2 : de la Direction Générale
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+- Section 3 : De l'agence comptable
+  - [Article 33](art-033.md)
+- CHAPITRE 3 : DE L'ORGANISATION ET DE LA GESTION FINANCIERES
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+- CHAPITRE 4 : DE LA GESTION TECHNIQUE
+- Section 1 : De l'immatriculation et du système d'informations
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+- Section 2 : Du Contrôle médical
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+- CHAPITRE 5 : DES PRESTATIONS
+- Section 1 : des prestations offertes
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+- Section 2 : Du droit aux prestations
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+- CHAPITRE 6 : DES PRESTATAIRES
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Section 1 : Des établissements de santé
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+- Section 2 : Des pharmacies conventionnées
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+- CHAPITRE 7 : DES ACTIONS SOCIALES
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+- CHAPITRE 8 : DU CONTROLE ET DU CONTENTIEUX
+- Section 1 : Du contrôle
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+- Section 2 : Du Contentieux et des pénalités
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+- CHAPITRE 9 : DE LA TUTELLE
+  - [Article 92](art-092.md)
+- TITRE III- DU MECANISME DE FINANCEMENT
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+- TITRE IV : DES EFFETS RESULTANT DE LA MISE EN PLACE DE LA CAISSE
+- CHAPITRE 1 : DE LA DISSOLUTION ET DU TRANSFERT DES COMPETENCES DE LA CAISSE NATIONALE DE GARANTIE SOCIALE
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+- CHAPITRE 2: DU TRANSFERT DES COMPETENCES DE LA CAISSE NATIONALE DE SECURITE SOCIALE A LA CAISSE NATIONALE D'ASSURANCE MALADIE ET DE GARANTIE SOCIALE
+  - [Article 105](art-105.md)
+- TITRE IV- DISPOSITIONS DIVERSES ET FINALES
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
