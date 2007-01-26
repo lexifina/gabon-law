@@ -3,7 +3,3 @@
 Source : https://www.journal-officiel.ga/18908-journal-officiel-n1/
 
 - MINISTERE DE LA JUSTICE — [Arrêté N° 001/MISI/DAT/CAB du 26/01/2007 PORTANT EXPULSION DE LA REPUBLIQUE GABONAISE.](../../../arretes/2007/01/001-misi-dat-cab-portant-expulsion-de-la-republique-gabonaise/index.md)
-- Ministère de la Refondation — [Décret N° 000102/PR/MHLCCL du 15/01/2007 portant création et organisation du Comité National de Rédaction des Rapports sur les Droits humains au Gabon.](../../../decrets/2007/01/000102-pr-mhlccl-portant-creation-et-organisation-du-comite/index.md)
-- Ministère de la Refondation — [Décret N° 000103//PR/MHLCCL du 15/01/2007 instituant « la Journée Nationale des Droits de l'Homme »](../../../decrets/2007/01/000103-pr-mhlccl-instituant-la-journee-nationale-des-droits-de-l/index.md)
-- Ministère de l’Agriculture — [Décret N° 00051/PR/MAEDR du 15/01/2007 portant création, attribution, organisation et fonctionnement de la Commission Nationale pour la Sécurité Alimentaire et le Développement Agricole.](../../../decrets/2007/01/00051-pr-maedr-portant-creation-attribution-organisation-et/index.md)
-- Ministère de la Santé publique — [Décret N° 00104/PR/MSP du 15/01/2007 fixant les modalités de prise en charge des malades dans les formations sanitaires publiques.](../../../decrets/2007/01/00104-pr-msp-fixant-les-modalites-de-prise-en-charge-des/index.md)
