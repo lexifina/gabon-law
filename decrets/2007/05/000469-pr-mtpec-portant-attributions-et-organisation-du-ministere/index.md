@@ -1,0 +1,162 @@
+# Décret N° 000469/PR/MTPEC du 03/05/2007 portant attributions et organisation du Ministère des Travaux Publics, de l’Equipement et de la Construction.
+
+- Nature: Décret
+- Numéro: 000469/PR/MTPEC
+- Date du texte: 2007-05-03
+- Autorité: Ministère de l’Equipement
+- Publication: Journal officiel n°7 du 2007-07-01
+- Source: https://www.journal-officiel.ga/6851-000469-pr-mtpec-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- TITRE 1: DES ATTRIBUTIONS
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- TITRE II : DE L'ORGANISATION
+  - [Article 5](art-005.md)
+- Chapitre 1 : Du Cabinet du Ministre
+  - [Article 6](art-006.md)
+- Chapitre II : De l'Inspection Générale des Services
+  - [Article 7](art-007.md)
+  - [Article 9](art-009.md)
+- Section 1 - De la Direction des Ressources Humaines
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- Section 2 - De la Direction de la Comptabilité et de la Logistique
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Section 3 - De la Direction des Marchés et du Contentieux
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Section 4 : De la Direction de l'Informatique et des Systèmes d'Informations
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Section 5 - De la Direction de la Statistique
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+- Section 6 - Du Service du Courrier
+  - [Article 37](art-037.md)
+- Section 7 - Du Service de la Communication
+  - [Article 38](art-038.md)
+- Chapitre IV : De la Direction Générale des Etudes des Infrastructures
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+- Section 1 - De la Direction de la Normalisation
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+- Section 2 - De la Direction des Etudes et de l'Evaluation des Projets
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+- Section 3 - De la Direction de la Programmation
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+- Chapitre V : De la Direction Générale des Infrastructures de Transport
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+- Section 1 - De la Direction des Travaux d'Aménagements Routiers
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+- Section 2 - De la Direction des Ouvrages d'Art
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+- Section 3 - De la Direction des Infrastructures Ferroviaires, Portuaires et Aéroportuaires
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+- Chapitre VI : De la Direction Générale de la Construction et de r Equipement
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Section 1 - De la Direction du Bâtiment et des Equipements Collectifs
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+- Section 2 - De la Direction de l'Assainissement
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+- Section 3 - De la Direction de l'Entretien des Equipements
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- Chapitre VII : De la Direction Générale de l'Entretien des Routes et Aérodromes
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+- Section 1 - De la Direction de la Programmation de l'Entretien et de la Protection du patrimoine routier national
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+- Section 2 : De la Direction du Matériel
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+- Section 3 - De la Direction de l'Entretien des Routes et des Aérodromes
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+- Section 4 - Des Directions Provinciales des Travaux Publics
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+  - [Article 112](art-112.md)
+- Chapitre VIII: Des Organismes et des Etablissements sous tutelle
+  - [Article 113](art-113.md)
+- TITRE III: DES DISPOSITIONS COMMUNES
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+- TITRE IV: DES DISPOSITIONS FINALES
+  - [Article 120](art-120.md)
+  - [Article 121](art-121.md)
