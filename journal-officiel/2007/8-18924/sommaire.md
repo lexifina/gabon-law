@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/18924-journal-officiel-n8/
 
 - CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 00218/CNC/2007 du 24/07/2007 interpellant les responsables des médias audiovisuels publics sur la nécessité d'observer l'équilibre entre les différentes confessions dans la programmation des émissions religieuses qu'ils diffusent.](../../../autres/2007/decision-00218-cnc-2007-interpellant-les-responsables-des-medias/index.md)
+- CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 0013/CNC/2007 du 01/07/2007 portant mise en demeure du journal « LA DEMOCRATIE».](../../../autres/2007/decision-0013-cnc-2007-portant-mise-en-demeure-du-journal-la-democratie/index.md)
