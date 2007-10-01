@@ -10,3 +10,4 @@ Source : https://www.journal-officiel.ga/19667-journal-officiel-n10/
 - PRIMATURE — [Arrêté N° 3583/PM/MTACT du 09/09/2007 portant création d'un Comité de suivi du Projet de réhabilitation et de modernisation des aéroports provinciaux](../../../arretes/2007/09/3583-pm-mtact-portant-creation-d-un-comite-de-suivi-du-projet/index.md)
 - Ministère de l’Economie et des Finances — [Arrêté N° 924/MEFBP/CAB-ME/SG/DGCC du 05/09/2007 soumettant certains articles de consommation courante au régime de liberté contrôlée des prix.](../../../arretes/2007/09/924-mefbp-cab-me-sg-dgcc-soumettant-certains-articles-de-consommation/index.md)
 - PARLEMENT — [Loi N° 003/2007 du 26/08/2007 relative aux parcs nationaux](../../../lois/2007/003-2007-relative-aux-parcs-nationaux/index.md)
+- PARLEMENT — [Loi N° 005/2007 du 26/08/2007 autorisant la ratification de la convention régissant le Parlement Communautaire](../../../lois/2007/005-2007-autorisant-la-ratification-de-la-convention/index.md)
