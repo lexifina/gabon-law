@@ -3,3 +3,5 @@
 Source : https://www.journal-officiel.ga/19667-journal-officiel-n10/
 
 - Ministère des Mines — [Arrêté N° 000921/MMEPRH/SG/DGMG/DMC/SCTMC du 25/09/2207 portant autorisation d'extraire temporairement du sable marin. Permis n°G1-32.](../../../arretes/2007/10/000921-mmeprh-sg-dgmg-dmc-sctmc-portant-autorisation-d-extraire-temporairement-du/index.md)
+- Ministère des Mines — [Arrêté N° 000944/MMEPRH/SG/DGMG/DMC du 09/10/2007 accordant à la société SOCO-BTP une exonération de la taxe d’extraction sur les de carrières situées sur le domaine public ou privé de l’Etat.](../../../arretes/2007/10/000944-mmeprh-sg-dgmg-dmc-accordant-a-la-societe-soco-btp-une-exoneration/index.md)
+- Ministère des Mines — [Décret N° 000837/PR/MMEPRH/SG/DGMG/DMC du 19/09/2007 portant institution et attribution d'un permis d'exploitation d'une carrière à la Compagnie Nynoise d'Etudes et de Travaux (CNET) Permis G5-1](../../../decrets/2007/09/000837-pr-mmeprh-sg-dgmg-dmc-portant-institution-et-attribution-d-un-permis-d/index.md)
