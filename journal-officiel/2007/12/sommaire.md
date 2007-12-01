@@ -6,3 +6,4 @@ Source : https://www.journal-officiel.ga/19841-journal-officiel-n12/
 - COUR CONSTITUTIONNELLE — Décision N° 176/CC du 23/10/2007 portant proclamation des résultats de l’élection partielle des députés a l’Assemblée nationale du 21 octobre 2007 (jurisprudence, dépôt séparé)
 - COUR CONSTITUTIONNELLE — Décision N° 175/2007/CC du 10/10/2007 relative à la répartition des postes au Bureau de l'Assemblée Nationale. (jurisprudence, dépôt séparé)
 - Ministère de la Justice — [Arrêté N° 00011/MJGS/SG/DGAG du 30/11/2007 portant nomination d’un Syndic Judiciaire](../../../arretes/2007/11/00011-mjgs-sg-dgag-portant-nomination-d-un-syndic-judiciaire/index.md)
+- Ministère de la Justice — [Décret N° 0001141/MJGS/SG/DGAG du 22/11/2007 portant nomination des membres de la Cour Criminelle Spéciale pour les années Judiciaires 2007 - 2008 et 2008 -2009](../../../decrets/2007/11/0001141-mjgs-sg-dgag-portant-nomination-des-membres-de-la-cour/index.md)
