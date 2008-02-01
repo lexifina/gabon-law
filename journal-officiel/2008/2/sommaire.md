@@ -8,3 +8,4 @@ Source : https://www.journal-officiel.ga/7999-journal-officiel-n2/
 - MINISTERE DE L'ENSEIGNEMENT SUPERIEUR — [Décret N° 000128/PR/MES du 07/02/2008 portant création du diplôme de Brevet de Technicien Supérieur.](../../../decrets/2008/02/000128-pr-mes-portant-creation-du-diplome-de-brevet-de/index.md)
 - MINISTERE DE L'ENSEIGNEMENT SUPERIEUR — [Décret N° 000129/PR/MES du 07/02/2008 portant création du Diplôme Universitaire de Technologie.](../../../decrets/2008/02/000129-pr-mes-portant-creation-du-diplome-universitaire-de/index.md)
 - PRIMATURE — [Décret N° 000061/PM/CAB du 31/01/2008 portant désignation d'un Administrateur de Crédits.](../../../decrets/2008/01/000061-pm-cab-portant-designation-d-un-administrateur-de-credits/index.md)
+- PRIMATURE — [Décret N° 000062/PM/CAB du 31/01/2008 portant désignation d'un Administrateur de Crédits.](../../../decrets/2008/01/000062-pm-cab-portant-designation-d-un-administrateur-de-credits/index.md)
