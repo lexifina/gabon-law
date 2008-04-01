@@ -1,0 +1,14 @@
+# Loi N° 033/PR/2007 du 23/01/2008 autorisant la ratification de la Convention entre le Gouvernement de la République Gabonaise et le Gouvernement du Canada en vue d'éviter les doubles impositions et de prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, signée le 14 novembre 2002.
+
+- Nature: Loi
+- Numéro: 033/PR/2007
+- Date du texte: 2008-01-23
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°4 du 2008-04-01
+- Source: https://www.journal-officiel.ga/7031-033-pr-2007-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
