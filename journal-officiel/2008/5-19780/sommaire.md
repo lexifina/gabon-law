@@ -1,0 +1,5 @@
+# Journal officiel n°5 du 2008-05-01
+
+Source : https://www.journal-officiel.ga/19780-journal-officiel-n5/
+
+- Ministère de la Culture et des Droits de l’Homme — [Décret N° 000303/PR/MCAEPRDH du 31/03/2008 fixant les modalités de désignation des membres de la Commission Nationale des Droits de l'Homme](../../../decrets/2008/03/000303-pr-mcaeprdh-fixant-les-modalites-de-designation-des-membres/index.md)
