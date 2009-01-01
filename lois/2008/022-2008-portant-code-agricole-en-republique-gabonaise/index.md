@@ -1,0 +1,64 @@
+# Loi N° 022/2008 du 10/12/2008 portant Code Agricole en République Gabonaise.
+
+- Nature: Loi
+- Numéro: 022/2008
+- Date du texte: 2008-12-10
+- Autorité: ASSEMBLEE NATIONALE
+- Publication: Journal officiel n°1 du 2009-01-01
+- Source: https://www.journal-officiel.ga/8038-022-2008-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1](art-001.md)
+- Chapitre 1 - DISPOSITIONS GENERALES
+- SECTION 1: DE L'OBJET ET DU CHAMP D'APPLICATION
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- SECTION II : DES DEFINITIONS
+  - [Article 7](art-007.md)
+- CHAPITRE II - DE LA SECURITE JURIDIQUE DES INVESTISSEMENTS
+  - [Article 8](art-008.md)
+- CHAPITRE III : DE L'AIDE A L'INVESTISSEMENT PAR LA FACILITATION DES CONDITIONS D'ACCES AU CREDIT
+  - [Article 9](art-009.md)
+- CHAPITRE IV: DE L'A1DE A L'INVESTISSEMENT PAR L'OCTROI DES PRIMES ET INDEMNITES
+  - [Article 10](art-010.md)
+- SECTION 1 - DES DIFFERENTS TYPES DE PRIMES ET INDEMNITES DE SOUTIEN A L'INVESTISSEMENT
+- Sous-section 1 : DE LA PRIME DE SOUTIEN A L'INSTALLATION
+  - [Article 11](art-011.md)
+- SOUS-SECTION 2 - DE LA PRIME DE SOUTIEN A LA TRANSFORMATION ET A LA COMMERCIALISATION DES PRODUITS AGRICOLES
+  - [Article 12](art-012.md)
+- Sous-section 3 : DE LA PRIME DE SOUTIEN A LA FORMATION
+  - [Article 13](art-013.md)
+- Sous-section 4 : DE LA PRIME DE SOUTIEN A L'AGRO-ECOLOGIE
+  - [Article 14](art-014.md)
+- Sous-section 5: DE LA PRIME D'ENCOURAGEMENT A L'ADAPTATION ET AU DEVELOPPEMENT DES ZONES RURALES
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Sous-section 6 : DES INDEMNITES COMPENSATRICES.
+  - [Article 18](art-018.md)
+- Section II- DES MODALITES PRATIQUES DE MISE EN ŒUVRE DES PRIMES ET INDEMNITES DE SOUTIEN A L'INVESTISSEMENT.
+  - [Article 19](art-019.md)
+- CHAPITRE V : DE L'AIDE A L'INVESTISSEMENT PAR DES INCITATIONS FISCALES ET DOUANIERES
+  - [Article 20](art-020.md)
+- Section 1 : Des incitations Fiscales.
+- Sous-section 1: De l'exonération de la Patente.
+  - [Article 21](art-021.md)
+- Sous-section 2: De l'exonération de la TVA
+  - [Article 22](art-022.md)
+- Section 3 : De l'exonération des droits de Douane.
+  - [Article 23](art-023.md)
+- Sous-section 4: de l'Impôt sur les sociétés
+  - [Article 24](art-024.md)
+- Sous-section 5 : De l'Exonération de l'impôt foncier.
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- CHAPITRE VI - DISPOSITIONS FINALES
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
