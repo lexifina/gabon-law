@@ -1,0 +1,6 @@
+# Journal officiel n°2 du 2009-02-01
+
+Source : https://www.journal-officiel.ga/8091-journal-officiel-n2/
+
+- COUR CONSTITUTIONNELLE — Décision N° 002/CC du 27/01/2009 relative à la proclamation des résultats de l'élection des Sénateurs du 18 janvier 2009. (jurisprudence, dépôt séparé)
+- CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 000062/CNC/2009 du 16/01/2009 portant autorisation d’émettre à l’entreprise « DIGITAL TV ».](../../../autres/2009/decision-000062-cnc-2009-portant-autorisation-d-emettre-a-l-entreprise/index.md)
