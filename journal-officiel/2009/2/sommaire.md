@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/8091-journal-officiel-n2/
 
 - COUR CONSTITUTIONNELLE — Décision N° 002/CC du 27/01/2009 relative à la proclamation des résultats de l'élection des Sénateurs du 18 janvier 2009. (jurisprudence, dépôt séparé)
 - CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 000062/CNC/2009 du 16/01/2009 portant autorisation d’émettre à l’entreprise « DIGITAL TV ».](../../../autres/2009/decision-000062-cnc-2009-portant-autorisation-d-emettre-a-l-entreprise/index.md)
+- PARLEMENT — [Loi N° 025/2008 du 17/12/2008 Fixant les conditions d'exercice de la profession d'Avocat en République Gabonaise](../../../lois/2008/025-2008-fixant-les-conditions-d-exercice-de-la-profession/index.md)
