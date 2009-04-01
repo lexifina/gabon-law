@@ -1,0 +1,5 @@
+# Journal officiel n°4 du 2009-04-01
+
+Source : https://www.journal-officiel.ga/6776-journal-officiel-n4/
+
+- Ministère du Commerce — [Décret N° 0190/PR du 26/03/2009 portant création, attributions, organisation et fonctionnement du comité d'organisation de la participation du Gabon à l'Exposition Universelle de Shanghaï](../../../decrets/2009/03/0190-pr-portant-creation-attributions-organisation-et/index.md)
