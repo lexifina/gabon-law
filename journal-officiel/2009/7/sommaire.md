@@ -1,0 +1,7 @@
+# Journal officiel n°7 du 2009-07-01
+
+Source : https://www.journal-officiel.ga/20029-journal-officiel-n7/
+
+- COUR CONSTITUTIONNELLE — Avis N° 037/CC du 14/07/2009 relatif au remplacement du Sénateur du 1er arrondissement de la Commune de Lambaréné, Province du Moyen-Ogooué (jurisprudence, dépôt séparé)
+- COUR CONSTITUTIONNELLE — Décision N° 036/CC du 09/07/2009 RELATIVE A LA REQUETE DU PRESIDENT DU SENAT TENDANT À VOIR REPORTER L'ELECTION DU 4e VICE-PRESIDENT DU SENAT (jurisprudence, dépôt séparé)
+- MINISTERE DU TRAVAIL ET PREVOYANCE SOCIALE — [Arrêté N° 0013/IMTEPSRS/CAB du 19/06/2009 modifiant l'article 1er de l'arrêté N°0012/MTEPSRS/CAB du 18 juin 2009 Portant nomination des membres du Conseil d'Administration de l'Office National de l'Emploi](../../../arretes/2009/06/0013-imtepsrs-cab-modifiant-l-article-1er-de-l-arrete-n-0012/index.md)
