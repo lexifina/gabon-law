@@ -11,3 +11,4 @@ Source : https://www.journal-officiel.ga/18931-journal-officiel-n10/
 - MINISTERE DE L’INTERIEUR — [Décret N° 0398/PR/MICLISPCPC du 17/07/2009 portant prorogation de la validité de certaines cartes d'identité nationale et des récépissés](../../../decrets/2009/07/0398-pr-miclispcpc-portant-prorogation-de-la-validite-de-certaines/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 004/PR du 16/07/2009 portant politique semencière dans le secteur agricole](../../../ordonnances/2009/004-pr-portant-politique-semenciere-dans-le-secteur/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 004/PR/2009 du 16/07/2009 portant politique semencière dans le secteur agricole](../../../ordonnances/2009/004-pr-2009-portant-politique-semenciere-dans-le-secteur/index.md)
+- MINISTERE DU LOGEMENT — [Décret N° 0392/PR/MLHU du 11/07/2009 portant déclaration d’utilité publique](../../../decrets/2009/07/0392-pr-mlhu-portant-declaration-d-utilite-publique/index.md)
