@@ -20,3 +20,4 @@ Source : https://www.journal-officiel.ga/20311-journal-officiel-n2/
 - COUR CONSTITUTIONNELLE — Décision N° 064/CC du 12/01/2010 Relative au remplacement d'un Conseiller au Conseil Municipal du CAP ESTERIAS, Province de l’Estuaire. (jurisprudence, dépôt séparé)
 - COUR CONSTITUTIONNELLE — N° 065/CC du 12/01/2010 relative au remplacement d'un conseiller au Conseil Départemental de la NOYA, Province de l'ESTUAIRE. (jurisprudence, dépôt séparé)
 - Ministère des Mines — [Arrêté N° 00827/MMPH/SG/DGH/DAEJF du 28/01/2010 fixant les sanctions applicables au torchage du gaz](../../../arretes/2010/01/00827-mmph-sg-dgh-daejf-fixant-les-sanctions-applicables-au-torchage-du/index.md)
+- Ministère des Mines — [Arrêté N° 00702/MMPH/SG/DGMG/DMC/SCTMC du 21/01/2010 portant modification de l'arrêté N°001/MMPHERHPEN/SG/DGMG/DMC/SCTMC du 14](../../../arretes/2010/01/00702-mmph-sg-dgmg-dmc-sctmc-portant-modification-de-l-arrete-n-001-mmpherhpen/index.md)
