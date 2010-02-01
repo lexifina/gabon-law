@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/20311-journal-officiel-n2/
 
 - CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 00002/CNC/2010 du 02/08/2010 portant rejet du recours gracieux du Journal «LA NATION».](../../../autres/2010/decision-00002-cnc-2010-portant-rejet-du-recours-gracieux-du-journal-la/index.md)
 - CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 00004/CNC/2010 du 21/01/2010 portant mise en demeure du Journal «L’UNION» pour non respect des normes relatives à la publicité sur les boissons alcoolisées.](../../../autres/2010/decision-00004-cnc-2010-portant-mise-en-demeure-du-journal-l-union-pour/index.md)
+- CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 00001/CNC/2010 du 05/01/2010 portant mise en demeure du Journal «TANGO».](../../../autres/2010/decision-00001-cnc-2010-portant-mise-en-demeure-du-journal-tango/index.md)
