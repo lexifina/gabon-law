@@ -1,0 +1,5 @@
+# Journal officiel n°3 du 2010-03-15
+
+Source : https://www.journal-officiel.ga/19799-journal-officiel-n3/
+
+- MINISTERE DES EAUX ET FORETS — [Décret N° 032/PR/MEFEDD du 18/02/2010 portant classement de la zone de la LEKEDI en domaine de chasse.](../../../decrets/2010/02/032-pr-mefedd-portant-classement-de-la-zone-de-la-lekedi-en/index.md)
