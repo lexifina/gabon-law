@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/19799-journal-officiel-n3/
 
 - MINISTERE DES EAUX ET FORETS — [Décret N° 032/PR/MEFEDD du 18/02/2010 portant classement de la zone de la LEKEDI en domaine de chasse.](../../../decrets/2010/02/032-pr-mefedd-portant-classement-de-la-zone-de-la-lekedi-en/index.md)
 - Ministère de la Communication — [Décret N° 035/PR/MCPEN du 16/02/2010 portant attributions et organisation du Ministère de la Communication, de la Poste et de l'Economie Numérique.](../../../decrets/2010/02/035-pr-mcpen-portant-attributions-et-organisation-du-ministere/index.md)
+- Assemblée Nationale — [Loi organique N° 002/2010 du 15/02/2010 fixant l'organisation, le fonctionnement et les règles de désignation des membres du Conseil Economique et Social](../../../lois/2010/002-2010-fixant-l-organisation-le-fonctionnement-et-les/index.md)
