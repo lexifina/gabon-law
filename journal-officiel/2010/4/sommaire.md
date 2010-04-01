@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/20309-journal-officiel-n4/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 049/PR/PM du 05/03/2010 portant rattachement de l'Observatoire Urbain aux Services du Premier Ministre.](../../../decrets/2010/03/049-pr-pm-portant-rattachement-de-l-observatoire-urbain-aux/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 001/PR/2010 du 25/02/2010 modifiant certaines dispositions de la loi n°3/78 du 1er juin 1978 portant institution du Corps Autonome de la Sécurité Pénitentiaire.](../../../ordonnances/2010/001-pr-2010-modifiant-certaines-dispositions-de-la-loi-n-3-78/index.md)
