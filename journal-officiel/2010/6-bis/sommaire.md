@@ -1,0 +1,11 @@
+# Journal officiel n°6 BIS du 2010-06-01
+
+Source : https://www.journal-officiel.ga/20134-journal-officiel-n6-bis/
+
+- COUR CONSTITUTIONNELLE — Avis N° 013/CC du 28/04/2010 relatif au projet de décision du Conseil National de la Communication fixant la répartition du temps d'antenne et l'espace d'insertion dans les médias de l'Etat pendant la campagne pour l'élection partielle des députés du 6 juin 2010, au 1er siège du 2ème Arrondissement de la Commune de Libreville et au 1er siège du Département du Komo-Mondah, Province de l'Estuaire, au 1er siège du Département de Mulundu, Province de l'Ogooué-Lolo, au 2ème siège du Département de Bendjé, Province de l'Ogooué-Maritime et au 1er siège du Département du Haut-Como, Province du Woleu-Ntem (jurisprudence, dépôt séparé)
+- COUR CONSTITUTIONNELLE — Décision N° 011/CC du 26/04/2010 relative au remplacement d'un conseiller au Conseil Municipal de Léconi, Province du Haut-Ogooué (jurisprudence, dépôt séparé)
+- COUR CONSTITUTIONNELLE — Décision N° 012/CC du 26/04/2010 relative au remplacement d’un conseiller au Conseil Départemental de la Mvoung, Province de l’Ogooué-Ivindo (jurisprudence, dépôt séparé)
+- COUR CONSTITUTIONNELLE — Décision N° 010/CC du 13/04/2010 Relative à la constatation de la vacance du siège de Sénateur du Département de la Mvoung, Province de I'Ogooué-Ivindo (jurisprudence, dépôt séparé)
+- CONSEIL NATIONAL DE LA COMMUNICATION — Avis N° 014/CC du 28/04/2010 relatif au projet de décision du Conseil National de la Communication fixant la répartition du temps d'antenne et l'espace d'insertion dans les médias de l'Etat pendant la campagne pour l'élection sénatoriale partielle du 6 juin 2010 dans les Départements de la Mvoung, Province de l'Ogooué-Ivindo, de Mulundu, Province de l'Ogooué-Lolo et du Ntem, Province du Woleu-Ntem (jurisprudence, dépôt séparé)
+- CONSEIL NATIONAL DE LA COMMUNICATION — Récépissé N° 000002/CNC/PCNC/SG/CJ/2010 du 06/04/2010 accordant quitus au Journal d’Annonces Légales EXCHANGE (non repris)
+- CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 000011/CNC/2010 du 01/04/2010 mettant en demeure le Journal « GABON D’ABORD » d’insérer des rectifications](../../../autres/2010/decision-000011-cnc-2010-mettant-en-demeure-le-journal-gabon-d-abord-d/index.md)
