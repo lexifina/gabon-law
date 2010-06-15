@@ -6,3 +6,4 @@ Source : https://www.journal-officiel.ga/20067-journal-officiel-n7/
 - Assemblée Nationale — [Loi N° 011/2010 du 27/05/2010 portant création et organisation de l'Agence de Promotion des Exportations](../../../lois/2010/011-2010-portant-creation-et-organisation-de-l-agence-de/index.md)
 - MINISTERE DE LA JUSTICE, GARDE DES SCEAUX — [Arrêté N° 00012/MJGS du 25/05/2010 portant nomination d'un Huissier de Justice à Libreville](../../../arretes/2010/05/00012-mjgs-portant-nomination-d-un-huissier-de-justice-a/index.md)
 - MINISTERE DE LA JUSTICE, GARDE DES SCEAUX — [Arrêté N° 0002/MJGS du 18/05/2010 portant nomination d'un Huissier de Justice à Libreville](../../../arretes/2010/05/0002-mjgs-portant-nomination-d-un-huissier-de-justice-a/index.md)
+- MINISTERE DE LA JUSTICE, GARDE DES SCEAUX — [Arrêté N° 0003/MJGS du 18/05/2010 portant nomination d'un Huissier de Justice à Port-Gentil](../../../arretes/2010/05/0003-mjgs-portant-nomination-d-un-huissier-de-justice-a/index.md)
