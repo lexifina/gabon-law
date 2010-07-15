@@ -1,0 +1,147 @@
+# Décret N° 0288/PR/MRPICIRNDU du 30/06/2010 portant réorganisation du Conseil National de la Communication
+
+- Nature: Décret
+- Numéro: 0288/PR/MRPICIRNDU
+- Date du texte: 2010-06-30
+- Autorité: MINISTERE DES RELATIONS AVEC LE PARLEMENT, LES INSTITUTIONS CONSTITUTIONNELLES, DE L’INTEGRATION REGIONALE ET DU NEPAD, CHARGE DES DROITS DE L'HOMME
+- Publication: Journal officiel n°9 du 2010-07-15
+- Source: https://www.journal-officiel.ga/7972-0288-pr-mrpicirndu/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Chapitre I : Du Cabinet du Président
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+- Chapitre II : Des Services Rattachés
+  - [Article 6](art-006.md)
+- Section 1 : Du Service du courrier
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Section 2 : Du Service du Protocole
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Chapitre III : Des Cabinets des Conseillers Membres
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Chapitre IV : Du Secrétariat Général
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Section 1 : Du Cabinet du Secrétaire Général
+  - [Article 16](art-016.md)
+- Section 2 : Des Services Rattachés
+  - [Article 17](art-017.md)
+- Section 1 : De la Direction des Personnels
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Section 2 : De la Direction Centrale des Affaires Financières
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+- Sous-section 3 : Du Centre de Documentation, de Publications et des Archives
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- Sous-section 4 : Du Service de l'informatique, des Systèmesd'information et de Communication
+  - [Article 39](art-039.md)
+- Sous-section 5 : Du Service des Relations Publiques
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Section 3 : De la Direction Générale de l'Audiovisuel, desProgrammes et de la Communication Ecrite
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+- Sous-section 1 : De la Direction des Opérateurs Audiovisuels
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+- Sous-section 2 : De la Direction des Opérateurs de la Communication Ecrite
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+- Sous-section 3 : De la Direction des Programmes
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+- Section 4 : De la Direction Générale des Techniques et de la Prospective
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+- Sous-section 1 : De la Direction des Techniques
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Sous-section 2 : De la Direction des Etudes et de la Prospective
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+- Section 5 : De la Direction Générale des Affaires Juridiques et de la Coopération
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+- Sous-section 2 : De la Direction de la Coopération et de la Promotion
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+- Chapitre V : De l'Agence Comptable
+  - [Article 96](art-096.md)
+- Chapitre VI : Des Commissions
+  - [Article 97](art-097.md)
+- Section 1 : Des Commissions spécialisées permanentes
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+- Section 2 : Des Commissions Ad hoc
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+- Chapitre VII : Dispositions Diverses et Finales
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
