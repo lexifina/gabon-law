@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/20072-journal-officiel-n9/
 
 - MINISTERE DES EAUX ET FORETS, DE L'ENVIRONNEMENT ET DU DEVELOPPEMENT DURABLE — [Arrêté N° 00453/PM/MEFEDD du 28/07/2010 portant création du comité de mise en œuvre et de suivi des mesures d'accompagnement à l'industrialisation de la filière bois au Gabon](../../../arretes/2010/07/00453-pm-mefedd-portant-creation-du-comite-de-mise-en-uvre-et-de/index.md)
 - PRIMATURE — [Arrêté N° 00489/PM du 12/07/2010 portant création, attributions et organisation de la Commission Ad hoc relative au mariage coutumier et religieux](../../../arretes/2010/07/00489-pm-portant-creation-attributions-et-organisation-de/index.md)
+- PRIMATURE — [Arrêté N° 00488/PMCG du 11/07/2010 Portant création, attributions et composition du Comité de Pilotage chargé de la mise en œuvre dé la budgétisation par objectifs de programmes](../../../arretes/2010/07/00488-pmcg-portant-creation-attributions-et-composition-du/index.md)
