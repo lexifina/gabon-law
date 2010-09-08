@@ -1,0 +1,5 @@
+# Journal officiel n°13 du 2010-09-08
+
+Source : https://www.journal-officiel.ga/7240-journal-officiel-n13/
+
+- PARLEMENT — [Loi N° n°18/2010 du 27/07/2010 portant ratification de l’ordonnance n°7/PR/2010 du 25 février 2010 portant Statut Particulier des Militaires](../../../lois/2010/n-18-2010-portant-ratification-de-l-ordonnance-n-7-pr-2010/index.md)
