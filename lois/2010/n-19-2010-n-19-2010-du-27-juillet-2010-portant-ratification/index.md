@@ -1,0 +1,159 @@
+# Loi N° n°19/2010 du 27/07/2010 n°19/2010 du 27 juillet 2010 portant ratification de l’ordonnance n°013/PR/2010 du 25 février 2010 portant Statut Particulier des Personnels des forces de police nationale.
+
+- Nature: Loi
+- Numéro: n°19/2010
+- Date du texte: 2010-07-27
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°13 du 2010-09-08
+- Source: https://www.journal-officiel.ga/7242-n19-2010/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 1er](art-001-2.md)
+- Titre 1er : Des dispositions générales
+- Chapitre 1 : De la définition et des missions des forces de police nationale
+  - [Article 2](art-002-2.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Chapitre 3 : Des spécialités des forces de police nationale
+  - [Article 13](art-013.md)
+- Chapitre 4 : De la hiérarchie policière
+  - [Article 15](art-015.md)
+- Chapitre 5 : De la mobilité du policier
+  - [Article 17](art-017.md)
+- Titre 2 : Des Organes de direction et de suivi du policier
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Chapitre 1er : Des organes de décision
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Section 3 : Du Commandant en Chef des Forces de Police Nationale
+  - [Article 30](art-030.md)
+- Chapitre 2 : Des organes consultatifs
+  - [Article 31](art-031.md)
+  - [Article 35](art-035.md)
+- Chapitre 3: Des organes de gestion
+  - [Article 48](art-048.md)
+- Section 1 : Du niveau opérationnel
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+- Section 2 : Des centres délégués de gestion
+  - [Article 53](art-053.md)
+- Titre 3 : Des dispositions communes
+  - [Article 5](art-005.md)
+- Chapitre 1er : Des servitudes du policier
+  - [Article 55](art-055.md)
+  - [Article 57](art-057.md)
+  - [Article 57](art-057-2.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 66](art-066.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 74](art-074.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+- Chapitre 3 : Des droits et des garanties
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 88](art-088.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+- Chapitre 6 : De l’évaluation des performances
+  - [Article 108](art-108.md)
+- Chapitre 7 : De la rémunération, de la garantie et de la couverture des risques
+  - [Article 114](art-114.md)
+- Section 2 : Des primes et indemnités
+  - [Article 119](art-119.md)
+- Section 2 : De la garantie et de la couverture des risques
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+- Chapitre 8 : Des avantages, récompenses et des services rendus
+- Section 1 : Des avantages
+  - [Article 128](art-128.md)
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 144 nouveau](art-144.md)
+- Section 3 : De la procédure
+  - [Article 145](art-145.md)
+- Chapitre 10 : Des personnes ressources
+  - [Article 147](art-147.md)
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+- Chapitre 11 : De la pension de retraite
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+- Chapitre 12 : De l’assurance maladie
+  - [Article 154](art-154.md)
+  - [Article 155](art-155.md)
+- Titre 4 : Des dispositions relatives à la carrière de policier
+- Chapitre 1er : De l’accès à la carrière de policier
+  - [Article 160](art-160.md)
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+  - [Article 165](art-165.md)
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+  - [Article 171](art-171.md)
+  - [Article 172](art-172.md)
+  - [Article 178](art-178.md)
+- Chapitre 2 : Des étapes de la carrière
+  - [Article 194](art-194.md)
+- Section 2 : De la promotion
+  - [Article 195](art-195.md)
+  - [Article 199](art-199.md)
+  - [Article 200](art-200.md)
+- Sous-section 1: De la formation
+  - [Article 202](art-202.md)
+  - [Article 206](art-206.md)
+  - [Article 208](art-208.md)
+- Sous-section 3: De la validation des acquis
+  - [Article 209](art-209.md)
+- Section 4: Des positions
+- Sous-section 3: De la non activité
+  - [Article 219](art-219.md)
+- Section 5: De la cessation définitive de l’activité
+  - [Article 206](art-206-2.md)
+- Sous-section 3: De la réforme définitive
+  - [Article 223](art-223.md)
+- Sous-section 7: Du départ négocié
+  - [Article 227](art-227.md)
+- Sous-section 10 : De la mise à la retraite
+  - [Article 236](art-236.md)
+  - [Article 240](art-240.md)
+- Sous-section 11: Des dispositions particulières aux officiers généraux
+  - [Article 241](art-241.md)
+  - [Article 242](art-242.md)
+  - [Article 243](art-243.md)
+- Sous-section 12 : Du décès
+  - [Article 244](art-244.md)
+- Titre 5 : Des dispositions transitoires et finales
+  - [Article 244](art-244-2.md)
+  - [Article 250](art-250.md)
+  - [Article 251](art-251.md)
+  - [Article 253](art-253.md)
+  - [Article 254](art-254.md)
+  - [Article 3](art-003-2.md)
