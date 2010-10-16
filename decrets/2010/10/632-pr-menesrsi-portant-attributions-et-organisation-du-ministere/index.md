@@ -1,0 +1,4991 @@
+# Décret N° 632/PR/MENESRSI du 09/10/2010 portant attributions et organisation du Ministère de l'Education Nationale, de l'Enseignement Supérieur, de la Recherche Scientifique et de l'Innovation
+
+- Nature: Décret
+- Numéro: 632/PR/MENESRSI
+- Date du texte: 2010-10-09
+- Autorité: MINISTERE DE L'EDUCATION NATIONALE, DE L'ENSEIGNEMENT SUPERIEUR, DE LA RECHERCHE SCIENTIFIQUE, DE L'INNOVATION ET DE LA CULTURE
+- Publication: Journal officiel n°18 du 2010-10-16
+- Source: https://www.journal-officiel.ga/3722-632-pr-menesrsi-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](articles-0000/art-001.md)
+- Titre I : Des attributions
+  - [Article 2](articles-0000/art-002.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-0000/art-003.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-0000/art-004.md)
+  - [Article 5](articles-0000/art-005.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-0000/art-006.md)
+  - [Article 7](articles-0000/art-007.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-0000/art-008.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-0000/art-009.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-0000/art-010.md)
+  - [Article 11](articles-0000/art-011.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-0000/art-012.md)
+  - [Article 13](articles-0000/art-013.md)
+  - [Article 14](articles-0000/art-014.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-0000/art-015.md)
+  - [Article 16](articles-0000/art-016.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-0000/art-017.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-0000/art-018.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-0000/art-019.md)
+  - [Article 20](articles-0000/art-020.md)
+  - [Article 21](articles-0000/art-021.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-0000/art-022.md)
+  - [Article 23](articles-0000/art-023.md)
+  - [Article 24](articles-0000/art-024.md)
+  - [Article 25](articles-0000/art-025.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-0000/art-026.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-0000/art-027.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-0000/art-028.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-0000/art-029.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-0000/art-030.md)
+  - [Article 31](articles-0000/art-031.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-0000/art-032.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-0000/art-033.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-0000/art-034.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-0000/art-035.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-0000/art-036.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-0000/art-037.md)
+  - [Article 38](articles-0000/art-038.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-0000/art-039.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-0000/art-040.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-0000/art-041.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-0000/art-042.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-0000/art-043.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-0000/art-044.md)
+  - [Article 45](articles-0000/art-045.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-0000/art-046.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-0000/art-047.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-0000/art-048.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-0000/art-049.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-0000/art-050.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-0000/art-051.md)
+  - [Article 52](articles-0000/art-052.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-0000/art-053.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-0000/art-054.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-0000/art-055.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-0000/art-056.md)
+  - [Article 57](articles-0000/art-057.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-0000/art-058.md)
+  - [Article 59](articles-0000/art-059.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-0000/art-060.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-0000/art-061.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-0000/art-062.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-0000/art-063.md)
+  - [Article 64](articles-0000/art-064.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-0000/art-065.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-0000/art-066.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-0000/art-067.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-0000/art-068.md)
+  - [Article 69](articles-0000/art-069.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-0000/art-070.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-0000/art-071.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-0000/art-072.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-0000/art-073.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-0000/art-074.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-0000/art-075.md)
+  - [Article 76](articles-0000/art-076.md)
+  - [Article 77](articles-0000/art-077.md)
+  - [Article 78](articles-0000/art-078.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-0000/art-079.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-0000/art-080.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-0000/art-081.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-0000/art-082.md)
+  - [Article 83](articles-0000/art-083.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-0000/art-084.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-0000/art-085.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-0000/art-086.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-0000/art-087.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-0000/art-088.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-0000/art-089.md)
+  - [Article 90](articles-0000/art-090.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-0000/art-091.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-0000/art-092.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-0000/art-093.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-0000/art-094.md)
+  - [Article 95](articles-0000/art-095.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-0000/art-096.md)
+  - [Article 97](articles-0000/art-097.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-0000/art-098.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-0000/art-099.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-0000/art-100.md)
+  - [Article 101](articles-0000/art-101.md)
+  - [Article 102](articles-0000/art-102.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-0000/art-103.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-0000/art-104.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-0000/art-105.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-0000/art-106.md)
+  - [Article 107](articles-0000/art-107.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-0000/art-108.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-0000/art-109.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-0000/art-110.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-0000/art-111.md)
+  - [Article 112](articles-0000/art-112.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-0000/art-113.md)
+  - [Article 114](articles-0000/art-114.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-0000/art-115.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-0000/art-116.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-0000/art-117.md)
+  - [Article 118](articles-0000/art-118.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-0000/art-119.md)
+  - [Article 120](articles-0000/art-120.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-0000/art-121.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-0000/art-122.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-0000/art-123.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-0000/art-124.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-0000/art-125.md)
+  - [Article 126](articles-0000/art-126.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-0000/art-127.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-0000/art-128.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-0000/art-129.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-0000/art-130.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-0000/art-131.md)
+  - [Article 132](articles-0000/art-132.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-0000/art-133.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-0000/art-134.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-0000/art-135.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-0000/art-136.md)
+  - [Article 137](articles-0000/art-137.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-0000/art-138.md)
+  - [Article 139](articles-0000/art-139.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-0000/art-140.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-0000/art-141.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-0000/art-142.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-0000/art-143.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-0000/art-144.md)
+  - [Article 145](articles-0000/art-145.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-0000/art-146.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-0000/art-147.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-0000/art-148.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-0000/art-149.md)
+  - [Article 150](articles-0000/art-150.md)
+  - [Article 151](articles-0000/art-151.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-0000/art-152.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-0000/art-153.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-0000/art-154.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-0000/art-155.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-0000/art-156.md)
+  - [Article 157](articles-0000/art-157.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-0000/art-158.md)
+  - [Article 159](articles-0000/art-159.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-0000/art-160.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-0000/art-161.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-0000/art-162.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-0000/art-163.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-0000/art-164.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-0000/art-165.md)
+  - [Article 166](articles-0000/art-166.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-0000/art-167.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-0000/art-168.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-0000/art-169.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-0000/art-170.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-0000/art-171.md)
+  - [Article 172](articles-0000/art-172.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-0000/art-173.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-0000/art-174.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-0000/art-175.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-0000/art-176.md)
+  - [Article 177](articles-0000/art-177.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-0000/art-178.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-0000/art-179.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-0000/art-180.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-0000/art-181.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-0000/art-182.md)
+  - [Article 183](articles-0000/art-183.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-0000/art-184.md)
+  - [Article 185](articles-0000/art-185.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-0000/art-186.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-0000/art-187.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-0000/art-188.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-0000/art-189.md)
+  - [Article 190](articles-0000/art-190.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-0000/art-191.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-0000/art-192.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-0000/art-193.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-0000/art-194.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-0000/art-195.md)
+  - [Article 196](articles-0000/art-196.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-0000/art-197.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-0000/art-198.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-0000/art-199.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-0000/art-200.md)
+  - [Article 201](articles-0000/art-201.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-0000/art-202.md)
+  - [Article 203](articles-0000/art-203.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-0000/art-204.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-0000/art-205.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-0000/art-206.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-0000/art-207.md)
+  - [Article 208](articles-0000/art-208.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-0000/art-209.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-0000/art-210.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-0000/art-211.md)
+  - [Article 212](articles-0000/art-212.md)
+  - [Article 213](articles-0000/art-213.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-0000/art-214.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-0000/art-215.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-0000/art-216.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-0000/art-217.md)
+  - [Article 218](articles-0000/art-218.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-0000/art-219.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-0000/art-220.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-0000/art-221.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-0000/art-222.md)
+  - [Article 223](articles-0000/art-223.md)
+  - [Article 224](articles-0000/art-224.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-0000/art-225.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-0000/art-226.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-0000/art-227.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-0000/art-228.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-0000/art-229.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-0000/art-230.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-0000/art-231.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-0000/art-232.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-0000/art-233.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-0000/art-234.md)
+  - [Article 235](articles-0000/art-235.md)
+  - [Article 236](articles-0000/art-236.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-0000/art-237.md)
+  - [Article 238](articles-0000/art-238.md)
+  - [Article 1er](articles-0000/art-001-2.md)
+- Titre I : Des attributions
+  - [Article 2](articles-0000/art-002-2.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-0000/art-003-2.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-0000/art-004-2.md)
+  - [Article 5](articles-0000/art-005-2.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-0000/art-006-2.md)
+  - [Article 7](articles-0000/art-007-2.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-0000/art-008-2.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-0000/art-009-2.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-0000/art-010-2.md)
+  - [Article 11](articles-0000/art-011-2.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-0000/art-012-2.md)
+  - [Article 13](articles-0000/art-013-2.md)
+  - [Article 14](articles-0000/art-014-2.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-0000/art-015-2.md)
+  - [Article 16](articles-0000/art-016-2.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-0000/art-017-2.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-0000/art-018-2.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-0000/art-019-2.md)
+  - [Article 20](articles-0000/art-020-2.md)
+  - [Article 21](articles-0000/art-021-2.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-0000/art-022-2.md)
+  - [Article 23](articles-0000/art-023-2.md)
+  - [Article 24](articles-0000/art-024-2.md)
+  - [Article 25](articles-0000/art-025-2.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-0000/art-026-2.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-0000/art-027-2.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-0000/art-028-2.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-0000/art-029-2.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-0000/art-030-2.md)
+  - [Article 31](articles-0000/art-031-2.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-0000/art-032-2.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-0000/art-033-2.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-0000/art-034-2.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-0000/art-035-2.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-0000/art-036-2.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-0000/art-037-2.md)
+  - [Article 38](articles-0000/art-038-2.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-0000/art-039-2.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-0000/art-040-2.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-0000/art-041-2.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-0000/art-042-2.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-0000/art-043-2.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-0000/art-044-2.md)
+  - [Article 45](articles-0000/art-045-2.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-0000/art-046-2.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-0000/art-047-2.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-0000/art-048-2.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-0000/art-049-2.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-0000/art-050-2.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-0000/art-051-2.md)
+  - [Article 52](articles-0000/art-052-2.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-0000/art-053-2.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-0000/art-054-2.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-0000/art-055-2.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-0000/art-056-2.md)
+  - [Article 57](articles-0000/art-057-2.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-0000/art-058-2.md)
+  - [Article 59](articles-0000/art-059-2.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-0000/art-060-2.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-0000/art-061-2.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-0000/art-062-2.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-0000/art-063-2.md)
+  - [Article 64](articles-0000/art-064-2.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-0000/art-065-2.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-0000/art-066-2.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-0000/art-067-2.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-0000/art-068-2.md)
+  - [Article 69](articles-0000/art-069-2.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-0000/art-070-2.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-0000/art-071-2.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-0000/art-072-2.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-0000/art-073-2.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-0000/art-074-2.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-0000/art-075-2.md)
+  - [Article 76](articles-0000/art-076-2.md)
+  - [Article 77](articles-0000/art-077-2.md)
+  - [Article 78](articles-0000/art-078-2.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-0000/art-079-2.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-0000/art-080-2.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-0000/art-081-2.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-0000/art-082-2.md)
+  - [Article 83](articles-0000/art-083-2.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-0000/art-084-2.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-0000/art-085-2.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-0000/art-086-2.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-0000/art-087-2.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-0000/art-088-2.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-0000/art-089-2.md)
+  - [Article 90](articles-0000/art-090-2.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-0000/art-091-2.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-0000/art-092-2.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-0000/art-093-2.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-0000/art-094-2.md)
+  - [Article 95](articles-0000/art-095-2.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-0000/art-096-2.md)
+  - [Article 97](articles-0000/art-097-2.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-0000/art-098-2.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-0000/art-099-2.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-0000/art-100-2.md)
+  - [Article 101](articles-0000/art-101-2.md)
+  - [Article 102](articles-0000/art-102-2.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-0000/art-103-2.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-0000/art-104-2.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-0000/art-105-2.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-0000/art-106-2.md)
+  - [Article 107](articles-0000/art-107-2.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-0000/art-108-2.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-0000/art-109-2.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-0000/art-110-2.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-0000/art-111-2.md)
+  - [Article 112](articles-0000/art-112-2.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-0000/art-113-2.md)
+  - [Article 114](articles-0000/art-114-2.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-0000/art-115-2.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-0000/art-116-2.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-0000/art-117-2.md)
+  - [Article 118](articles-0000/art-118-2.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-0000/art-119-2.md)
+  - [Article 120](articles-0000/art-120-2.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-0000/art-121-2.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-0000/art-122-2.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-0000/art-123-2.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-0000/art-124-2.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-0000/art-125-2.md)
+  - [Article 126](articles-0000/art-126-2.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-0000/art-127-2.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-0000/art-128-2.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-0000/art-129-2.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-0000/art-130-2.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-0000/art-131-2.md)
+  - [Article 132](articles-0000/art-132-2.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-0000/art-133-2.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-0000/art-134-2.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-0000/art-135-2.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-0000/art-136-2.md)
+  - [Article 137](articles-0000/art-137-2.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-0000/art-138-2.md)
+  - [Article 139](articles-0000/art-139-2.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-0000/art-140-2.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-0000/art-141-2.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-0000/art-142-2.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-0000/art-143-2.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-0000/art-144-2.md)
+  - [Article 145](articles-0000/art-145-2.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-0000/art-146-2.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-0000/art-147-2.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-0000/art-148-2.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-0000/art-149-2.md)
+  - [Article 150](articles-0000/art-150-2.md)
+  - [Article 151](articles-0000/art-151-2.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-0000/art-152-2.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-0000/art-153-2.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-0000/art-154-2.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-0000/art-155-2.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-0000/art-156-2.md)
+  - [Article 157](articles-0000/art-157-2.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-0000/art-158-2.md)
+  - [Article 159](articles-0000/art-159-2.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-0000/art-160-2.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-0000/art-161-2.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-0000/art-162-2.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-0000/art-163-2.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-0000/art-164-2.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-0000/art-165-2.md)
+  - [Article 166](articles-0000/art-166-2.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-0000/art-167-2.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-0000/art-168-2.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-0000/art-169-2.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-0000/art-170-2.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-0000/art-171-2.md)
+  - [Article 172](articles-0000/art-172-2.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-0000/art-173-2.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-0000/art-174-2.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-0000/art-175-2.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-0000/art-176-2.md)
+  - [Article 177](articles-0000/art-177-2.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-0000/art-178-2.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-0000/art-179-2.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-0000/art-180-2.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-0000/art-181-2.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-0000/art-182-2.md)
+  - [Article 183](articles-0000/art-183-2.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-0000/art-184-2.md)
+  - [Article 185](articles-0000/art-185-2.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-0000/art-186-2.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-0000/art-187-2.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-0000/art-188-2.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-0000/art-189-2.md)
+  - [Article 190](articles-0000/art-190-2.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-0000/art-191-2.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-0000/art-192-2.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-0000/art-193-2.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-0000/art-194-2.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-0000/art-195-2.md)
+  - [Article 196](articles-0000/art-196-2.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-0000/art-197-2.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-0000/art-198-2.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-0000/art-199-2.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-0000/art-200-2.md)
+  - [Article 201](articles-0000/art-201-2.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-0000/art-202-2.md)
+  - [Article 203](articles-0000/art-203-2.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-0000/art-204-2.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-0000/art-205-2.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-0000/art-206-2.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-0000/art-207-2.md)
+  - [Article 208](articles-0000/art-208-2.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-0000/art-209-2.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-0000/art-210-2.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-0000/art-211-2.md)
+  - [Article 212](articles-0000/art-212-2.md)
+  - [Article 213](articles-0000/art-213-2.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-0000/art-214-2.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-0000/art-215-2.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-0000/art-216-2.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-0000/art-217-2.md)
+  - [Article 218](articles-0000/art-218-2.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-0000/art-219-2.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-0000/art-220-2.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-0000/art-221-2.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-0000/art-222-2.md)
+  - [Article 223](articles-0000/art-223-2.md)
+  - [Article 224](articles-0000/art-224-2.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-0000/art-225-2.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-0000/art-226-2.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-0000/art-227-2.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-0000/art-228-2.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-0000/art-229-2.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-0000/art-230-2.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-0000/art-231-2.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-0000/art-232-2.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-0000/art-233-2.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-0000/art-234-2.md)
+  - [Article 235](articles-0000/art-235-2.md)
+  - [Article 236](articles-0000/art-236-2.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-0000/art-237-2.md)
+  - [Article 238](articles-0000/art-238-2.md)
+  - [Article 1er](articles-0000/art-001-3.md)
+- Titre I : Des attributions
+  - [Article 2](articles-0000/art-002-3.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-0000/art-003-3.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-0000/art-004-3.md)
+  - [Article 5](articles-0000/art-005-3.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-0000/art-006-3.md)
+  - [Article 7](articles-0000/art-007-3.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-0000/art-008-3.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-0000/art-009-3.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-0000/art-010-3.md)
+  - [Article 11](articles-0000/art-011-3.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-0000/art-012-3.md)
+  - [Article 13](articles-0000/art-013-3.md)
+  - [Article 14](articles-0000/art-014-3.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-0000/art-015-3.md)
+  - [Article 16](articles-0000/art-016-3.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-0000/art-017-3.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-0000/art-018-3.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-0000/art-019-3.md)
+  - [Article 20](articles-0000/art-020-3.md)
+  - [Article 21](articles-0000/art-021-3.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-0000/art-022-3.md)
+  - [Article 23](articles-0000/art-023-3.md)
+  - [Article 24](articles-0000/art-024-3.md)
+  - [Article 25](articles-0500/art-025-3.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-0500/art-026-3.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-0500/art-027-3.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-0500/art-028-3.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-0500/art-029-3.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-0500/art-030-3.md)
+  - [Article 31](articles-0500/art-031-3.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-0500/art-032-3.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-0500/art-033-3.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-0500/art-034-3.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-0500/art-035-3.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-0500/art-036-3.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-0500/art-037-3.md)
+  - [Article 38](articles-0500/art-038-3.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-0500/art-039-3.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-0500/art-040-3.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-0500/art-041-3.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-0500/art-042-3.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-0500/art-043-3.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-0500/art-044-3.md)
+  - [Article 45](articles-0500/art-045-3.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-0500/art-046-3.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-0500/art-047-3.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-0500/art-048-3.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-0500/art-049-3.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-0500/art-050-3.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-0500/art-051-3.md)
+  - [Article 52](articles-0500/art-052-3.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-0500/art-053-3.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-0500/art-054-3.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-0500/art-055-3.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-0500/art-056-3.md)
+  - [Article 57](articles-0500/art-057-3.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-0500/art-058-3.md)
+  - [Article 59](articles-0500/art-059-3.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-0500/art-060-3.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-0500/art-061-3.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-0500/art-062-3.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-0500/art-063-3.md)
+  - [Article 64](articles-0500/art-064-3.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-0500/art-065-3.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-0500/art-066-3.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-0500/art-067-3.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-0500/art-068-3.md)
+  - [Article 69](articles-0500/art-069-3.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-0500/art-070-3.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-0500/art-071-3.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-0500/art-072-3.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-0500/art-073-3.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-0500/art-074-3.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-0500/art-075-3.md)
+  - [Article 76](articles-0500/art-076-3.md)
+  - [Article 77](articles-0500/art-077-3.md)
+  - [Article 78](articles-0500/art-078-3.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-0500/art-079-3.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-0500/art-080-3.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-0500/art-081-3.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-0500/art-082-3.md)
+  - [Article 83](articles-0500/art-083-3.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-0500/art-084-3.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-0500/art-085-3.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-0500/art-086-3.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-0500/art-087-3.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-0500/art-088-3.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-0500/art-089-3.md)
+  - [Article 90](articles-0500/art-090-3.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-0500/art-091-3.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-0500/art-092-3.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-0500/art-093-3.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-0500/art-094-3.md)
+  - [Article 95](articles-0500/art-095-3.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-0500/art-096-3.md)
+  - [Article 97](articles-0500/art-097-3.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-0500/art-098-3.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-0500/art-099-3.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-0500/art-100-3.md)
+  - [Article 101](articles-0500/art-101-3.md)
+  - [Article 102](articles-0500/art-102-3.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-0500/art-103-3.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-0500/art-104-3.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-0500/art-105-3.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-0500/art-106-3.md)
+  - [Article 107](articles-0500/art-107-3.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-0500/art-108-3.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-0500/art-109-3.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-0500/art-110-3.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-0500/art-111-3.md)
+  - [Article 112](articles-0500/art-112-3.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-0500/art-113-3.md)
+  - [Article 114](articles-0500/art-114-3.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-0500/art-115-3.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-0500/art-116-3.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-0500/art-117-3.md)
+  - [Article 118](articles-0500/art-118-3.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-0500/art-119-3.md)
+  - [Article 120](articles-0500/art-120-3.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-0500/art-121-3.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-0500/art-122-3.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-0500/art-123-3.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-0500/art-124-3.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-0500/art-125-3.md)
+  - [Article 126](articles-0500/art-126-3.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-0500/art-127-3.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-0500/art-128-3.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-0500/art-129-3.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-0500/art-130-3.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-0500/art-131-3.md)
+  - [Article 132](articles-0500/art-132-3.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-0500/art-133-3.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-0500/art-134-3.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-0500/art-135-3.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-0500/art-136-3.md)
+  - [Article 137](articles-0500/art-137-3.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-0500/art-138-3.md)
+  - [Article 139](articles-0500/art-139-3.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-0500/art-140-3.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-0500/art-141-3.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-0500/art-142-3.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-0500/art-143-3.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-0500/art-144-3.md)
+  - [Article 145](articles-0500/art-145-3.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-0500/art-146-3.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-0500/art-147-3.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-0500/art-148-3.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-0500/art-149-3.md)
+  - [Article 150](articles-0500/art-150-3.md)
+  - [Article 151](articles-0500/art-151-3.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-0500/art-152-3.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-0500/art-153-3.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-0500/art-154-3.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-0500/art-155-3.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-0500/art-156-3.md)
+  - [Article 157](articles-0500/art-157-3.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-0500/art-158-3.md)
+  - [Article 159](articles-0500/art-159-3.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-0500/art-160-3.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-0500/art-161-3.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-0500/art-162-3.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-0500/art-163-3.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-0500/art-164-3.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-0500/art-165-3.md)
+  - [Article 166](articles-0500/art-166-3.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-0500/art-167-3.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-0500/art-168-3.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-0500/art-169-3.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-0500/art-170-3.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-0500/art-171-3.md)
+  - [Article 172](articles-0500/art-172-3.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-0500/art-173-3.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-0500/art-174-3.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-0500/art-175-3.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-0500/art-176-3.md)
+  - [Article 177](articles-0500/art-177-3.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-0500/art-178-3.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-0500/art-179-3.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-0500/art-180-3.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-0500/art-181-3.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-0500/art-182-3.md)
+  - [Article 183](articles-0500/art-183-3.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-0500/art-184-3.md)
+  - [Article 185](articles-0500/art-185-3.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-0500/art-186-3.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-0500/art-187-3.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-0500/art-188-3.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-0500/art-189-3.md)
+  - [Article 190](articles-0500/art-190-3.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-0500/art-191-3.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-0500/art-192-3.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-0500/art-193-3.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-0500/art-194-3.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-0500/art-195-3.md)
+  - [Article 196](articles-0500/art-196-3.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-0500/art-197-3.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-0500/art-198-3.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-0500/art-199-3.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-0500/art-200-3.md)
+  - [Article 201](articles-0500/art-201-3.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-0500/art-202-3.md)
+  - [Article 203](articles-0500/art-203-3.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-0500/art-204-3.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-0500/art-205-3.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-0500/art-206-3.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-0500/art-207-3.md)
+  - [Article 208](articles-0500/art-208-3.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-0500/art-209-3.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-0500/art-210-3.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-0500/art-211-3.md)
+  - [Article 212](articles-0500/art-212-3.md)
+  - [Article 213](articles-0500/art-213-3.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-0500/art-214-3.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-0500/art-215-3.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-0500/art-216-3.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-0500/art-217-3.md)
+  - [Article 218](articles-0500/art-218-3.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-0500/art-219-3.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-0500/art-220-3.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-0500/art-221-3.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-0500/art-222-3.md)
+  - [Article 223](articles-0500/art-223-3.md)
+  - [Article 224](articles-0500/art-224-3.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-0500/art-225-3.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-0500/art-226-3.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-0500/art-227-3.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-0500/art-228-3.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-0500/art-229-3.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-0500/art-230-3.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-0500/art-231-3.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-0500/art-232-3.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-0500/art-233-3.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-0500/art-234-3.md)
+  - [Article 235](articles-0500/art-235-3.md)
+  - [Article 236](articles-0500/art-236-3.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-0500/art-237-3.md)
+  - [Article 238](articles-0500/art-238-3.md)
+  - [Article 1er](articles-0500/art-001-4.md)
+- Titre I : Des attributions
+  - [Article 2](articles-0500/art-002-4.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-0500/art-003-4.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-0500/art-004-4.md)
+  - [Article 5](articles-0500/art-005-4.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-0500/art-006-4.md)
+  - [Article 7](articles-0500/art-007-4.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-0500/art-008-4.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-0500/art-009-4.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-0500/art-010-4.md)
+  - [Article 11](articles-0500/art-011-4.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-0500/art-012-4.md)
+  - [Article 13](articles-0500/art-013-4.md)
+  - [Article 14](articles-0500/art-014-4.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-0500/art-015-4.md)
+  - [Article 16](articles-0500/art-016-4.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-0500/art-017-4.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-0500/art-018-4.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-0500/art-019-4.md)
+  - [Article 20](articles-0500/art-020-4.md)
+  - [Article 21](articles-0500/art-021-4.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-0500/art-022-4.md)
+  - [Article 23](articles-0500/art-023-4.md)
+  - [Article 24](articles-0500/art-024-4.md)
+  - [Article 25](articles-0500/art-025-4.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-0500/art-026-4.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-0500/art-027-4.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-0500/art-028-4.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-0500/art-029-4.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-0500/art-030-4.md)
+  - [Article 31](articles-0500/art-031-4.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-0500/art-032-4.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-0500/art-033-4.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-0500/art-034-4.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-0500/art-035-4.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-0500/art-036-4.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-0500/art-037-4.md)
+  - [Article 38](articles-0500/art-038-4.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-0500/art-039-4.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-0500/art-040-4.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-0500/art-041-4.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-0500/art-042-4.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-0500/art-043-4.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-0500/art-044-4.md)
+  - [Article 45](articles-0500/art-045-4.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-0500/art-046-4.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-0500/art-047-4.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-0500/art-048-4.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-0500/art-049-4.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-0500/art-050-4.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-0500/art-051-4.md)
+  - [Article 52](articles-0500/art-052-4.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-0500/art-053-4.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-0500/art-054-4.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-0500/art-055-4.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-0500/art-056-4.md)
+  - [Article 57](articles-0500/art-057-4.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-0500/art-058-4.md)
+  - [Article 59](articles-0500/art-059-4.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-0500/art-060-4.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-0500/art-061-4.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-0500/art-062-4.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-0500/art-063-4.md)
+  - [Article 64](articles-0500/art-064-4.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-0500/art-065-4.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-0500/art-066-4.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-0500/art-067-4.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-0500/art-068-4.md)
+  - [Article 69](articles-0500/art-069-4.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-0500/art-070-4.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-0500/art-071-4.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-0500/art-072-4.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-0500/art-073-4.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-0500/art-074-4.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-0500/art-075-4.md)
+  - [Article 76](articles-0500/art-076-4.md)
+  - [Article 77](articles-0500/art-077-4.md)
+  - [Article 78](articles-0500/art-078-4.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-0500/art-079-4.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-0500/art-080-4.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-0500/art-081-4.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-0500/art-082-4.md)
+  - [Article 83](articles-0500/art-083-4.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-0500/art-084-4.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-0500/art-085-4.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-0500/art-086-4.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-0500/art-087-4.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-0500/art-088-4.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-0500/art-089-4.md)
+  - [Article 90](articles-0500/art-090-4.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-0500/art-091-4.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-0500/art-092-4.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-0500/art-093-4.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-0500/art-094-4.md)
+  - [Article 95](articles-0500/art-095-4.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-0500/art-096-4.md)
+  - [Article 97](articles-0500/art-097-4.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-0500/art-098-4.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-0500/art-099-4.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-0500/art-100-4.md)
+  - [Article 101](articles-0500/art-101-4.md)
+  - [Article 102](articles-0500/art-102-4.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-0500/art-103-4.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-0500/art-104-4.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-0500/art-105-4.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-0500/art-106-4.md)
+  - [Article 107](articles-0500/art-107-4.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-0500/art-108-4.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-0500/art-109-4.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-0500/art-110-4.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-0500/art-111-4.md)
+  - [Article 112](articles-0500/art-112-4.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-0500/art-113-4.md)
+  - [Article 114](articles-0500/art-114-4.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-0500/art-115-4.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-0500/art-116-4.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-0500/art-117-4.md)
+  - [Article 118](articles-0500/art-118-4.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-0500/art-119-4.md)
+  - [Article 120](articles-0500/art-120-4.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-0500/art-121-4.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-0500/art-122-4.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-0500/art-123-4.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-0500/art-124-4.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-0500/art-125-4.md)
+  - [Article 126](articles-0500/art-126-4.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-0500/art-127-4.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-0500/art-128-4.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-0500/art-129-4.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-0500/art-130-4.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-0500/art-131-4.md)
+  - [Article 132](articles-0500/art-132-4.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-0500/art-133-4.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-0500/art-134-4.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-0500/art-135-4.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-0500/art-136-4.md)
+  - [Article 137](articles-0500/art-137-4.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-0500/art-138-4.md)
+  - [Article 139](articles-0500/art-139-4.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-0500/art-140-4.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-0500/art-141-4.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-0500/art-142-4.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-0500/art-143-4.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-0500/art-144-4.md)
+  - [Article 145](articles-0500/art-145-4.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-0500/art-146-4.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-0500/art-147-4.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-0500/art-148-4.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-0500/art-149-4.md)
+  - [Article 150](articles-0500/art-150-4.md)
+  - [Article 151](articles-0500/art-151-4.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-0500/art-152-4.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-0500/art-153-4.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-0500/art-154-4.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-0500/art-155-4.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-0500/art-156-4.md)
+  - [Article 157](articles-0500/art-157-4.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-0500/art-158-4.md)
+  - [Article 159](articles-0500/art-159-4.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-0500/art-160-4.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-0500/art-161-4.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-0500/art-162-4.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-0500/art-163-4.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-0500/art-164-4.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-0500/art-165-4.md)
+  - [Article 166](articles-0500/art-166-4.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-0500/art-167-4.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-0500/art-168-4.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-0500/art-169-4.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-0500/art-170-4.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-0500/art-171-4.md)
+  - [Article 172](articles-0500/art-172-4.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-0500/art-173-4.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-0500/art-174-4.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-0500/art-175-4.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-0500/art-176-4.md)
+  - [Article 177](articles-0500/art-177-4.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-0500/art-178-4.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-0500/art-179-4.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-0500/art-180-4.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-0500/art-181-4.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-0500/art-182-4.md)
+  - [Article 183](articles-0500/art-183-4.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-0500/art-184-4.md)
+  - [Article 185](articles-0500/art-185-4.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-0500/art-186-4.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-0500/art-187-4.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-0500/art-188-4.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-0500/art-189-4.md)
+  - [Article 190](articles-0500/art-190-4.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-0500/art-191-4.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-0500/art-192-4.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-0500/art-193-4.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-0500/art-194-4.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-0500/art-195-4.md)
+  - [Article 196](articles-0500/art-196-4.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-0500/art-197-4.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-0500/art-198-4.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-0500/art-199-4.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-0500/art-200-4.md)
+  - [Article 201](articles-0500/art-201-4.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-0500/art-202-4.md)
+  - [Article 203](articles-0500/art-203-4.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-0500/art-204-4.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-0500/art-205-4.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-0500/art-206-4.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-0500/art-207-4.md)
+  - [Article 208](articles-0500/art-208-4.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-0500/art-209-4.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-0500/art-210-4.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-0500/art-211-4.md)
+  - [Article 212](articles-0500/art-212-4.md)
+  - [Article 213](articles-0500/art-213-4.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-0500/art-214-4.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-0500/art-215-4.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-0500/art-216-4.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-0500/art-217-4.md)
+  - [Article 218](articles-0500/art-218-4.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-0500/art-219-4.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-0500/art-220-4.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-0500/art-221-4.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-0500/art-222-4.md)
+  - [Article 223](articles-0500/art-223-4.md)
+  - [Article 224](articles-0500/art-224-4.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-0500/art-225-4.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-0500/art-226-4.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-0500/art-227-4.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-0500/art-228-4.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-0500/art-229-4.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-0500/art-230-4.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-0500/art-231-4.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-0500/art-232-4.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-0500/art-233-4.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-0500/art-234-4.md)
+  - [Article 235](articles-0500/art-235-4.md)
+  - [Article 236](articles-0500/art-236-4.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-0500/art-237-4.md)
+  - [Article 238](articles-0500/art-238-4.md)
+  - [Article 1er](articles-0500/art-001-5.md)
+- Titre I : Des attributions
+  - [Article 2](articles-0500/art-002-5.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-0500/art-003-5.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-0500/art-004-5.md)
+  - [Article 5](articles-0500/art-005-5.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-0500/art-006-5.md)
+  - [Article 7](articles-0500/art-007-5.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-0500/art-008-5.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-0500/art-009-5.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-0500/art-010-5.md)
+  - [Article 11](articles-0500/art-011-5.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-0500/art-012-5.md)
+  - [Article 13](articles-0500/art-013-5.md)
+  - [Article 14](articles-0500/art-014-5.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-0500/art-015-5.md)
+  - [Article 16](articles-0500/art-016-5.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-0500/art-017-5.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-0500/art-018-5.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-0500/art-019-5.md)
+  - [Article 20](articles-0500/art-020-5.md)
+  - [Article 21](articles-0500/art-021-5.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-0500/art-022-5.md)
+  - [Article 23](articles-0500/art-023-5.md)
+  - [Article 24](articles-0500/art-024-5.md)
+  - [Article 25](articles-0500/art-025-5.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-0500/art-026-5.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-0500/art-027-5.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-0500/art-028-5.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-0500/art-029-5.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-0500/art-030-5.md)
+  - [Article 31](articles-0500/art-031-5.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-0500/art-032-5.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-0500/art-033-5.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-0500/art-034-5.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-0500/art-035-5.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-0500/art-036-5.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-0500/art-037-5.md)
+  - [Article 38](articles-0500/art-038-5.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-0500/art-039-5.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-0500/art-040-5.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-0500/art-041-5.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-0500/art-042-5.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-0500/art-043-5.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-0500/art-044-5.md)
+  - [Article 45](articles-0500/art-045-5.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-0500/art-046-5.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-0500/art-047-5.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-0500/art-048-5.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-1000/art-049-5.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-1000/art-050-5.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-1000/art-051-5.md)
+  - [Article 52](articles-1000/art-052-5.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-1000/art-053-5.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-1000/art-054-5.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-1000/art-055-5.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-1000/art-056-5.md)
+  - [Article 57](articles-1000/art-057-5.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-1000/art-058-5.md)
+  - [Article 59](articles-1000/art-059-5.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-1000/art-060-5.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-1000/art-061-5.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-1000/art-062-5.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-1000/art-063-5.md)
+  - [Article 64](articles-1000/art-064-5.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-1000/art-065-5.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-1000/art-066-5.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-1000/art-067-5.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-1000/art-068-5.md)
+  - [Article 69](articles-1000/art-069-5.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-1000/art-070-5.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-1000/art-071-5.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-1000/art-072-5.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-1000/art-073-5.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-1000/art-074-5.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-1000/art-075-5.md)
+  - [Article 76](articles-1000/art-076-5.md)
+  - [Article 77](articles-1000/art-077-5.md)
+  - [Article 78](articles-1000/art-078-5.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-1000/art-079-5.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-1000/art-080-5.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-1000/art-081-5.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-1000/art-082-5.md)
+  - [Article 83](articles-1000/art-083-5.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-1000/art-084-5.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-1000/art-085-5.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-1000/art-086-5.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-1000/art-087-5.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-1000/art-088-5.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-1000/art-089-5.md)
+  - [Article 90](articles-1000/art-090-5.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-1000/art-091-5.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-1000/art-092-5.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-1000/art-093-5.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-1000/art-094-5.md)
+  - [Article 95](articles-1000/art-095-5.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-1000/art-096-5.md)
+  - [Article 97](articles-1000/art-097-5.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-1000/art-098-5.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-1000/art-099-5.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-1000/art-100-5.md)
+  - [Article 101](articles-1000/art-101-5.md)
+  - [Article 102](articles-1000/art-102-5.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-1000/art-103-5.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-1000/art-104-5.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-1000/art-105-5.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-1000/art-106-5.md)
+  - [Article 107](articles-1000/art-107-5.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-1000/art-108-5.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-1000/art-109-5.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-1000/art-110-5.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-1000/art-111-5.md)
+  - [Article 112](articles-1000/art-112-5.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-1000/art-113-5.md)
+  - [Article 114](articles-1000/art-114-5.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-1000/art-115-5.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-1000/art-116-5.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-1000/art-117-5.md)
+  - [Article 118](articles-1000/art-118-5.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-1000/art-119-5.md)
+  - [Article 120](articles-1000/art-120-5.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-1000/art-121-5.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-1000/art-122-5.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-1000/art-123-5.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-1000/art-124-5.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-1000/art-125-5.md)
+  - [Article 126](articles-1000/art-126-5.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-1000/art-127-5.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-1000/art-128-5.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-1000/art-129-5.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-1000/art-130-5.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-1000/art-131-5.md)
+  - [Article 132](articles-1000/art-132-5.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-1000/art-133-5.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-1000/art-134-5.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-1000/art-135-5.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-1000/art-136-5.md)
+  - [Article 137](articles-1000/art-137-5.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-1000/art-138-5.md)
+  - [Article 139](articles-1000/art-139-5.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-1000/art-140-5.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-1000/art-141-5.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-1000/art-142-5.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-1000/art-143-5.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-1000/art-144-5.md)
+  - [Article 145](articles-1000/art-145-5.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-1000/art-146-5.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-1000/art-147-5.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-1000/art-148-5.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-1000/art-149-5.md)
+  - [Article 150](articles-1000/art-150-5.md)
+  - [Article 151](articles-1000/art-151-5.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-1000/art-152-5.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-1000/art-153-5.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-1000/art-154-5.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-1000/art-155-5.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-1000/art-156-5.md)
+  - [Article 157](articles-1000/art-157-5.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-1000/art-158-5.md)
+  - [Article 159](articles-1000/art-159-5.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-1000/art-160-5.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-1000/art-161-5.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-1000/art-162-5.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-1000/art-163-5.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-1000/art-164-5.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-1000/art-165-5.md)
+  - [Article 166](articles-1000/art-166-5.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-1000/art-167-5.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-1000/art-168-5.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-1000/art-169-5.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-1000/art-170-5.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-1000/art-171-5.md)
+  - [Article 172](articles-1000/art-172-5.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-1000/art-173-5.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-1000/art-174-5.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-1000/art-175-5.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-1000/art-176-5.md)
+  - [Article 177](articles-1000/art-177-5.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-1000/art-178-5.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-1000/art-179-5.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-1000/art-180-5.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-1000/art-181-5.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-1000/art-182-5.md)
+  - [Article 183](articles-1000/art-183-5.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-1000/art-184-5.md)
+  - [Article 185](articles-1000/art-185-5.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-1000/art-186-5.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-1000/art-187-5.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-1000/art-188-5.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-1000/art-189-5.md)
+  - [Article 190](articles-1000/art-190-5.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-1000/art-191-5.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-1000/art-192-5.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-1000/art-193-5.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-1000/art-194-5.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-1000/art-195-5.md)
+  - [Article 196](articles-1000/art-196-5.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-1000/art-197-5.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-1000/art-198-5.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-1000/art-199-5.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-1000/art-200-5.md)
+  - [Article 201](articles-1000/art-201-5.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-1000/art-202-5.md)
+  - [Article 203](articles-1000/art-203-5.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-1000/art-204-5.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-1000/art-205-5.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-1000/art-206-5.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-1000/art-207-5.md)
+  - [Article 208](articles-1000/art-208-5.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-1000/art-209-5.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-1000/art-210-5.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-1000/art-211-5.md)
+  - [Article 212](articles-1000/art-212-5.md)
+  - [Article 213](articles-1000/art-213-5.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-1000/art-214-5.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-1000/art-215-5.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-1000/art-216-5.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-1000/art-217-5.md)
+  - [Article 218](articles-1000/art-218-5.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-1000/art-219-5.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-1000/art-220-5.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-1000/art-221-5.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-1000/art-222-5.md)
+  - [Article 223](articles-1000/art-223-5.md)
+  - [Article 224](articles-1000/art-224-5.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-1000/art-225-5.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-1000/art-226-5.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-1000/art-227-5.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-1000/art-228-5.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-1000/art-229-5.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-1000/art-230-5.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-1000/art-231-5.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-1000/art-232-5.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-1000/art-233-5.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-1000/art-234-5.md)
+  - [Article 235](articles-1000/art-235-5.md)
+  - [Article 236](articles-1000/art-236-5.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-1000/art-237-5.md)
+  - [Article 238](articles-1000/art-238-5.md)
+  - [Article 1er](articles-1000/art-001-6.md)
+- Titre I : Des attributions
+  - [Article 2](articles-1000/art-002-6.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-1000/art-003-6.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-1000/art-004-6.md)
+  - [Article 5](articles-1000/art-005-6.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-1000/art-006-6.md)
+  - [Article 7](articles-1000/art-007-6.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-1000/art-008-6.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-1000/art-009-6.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-1000/art-010-6.md)
+  - [Article 11](articles-1000/art-011-6.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-1000/art-012-6.md)
+  - [Article 13](articles-1000/art-013-6.md)
+  - [Article 14](articles-1000/art-014-6.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-1000/art-015-6.md)
+  - [Article 16](articles-1000/art-016-6.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-1000/art-017-6.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-1000/art-018-6.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-1000/art-019-6.md)
+  - [Article 20](articles-1000/art-020-6.md)
+  - [Article 21](articles-1000/art-021-6.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-1000/art-022-6.md)
+  - [Article 23](articles-1000/art-023-6.md)
+  - [Article 24](articles-1000/art-024-6.md)
+  - [Article 25](articles-1000/art-025-6.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-1000/art-026-6.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-1000/art-027-6.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-1000/art-028-6.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-1000/art-029-6.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-1000/art-030-6.md)
+  - [Article 31](articles-1000/art-031-6.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-1000/art-032-6.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-1000/art-033-6.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-1000/art-034-6.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-1000/art-035-6.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-1000/art-036-6.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-1000/art-037-6.md)
+  - [Article 38](articles-1000/art-038-6.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-1000/art-039-6.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-1000/art-040-6.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-1000/art-041-6.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-1000/art-042-6.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-1000/art-043-6.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-1000/art-044-6.md)
+  - [Article 45](articles-1000/art-045-6.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-1000/art-046-6.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-1000/art-047-6.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-1000/art-048-6.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-1000/art-049-6.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-1000/art-050-6.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-1000/art-051-6.md)
+  - [Article 52](articles-1000/art-052-6.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-1000/art-053-6.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-1000/art-054-6.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-1000/art-055-6.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-1000/art-056-6.md)
+  - [Article 57](articles-1000/art-057-6.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-1000/art-058-6.md)
+  - [Article 59](articles-1000/art-059-6.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-1000/art-060-6.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-1000/art-061-6.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-1000/art-062-6.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-1000/art-063-6.md)
+  - [Article 64](articles-1000/art-064-6.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-1000/art-065-6.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-1000/art-066-6.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-1000/art-067-6.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-1000/art-068-6.md)
+  - [Article 69](articles-1000/art-069-6.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-1000/art-070-6.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-1000/art-071-6.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-1000/art-072-6.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-1000/art-073-6.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-1000/art-074-6.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-1000/art-075-6.md)
+  - [Article 76](articles-1000/art-076-6.md)
+  - [Article 77](articles-1000/art-077-6.md)
+  - [Article 78](articles-1000/art-078-6.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-1000/art-079-6.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-1000/art-080-6.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-1000/art-081-6.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-1000/art-082-6.md)
+  - [Article 83](articles-1000/art-083-6.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-1000/art-084-6.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-1000/art-085-6.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-1000/art-086-6.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-1000/art-087-6.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-1000/art-088-6.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-1000/art-089-6.md)
+  - [Article 90](articles-1000/art-090-6.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-1000/art-091-6.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-1000/art-092-6.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-1000/art-093-6.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-1000/art-094-6.md)
+  - [Article 95](articles-1000/art-095-6.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-1000/art-096-6.md)
+  - [Article 97](articles-1000/art-097-6.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-1000/art-098-6.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-1000/art-099-6.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-1000/art-100-6.md)
+  - [Article 101](articles-1000/art-101-6.md)
+  - [Article 102](articles-1000/art-102-6.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-1000/art-103-6.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-1000/art-104-6.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-1000/art-105-6.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-1000/art-106-6.md)
+  - [Article 107](articles-1000/art-107-6.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-1000/art-108-6.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-1000/art-109-6.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-1000/art-110-6.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-1000/art-111-6.md)
+  - [Article 112](articles-1000/art-112-6.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-1000/art-113-6.md)
+  - [Article 114](articles-1000/art-114-6.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-1000/art-115-6.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-1000/art-116-6.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-1000/art-117-6.md)
+  - [Article 118](articles-1000/art-118-6.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-1000/art-119-6.md)
+  - [Article 120](articles-1000/art-120-6.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-1000/art-121-6.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-1000/art-122-6.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-1000/art-123-6.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-1000/art-124-6.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-1000/art-125-6.md)
+  - [Article 126](articles-1000/art-126-6.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-1000/art-127-6.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-1000/art-128-6.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-1000/art-129-6.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-1000/art-130-6.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-1000/art-131-6.md)
+  - [Article 132](articles-1000/art-132-6.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-1000/art-133-6.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-1000/art-134-6.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-1000/art-135-6.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-1000/art-136-6.md)
+  - [Article 137](articles-1000/art-137-6.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-1000/art-138-6.md)
+  - [Article 139](articles-1000/art-139-6.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-1000/art-140-6.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-1000/art-141-6.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-1000/art-142-6.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-1000/art-143-6.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-1000/art-144-6.md)
+  - [Article 145](articles-1000/art-145-6.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-1000/art-146-6.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-1000/art-147-6.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-1000/art-148-6.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-1000/art-149-6.md)
+  - [Article 150](articles-1000/art-150-6.md)
+  - [Article 151](articles-1000/art-151-6.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-1000/art-152-6.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-1000/art-153-6.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-1000/art-154-6.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-1000/art-155-6.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-1000/art-156-6.md)
+  - [Article 157](articles-1000/art-157-6.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-1000/art-158-6.md)
+  - [Article 159](articles-1000/art-159-6.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-1000/art-160-6.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-1000/art-161-6.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-1000/art-162-6.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-1000/art-163-6.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-1000/art-164-6.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-1000/art-165-6.md)
+  - [Article 166](articles-1000/art-166-6.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-1000/art-167-6.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-1000/art-168-6.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-1000/art-169-6.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-1000/art-170-6.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-1000/art-171-6.md)
+  - [Article 172](articles-1000/art-172-6.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-1000/art-173-6.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-1000/art-174-6.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-1000/art-175-6.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-1000/art-176-6.md)
+  - [Article 177](articles-1000/art-177-6.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-1000/art-178-6.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-1000/art-179-6.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-1000/art-180-6.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-1000/art-181-6.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-1000/art-182-6.md)
+  - [Article 183](articles-1000/art-183-6.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-1000/art-184-6.md)
+  - [Article 185](articles-1000/art-185-6.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-1000/art-186-6.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-1000/art-187-6.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-1000/art-188-6.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-1000/art-189-6.md)
+  - [Article 190](articles-1000/art-190-6.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-1000/art-191-6.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-1000/art-192-6.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-1000/art-193-6.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-1000/art-194-6.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-1000/art-195-6.md)
+  - [Article 196](articles-1000/art-196-6.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-1000/art-197-6.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-1000/art-198-6.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-1000/art-199-6.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-1000/art-200-6.md)
+  - [Article 201](articles-1000/art-201-6.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-1000/art-202-6.md)
+  - [Article 203](articles-1000/art-203-6.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-1000/art-204-6.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-1000/art-205-6.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-1000/art-206-6.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-1000/art-207-6.md)
+  - [Article 208](articles-1000/art-208-6.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-1000/art-209-6.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-1000/art-210-6.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-1000/art-211-6.md)
+  - [Article 212](articles-1000/art-212-6.md)
+  - [Article 213](articles-1000/art-213-6.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-1000/art-214-6.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-1000/art-215-6.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-1000/art-216-6.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-1000/art-217-6.md)
+  - [Article 218](articles-1000/art-218-6.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-1000/art-219-6.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-1000/art-220-6.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-1000/art-221-6.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-1000/art-222-6.md)
+  - [Article 223](articles-1000/art-223-6.md)
+  - [Article 224](articles-1000/art-224-6.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-1000/art-225-6.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-1000/art-226-6.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-1000/art-227-6.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-1000/art-228-6.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-1000/art-229-6.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-1000/art-230-6.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-1000/art-231-6.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-1000/art-232-6.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-1000/art-233-6.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-1000/art-234-6.md)
+  - [Article 235](articles-1000/art-235-6.md)
+  - [Article 236](articles-1000/art-236-6.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-1000/art-237-6.md)
+  - [Article 238](articles-1000/art-238-6.md)
+  - [Article 1er](articles-1000/art-001-7.md)
+- Titre I : Des attributions
+  - [Article 2](articles-1000/art-002-7.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-1000/art-003-7.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-1000/art-004-7.md)
+  - [Article 5](articles-1000/art-005-7.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-1000/art-006-7.md)
+  - [Article 7](articles-1000/art-007-7.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-1000/art-008-7.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-1000/art-009-7.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-1000/art-010-7.md)
+  - [Article 11](articles-1000/art-011-7.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-1000/art-012-7.md)
+  - [Article 13](articles-1000/art-013-7.md)
+  - [Article 14](articles-1000/art-014-7.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-1000/art-015-7.md)
+  - [Article 16](articles-1000/art-016-7.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-1000/art-017-7.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-1000/art-018-7.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-1000/art-019-7.md)
+  - [Article 20](articles-1000/art-020-7.md)
+  - [Article 21](articles-1000/art-021-7.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-1000/art-022-7.md)
+  - [Article 23](articles-1000/art-023-7.md)
+  - [Article 24](articles-1000/art-024-7.md)
+  - [Article 25](articles-1000/art-025-7.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-1000/art-026-7.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-1000/art-027-7.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-1000/art-028-7.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-1000/art-029-7.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-1000/art-030-7.md)
+  - [Article 31](articles-1000/art-031-7.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-1000/art-032-7.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-1000/art-033-7.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-1000/art-034-7.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-1000/art-035-7.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-1000/art-036-7.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-1000/art-037-7.md)
+  - [Article 38](articles-1000/art-038-7.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-1000/art-039-7.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-1000/art-040-7.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-1000/art-041-7.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-1000/art-042-7.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-1000/art-043-7.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-1000/art-044-7.md)
+  - [Article 45](articles-1000/art-045-7.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-1000/art-046-7.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-1000/art-047-7.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-1000/art-048-7.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-1000/art-049-7.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-1000/art-050-7.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-1000/art-051-7.md)
+  - [Article 52](articles-1000/art-052-7.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-1000/art-053-7.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-1000/art-054-7.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-1000/art-055-7.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-1000/art-056-7.md)
+  - [Article 57](articles-1000/art-057-7.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-1000/art-058-7.md)
+  - [Article 59](articles-1000/art-059-7.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-1000/art-060-7.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-1000/art-061-7.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-1000/art-062-7.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-1000/art-063-7.md)
+  - [Article 64](articles-1000/art-064-7.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-1000/art-065-7.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-1000/art-066-7.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-1000/art-067-7.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-1000/art-068-7.md)
+  - [Article 69](articles-1000/art-069-7.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-1000/art-070-7.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-1000/art-071-7.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-1000/art-072-7.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-1500/art-073-7.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-1500/art-074-7.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-1500/art-075-7.md)
+  - [Article 76](articles-1500/art-076-7.md)
+  - [Article 77](articles-1500/art-077-7.md)
+  - [Article 78](articles-1500/art-078-7.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-1500/art-079-7.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-1500/art-080-7.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-1500/art-081-7.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-1500/art-082-7.md)
+  - [Article 83](articles-1500/art-083-7.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-1500/art-084-7.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-1500/art-085-7.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-1500/art-086-7.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-1500/art-087-7.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-1500/art-088-7.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-1500/art-089-7.md)
+  - [Article 90](articles-1500/art-090-7.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-1500/art-091-7.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-1500/art-092-7.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-1500/art-093-7.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-1500/art-094-7.md)
+  - [Article 95](articles-1500/art-095-7.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-1500/art-096-7.md)
+  - [Article 97](articles-1500/art-097-7.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-1500/art-098-7.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-1500/art-099-7.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-1500/art-100-7.md)
+  - [Article 101](articles-1500/art-101-7.md)
+  - [Article 102](articles-1500/art-102-7.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-1500/art-103-7.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-1500/art-104-7.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-1500/art-105-7.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-1500/art-106-7.md)
+  - [Article 107](articles-1500/art-107-7.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-1500/art-108-7.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-1500/art-109-7.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-1500/art-110-7.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-1500/art-111-7.md)
+  - [Article 112](articles-1500/art-112-7.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-1500/art-113-7.md)
+  - [Article 114](articles-1500/art-114-7.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-1500/art-115-7.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-1500/art-116-7.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-1500/art-117-7.md)
+  - [Article 118](articles-1500/art-118-7.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-1500/art-119-7.md)
+  - [Article 120](articles-1500/art-120-7.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-1500/art-121-7.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-1500/art-122-7.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-1500/art-123-7.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-1500/art-124-7.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-1500/art-125-7.md)
+  - [Article 126](articles-1500/art-126-7.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-1500/art-127-7.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-1500/art-128-7.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-1500/art-129-7.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-1500/art-130-7.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-1500/art-131-7.md)
+  - [Article 132](articles-1500/art-132-7.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-1500/art-133-7.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-1500/art-134-7.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-1500/art-135-7.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-1500/art-136-7.md)
+  - [Article 137](articles-1500/art-137-7.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-1500/art-138-7.md)
+  - [Article 139](articles-1500/art-139-7.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-1500/art-140-7.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-1500/art-141-7.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-1500/art-142-7.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-1500/art-143-7.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-1500/art-144-7.md)
+  - [Article 145](articles-1500/art-145-7.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-1500/art-146-7.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-1500/art-147-7.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-1500/art-148-7.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-1500/art-149-7.md)
+  - [Article 150](articles-1500/art-150-7.md)
+  - [Article 151](articles-1500/art-151-7.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-1500/art-152-7.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-1500/art-153-7.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-1500/art-154-7.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-1500/art-155-7.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-1500/art-156-7.md)
+  - [Article 157](articles-1500/art-157-7.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-1500/art-158-7.md)
+  - [Article 159](articles-1500/art-159-7.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-1500/art-160-7.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-1500/art-161-7.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-1500/art-162-7.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-1500/art-163-7.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-1500/art-164-7.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-1500/art-165-7.md)
+  - [Article 166](articles-1500/art-166-7.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-1500/art-167-7.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-1500/art-168-7.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-1500/art-169-7.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-1500/art-170-7.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-1500/art-171-7.md)
+  - [Article 172](articles-1500/art-172-7.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-1500/art-173-7.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-1500/art-174-7.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-1500/art-175-7.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-1500/art-176-7.md)
+  - [Article 177](articles-1500/art-177-7.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-1500/art-178-7.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-1500/art-179-7.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-1500/art-180-7.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-1500/art-181-7.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-1500/art-182-7.md)
+  - [Article 183](articles-1500/art-183-7.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-1500/art-184-7.md)
+  - [Article 185](articles-1500/art-185-7.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-1500/art-186-7.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-1500/art-187-7.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-1500/art-188-7.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-1500/art-189-7.md)
+  - [Article 190](articles-1500/art-190-7.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-1500/art-191-7.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-1500/art-192-7.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-1500/art-193-7.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-1500/art-194-7.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-1500/art-195-7.md)
+  - [Article 196](articles-1500/art-196-7.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-1500/art-197-7.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-1500/art-198-7.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-1500/art-199-7.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-1500/art-200-7.md)
+  - [Article 201](articles-1500/art-201-7.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-1500/art-202-7.md)
+  - [Article 203](articles-1500/art-203-7.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-1500/art-204-7.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-1500/art-205-7.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-1500/art-206-7.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-1500/art-207-7.md)
+  - [Article 208](articles-1500/art-208-7.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-1500/art-209-7.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-1500/art-210-7.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-1500/art-211-7.md)
+  - [Article 212](articles-1500/art-212-7.md)
+  - [Article 213](articles-1500/art-213-7.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-1500/art-214-7.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-1500/art-215-7.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-1500/art-216-7.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-1500/art-217-7.md)
+  - [Article 218](articles-1500/art-218-7.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-1500/art-219-7.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-1500/art-220-7.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-1500/art-221-7.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-1500/art-222-7.md)
+  - [Article 223](articles-1500/art-223-7.md)
+  - [Article 224](articles-1500/art-224-7.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-1500/art-225-7.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-1500/art-226-7.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-1500/art-227-7.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-1500/art-228-7.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-1500/art-229-7.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-1500/art-230-7.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-1500/art-231-7.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-1500/art-232-7.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-1500/art-233-7.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-1500/art-234-7.md)
+  - [Article 235](articles-1500/art-235-7.md)
+  - [Article 236](articles-1500/art-236-7.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-1500/art-237-7.md)
+  - [Article 238](articles-1500/art-238-7.md)
+  - [Article 1er](articles-1500/art-001-8.md)
+- Titre I : Des attributions
+  - [Article 2](articles-1500/art-002-8.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-1500/art-003-8.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-1500/art-004-8.md)
+  - [Article 5](articles-1500/art-005-8.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-1500/art-006-8.md)
+  - [Article 7](articles-1500/art-007-8.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-1500/art-008-8.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-1500/art-009-8.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-1500/art-010-8.md)
+  - [Article 11](articles-1500/art-011-8.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-1500/art-012-8.md)
+  - [Article 13](articles-1500/art-013-8.md)
+  - [Article 14](articles-1500/art-014-8.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-1500/art-015-8.md)
+  - [Article 16](articles-1500/art-016-8.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-1500/art-017-8.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-1500/art-018-8.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-1500/art-019-8.md)
+  - [Article 20](articles-1500/art-020-8.md)
+  - [Article 21](articles-1500/art-021-8.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-1500/art-022-8.md)
+  - [Article 23](articles-1500/art-023-8.md)
+  - [Article 24](articles-1500/art-024-8.md)
+  - [Article 25](articles-1500/art-025-8.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-1500/art-026-8.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-1500/art-027-8.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-1500/art-028-8.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-1500/art-029-8.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-1500/art-030-8.md)
+  - [Article 31](articles-1500/art-031-8.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-1500/art-032-8.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-1500/art-033-8.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-1500/art-034-8.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-1500/art-035-8.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-1500/art-036-8.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-1500/art-037-8.md)
+  - [Article 38](articles-1500/art-038-8.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-1500/art-039-8.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-1500/art-040-8.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-1500/art-041-8.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-1500/art-042-8.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-1500/art-043-8.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-1500/art-044-8.md)
+  - [Article 45](articles-1500/art-045-8.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-1500/art-046-8.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-1500/art-047-8.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-1500/art-048-8.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-1500/art-049-8.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-1500/art-050-8.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-1500/art-051-8.md)
+  - [Article 52](articles-1500/art-052-8.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-1500/art-053-8.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-1500/art-054-8.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-1500/art-055-8.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-1500/art-056-8.md)
+  - [Article 57](articles-1500/art-057-8.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-1500/art-058-8.md)
+  - [Article 59](articles-1500/art-059-8.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-1500/art-060-8.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-1500/art-061-8.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-1500/art-062-8.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-1500/art-063-8.md)
+  - [Article 64](articles-1500/art-064-8.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-1500/art-065-8.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-1500/art-066-8.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-1500/art-067-8.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-1500/art-068-8.md)
+  - [Article 69](articles-1500/art-069-8.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-1500/art-070-8.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-1500/art-071-8.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-1500/art-072-8.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-1500/art-073-8.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-1500/art-074-8.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-1500/art-075-8.md)
+  - [Article 76](articles-1500/art-076-8.md)
+  - [Article 77](articles-1500/art-077-8.md)
+  - [Article 78](articles-1500/art-078-8.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-1500/art-079-8.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-1500/art-080-8.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-1500/art-081-8.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-1500/art-082-8.md)
+  - [Article 83](articles-1500/art-083-8.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-1500/art-084-8.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-1500/art-085-8.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-1500/art-086-8.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-1500/art-087-8.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-1500/art-088-8.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-1500/art-089-8.md)
+  - [Article 90](articles-1500/art-090-8.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-1500/art-091-8.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-1500/art-092-8.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-1500/art-093-8.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-1500/art-094-8.md)
+  - [Article 95](articles-1500/art-095-8.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-1500/art-096-8.md)
+  - [Article 97](articles-1500/art-097-8.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-1500/art-098-8.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-1500/art-099-8.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-1500/art-100-8.md)
+  - [Article 101](articles-1500/art-101-8.md)
+  - [Article 102](articles-1500/art-102-8.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-1500/art-103-8.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-1500/art-104-8.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-1500/art-105-8.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-1500/art-106-8.md)
+  - [Article 107](articles-1500/art-107-8.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-1500/art-108-8.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-1500/art-109-8.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-1500/art-110-8.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-1500/art-111-8.md)
+  - [Article 112](articles-1500/art-112-8.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-1500/art-113-8.md)
+  - [Article 114](articles-1500/art-114-8.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-1500/art-115-8.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-1500/art-116-8.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-1500/art-117-8.md)
+  - [Article 118](articles-1500/art-118-8.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-1500/art-119-8.md)
+  - [Article 120](articles-1500/art-120-8.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-1500/art-121-8.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-1500/art-122-8.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-1500/art-123-8.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-1500/art-124-8.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-1500/art-125-8.md)
+  - [Article 126](articles-1500/art-126-8.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-1500/art-127-8.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-1500/art-128-8.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-1500/art-129-8.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-1500/art-130-8.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-1500/art-131-8.md)
+  - [Article 132](articles-1500/art-132-8.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-1500/art-133-8.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-1500/art-134-8.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-1500/art-135-8.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-1500/art-136-8.md)
+  - [Article 137](articles-1500/art-137-8.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-1500/art-138-8.md)
+  - [Article 139](articles-1500/art-139-8.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-1500/art-140-8.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-1500/art-141-8.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-1500/art-142-8.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-1500/art-143-8.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-1500/art-144-8.md)
+  - [Article 145](articles-1500/art-145-8.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-1500/art-146-8.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-1500/art-147-8.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-1500/art-148-8.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-1500/art-149-8.md)
+  - [Article 150](articles-1500/art-150-8.md)
+  - [Article 151](articles-1500/art-151-8.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-1500/art-152-8.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-1500/art-153-8.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-1500/art-154-8.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-1500/art-155-8.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-1500/art-156-8.md)
+  - [Article 157](articles-1500/art-157-8.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-1500/art-158-8.md)
+  - [Article 159](articles-1500/art-159-8.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-1500/art-160-8.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-1500/art-161-8.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-1500/art-162-8.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-1500/art-163-8.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-1500/art-164-8.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-1500/art-165-8.md)
+  - [Article 166](articles-1500/art-166-8.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-1500/art-167-8.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-1500/art-168-8.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-1500/art-169-8.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-1500/art-170-8.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-1500/art-171-8.md)
+  - [Article 172](articles-1500/art-172-8.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-1500/art-173-8.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-1500/art-174-8.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-1500/art-175-8.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-1500/art-176-8.md)
+  - [Article 177](articles-1500/art-177-8.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-1500/art-178-8.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-1500/art-179-8.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-1500/art-180-8.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-1500/art-181-8.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-1500/art-182-8.md)
+  - [Article 183](articles-1500/art-183-8.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-1500/art-184-8.md)
+  - [Article 185](articles-1500/art-185-8.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-1500/art-186-8.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-1500/art-187-8.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-1500/art-188-8.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-1500/art-189-8.md)
+  - [Article 190](articles-1500/art-190-8.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-1500/art-191-8.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-1500/art-192-8.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-1500/art-193-8.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-1500/art-194-8.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-1500/art-195-8.md)
+  - [Article 196](articles-1500/art-196-8.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-1500/art-197-8.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-1500/art-198-8.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-1500/art-199-8.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-1500/art-200-8.md)
+  - [Article 201](articles-1500/art-201-8.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-1500/art-202-8.md)
+  - [Article 203](articles-1500/art-203-8.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-1500/art-204-8.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-1500/art-205-8.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-1500/art-206-8.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-1500/art-207-8.md)
+  - [Article 208](articles-1500/art-208-8.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-1500/art-209-8.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-1500/art-210-8.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-1500/art-211-8.md)
+  - [Article 212](articles-1500/art-212-8.md)
+  - [Article 213](articles-1500/art-213-8.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-1500/art-214-8.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-1500/art-215-8.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-1500/art-216-8.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-1500/art-217-8.md)
+  - [Article 218](articles-1500/art-218-8.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-1500/art-219-8.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-1500/art-220-8.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-1500/art-221-8.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-1500/art-222-8.md)
+  - [Article 223](articles-1500/art-223-8.md)
+  - [Article 224](articles-1500/art-224-8.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-1500/art-225-8.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-1500/art-226-8.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-1500/art-227-8.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-1500/art-228-8.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-1500/art-229-8.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-1500/art-230-8.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-1500/art-231-8.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-1500/art-232-8.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-1500/art-233-8.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-1500/art-234-8.md)
+  - [Article 235](articles-1500/art-235-8.md)
+  - [Article 236](articles-1500/art-236-8.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-1500/art-237-8.md)
+  - [Article 238](articles-1500/art-238-8.md)
+  - [Article 1er](articles-1500/art-001-9.md)
+- Titre I : Des attributions
+  - [Article 2](articles-1500/art-002-9.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-1500/art-003-9.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-1500/art-004-9.md)
+  - [Article 5](articles-1500/art-005-9.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-1500/art-006-9.md)
+  - [Article 7](articles-1500/art-007-9.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-1500/art-008-9.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-1500/art-009-9.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-1500/art-010-9.md)
+  - [Article 11](articles-1500/art-011-9.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-1500/art-012-9.md)
+  - [Article 13](articles-1500/art-013-9.md)
+  - [Article 14](articles-1500/art-014-9.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-1500/art-015-9.md)
+  - [Article 16](articles-1500/art-016-9.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-1500/art-017-9.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-1500/art-018-9.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-1500/art-019-9.md)
+  - [Article 20](articles-1500/art-020-9.md)
+  - [Article 21](articles-1500/art-021-9.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-1500/art-022-9.md)
+  - [Article 23](articles-1500/art-023-9.md)
+  - [Article 24](articles-1500/art-024-9.md)
+  - [Article 25](articles-1500/art-025-9.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-1500/art-026-9.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-1500/art-027-9.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-1500/art-028-9.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-1500/art-029-9.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-1500/art-030-9.md)
+  - [Article 31](articles-1500/art-031-9.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-1500/art-032-9.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-1500/art-033-9.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-1500/art-034-9.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-1500/art-035-9.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-1500/art-036-9.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-1500/art-037-9.md)
+  - [Article 38](articles-1500/art-038-9.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-1500/art-039-9.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-1500/art-040-9.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-1500/art-041-9.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-1500/art-042-9.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-1500/art-043-9.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-1500/art-044-9.md)
+  - [Article 45](articles-1500/art-045-9.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-1500/art-046-9.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-1500/art-047-9.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-1500/art-048-9.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-1500/art-049-9.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-1500/art-050-9.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-1500/art-051-9.md)
+  - [Article 52](articles-1500/art-052-9.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-1500/art-053-9.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-1500/art-054-9.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-1500/art-055-9.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-1500/art-056-9.md)
+  - [Article 57](articles-1500/art-057-9.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-1500/art-058-9.md)
+  - [Article 59](articles-1500/art-059-9.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-1500/art-060-9.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-1500/art-061-9.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-1500/art-062-9.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-1500/art-063-9.md)
+  - [Article 64](articles-1500/art-064-9.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-1500/art-065-9.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-1500/art-066-9.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-1500/art-067-9.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-1500/art-068-9.md)
+  - [Article 69](articles-1500/art-069-9.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-1500/art-070-9.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-1500/art-071-9.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-1500/art-072-9.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-1500/art-073-9.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-1500/art-074-9.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-1500/art-075-9.md)
+  - [Article 76](articles-1500/art-076-9.md)
+  - [Article 77](articles-1500/art-077-9.md)
+  - [Article 78](articles-1500/art-078-9.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-1500/art-079-9.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-1500/art-080-9.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-1500/art-081-9.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-1500/art-082-9.md)
+  - [Article 83](articles-1500/art-083-9.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-1500/art-084-9.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-1500/art-085-9.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-1500/art-086-9.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-1500/art-087-9.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-1500/art-088-9.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-1500/art-089-9.md)
+  - [Article 90](articles-1500/art-090-9.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-1500/art-091-9.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-1500/art-092-9.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-1500/art-093-9.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-1500/art-094-9.md)
+  - [Article 95](articles-1500/art-095-9.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-1500/art-096-9.md)
+  - [Article 97](articles-2000/art-097-9.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-2000/art-098-9.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-2000/art-099-9.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-2000/art-100-9.md)
+  - [Article 101](articles-2000/art-101-9.md)
+  - [Article 102](articles-2000/art-102-9.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-2000/art-103-9.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-2000/art-104-9.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-2000/art-105-9.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-2000/art-106-9.md)
+  - [Article 107](articles-2000/art-107-9.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-2000/art-108-9.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-2000/art-109-9.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-2000/art-110-9.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-2000/art-111-9.md)
+  - [Article 112](articles-2000/art-112-9.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-2000/art-113-9.md)
+  - [Article 114](articles-2000/art-114-9.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-2000/art-115-9.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-2000/art-116-9.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-2000/art-117-9.md)
+  - [Article 118](articles-2000/art-118-9.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-2000/art-119-9.md)
+  - [Article 120](articles-2000/art-120-9.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-2000/art-121-9.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-2000/art-122-9.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-2000/art-123-9.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-2000/art-124-9.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-2000/art-125-9.md)
+  - [Article 126](articles-2000/art-126-9.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-2000/art-127-9.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-2000/art-128-9.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-2000/art-129-9.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-2000/art-130-9.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-2000/art-131-9.md)
+  - [Article 132](articles-2000/art-132-9.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-2000/art-133-9.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-2000/art-134-9.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-2000/art-135-9.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-2000/art-136-9.md)
+  - [Article 137](articles-2000/art-137-9.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-2000/art-138-9.md)
+  - [Article 139](articles-2000/art-139-9.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-2000/art-140-9.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-2000/art-141-9.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-2000/art-142-9.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-2000/art-143-9.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-2000/art-144-9.md)
+  - [Article 145](articles-2000/art-145-9.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-2000/art-146-9.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-2000/art-147-9.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-2000/art-148-9.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-2000/art-149-9.md)
+  - [Article 150](articles-2000/art-150-9.md)
+  - [Article 151](articles-2000/art-151-9.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-2000/art-152-9.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-2000/art-153-9.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-2000/art-154-9.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-2000/art-155-9.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-2000/art-156-9.md)
+  - [Article 157](articles-2000/art-157-9.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-2000/art-158-9.md)
+  - [Article 159](articles-2000/art-159-9.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-2000/art-160-9.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-2000/art-161-9.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-2000/art-162-9.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-2000/art-163-9.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-2000/art-164-9.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-2000/art-165-9.md)
+  - [Article 166](articles-2000/art-166-9.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-2000/art-167-9.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-2000/art-168-9.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-2000/art-169-9.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-2000/art-170-9.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-2000/art-171-9.md)
+  - [Article 172](articles-2000/art-172-9.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-2000/art-173-9.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-2000/art-174-9.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-2000/art-175-9.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-2000/art-176-9.md)
+  - [Article 177](articles-2000/art-177-9.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-2000/art-178-9.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-2000/art-179-9.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-2000/art-180-9.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-2000/art-181-9.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-2000/art-182-9.md)
+  - [Article 183](articles-2000/art-183-9.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-2000/art-184-9.md)
+  - [Article 185](articles-2000/art-185-9.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-2000/art-186-9.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-2000/art-187-9.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-2000/art-188-9.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-2000/art-189-9.md)
+  - [Article 190](articles-2000/art-190-9.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-2000/art-191-9.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-2000/art-192-9.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-2000/art-193-9.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-2000/art-194-9.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-2000/art-195-9.md)
+  - [Article 196](articles-2000/art-196-9.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-2000/art-197-9.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-2000/art-198-9.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-2000/art-199-9.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-2000/art-200-9.md)
+  - [Article 201](articles-2000/art-201-9.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-2000/art-202-9.md)
+  - [Article 203](articles-2000/art-203-9.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-2000/art-204-9.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-2000/art-205-9.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-2000/art-206-9.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-2000/art-207-9.md)
+  - [Article 208](articles-2000/art-208-9.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-2000/art-209-9.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-2000/art-210-9.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-2000/art-211-9.md)
+  - [Article 212](articles-2000/art-212-9.md)
+  - [Article 213](articles-2000/art-213-9.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-2000/art-214-9.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-2000/art-215-9.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-2000/art-216-9.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-2000/art-217-9.md)
+  - [Article 218](articles-2000/art-218-9.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-2000/art-219-9.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-2000/art-220-9.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-2000/art-221-9.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-2000/art-222-9.md)
+  - [Article 223](articles-2000/art-223-9.md)
+  - [Article 224](articles-2000/art-224-9.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-2000/art-225-9.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-2000/art-226-9.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-2000/art-227-9.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-2000/art-228-9.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-2000/art-229-9.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-2000/art-230-9.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-2000/art-231-9.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-2000/art-232-9.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-2000/art-233-9.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-2000/art-234-9.md)
+  - [Article 235](articles-2000/art-235-9.md)
+  - [Article 236](articles-2000/art-236-9.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-2000/art-237-9.md)
+  - [Article 238](articles-2000/art-238-9.md)
+  - [Article 1er](articles-2000/art-001-10.md)
+- Titre I : Des attributions
+  - [Article 2](articles-2000/art-002-10.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-2000/art-003-10.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-2000/art-004-10.md)
+  - [Article 5](articles-2000/art-005-10.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-2000/art-006-10.md)
+  - [Article 7](articles-2000/art-007-10.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-2000/art-008-10.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-2000/art-009-10.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-2000/art-010-10.md)
+  - [Article 11](articles-2000/art-011-10.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-2000/art-012-10.md)
+  - [Article 13](articles-2000/art-013-10.md)
+  - [Article 14](articles-2000/art-014-10.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-2000/art-015-10.md)
+  - [Article 16](articles-2000/art-016-10.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-2000/art-017-10.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-2000/art-018-10.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-2000/art-019-10.md)
+  - [Article 20](articles-2000/art-020-10.md)
+  - [Article 21](articles-2000/art-021-10.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-2000/art-022-10.md)
+  - [Article 23](articles-2000/art-023-10.md)
+  - [Article 24](articles-2000/art-024-10.md)
+  - [Article 25](articles-2000/art-025-10.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-2000/art-026-10.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-2000/art-027-10.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-2000/art-028-10.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-2000/art-029-10.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-2000/art-030-10.md)
+  - [Article 31](articles-2000/art-031-10.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-2000/art-032-10.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-2000/art-033-10.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-2000/art-034-10.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-2000/art-035-10.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-2000/art-036-10.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-2000/art-037-10.md)
+  - [Article 38](articles-2000/art-038-10.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-2000/art-039-10.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-2000/art-040-10.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-2000/art-041-10.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-2000/art-042-10.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-2000/art-043-10.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-2000/art-044-10.md)
+  - [Article 45](articles-2000/art-045-10.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-2000/art-046-10.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-2000/art-047-10.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-2000/art-048-10.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-2000/art-049-10.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-2000/art-050-10.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-2000/art-051-10.md)
+  - [Article 52](articles-2000/art-052-10.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-2000/art-053-10.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-2000/art-054-10.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-2000/art-055-10.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-2000/art-056-10.md)
+  - [Article 57](articles-2000/art-057-10.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-2000/art-058-10.md)
+  - [Article 59](articles-2000/art-059-10.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-2000/art-060-10.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-2000/art-061-10.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-2000/art-062-10.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-2000/art-063-10.md)
+  - [Article 64](articles-2000/art-064-10.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-2000/art-065-10.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-2000/art-066-10.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-2000/art-067-10.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-2000/art-068-10.md)
+  - [Article 69](articles-2000/art-069-10.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-2000/art-070-10.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-2000/art-071-10.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-2000/art-072-10.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-2000/art-073-10.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-2000/art-074-10.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-2000/art-075-10.md)
+  - [Article 76](articles-2000/art-076-10.md)
+  - [Article 77](articles-2000/art-077-10.md)
+  - [Article 78](articles-2000/art-078-10.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-2000/art-079-10.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-2000/art-080-10.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-2000/art-081-10.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-2000/art-082-10.md)
+  - [Article 83](articles-2000/art-083-10.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-2000/art-084-10.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-2000/art-085-10.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-2000/art-086-10.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-2000/art-087-10.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-2000/art-088-10.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-2000/art-089-10.md)
+  - [Article 90](articles-2000/art-090-10.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-2000/art-091-10.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-2000/art-092-10.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-2000/art-093-10.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-2000/art-094-10.md)
+  - [Article 95](articles-2000/art-095-10.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-2000/art-096-10.md)
+  - [Article 97](articles-2000/art-097-10.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-2000/art-098-10.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-2000/art-099-10.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-2000/art-100-10.md)
+  - [Article 101](articles-2000/art-101-10.md)
+  - [Article 102](articles-2000/art-102-10.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-2000/art-103-10.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-2000/art-104-10.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-2000/art-105-10.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-2000/art-106-10.md)
+  - [Article 107](articles-2000/art-107-10.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-2000/art-108-10.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-2000/art-109-10.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-2000/art-110-10.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-2000/art-111-10.md)
+  - [Article 112](articles-2000/art-112-10.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-2000/art-113-10.md)
+  - [Article 114](articles-2000/art-114-10.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-2000/art-115-10.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-2000/art-116-10.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-2000/art-117-10.md)
+  - [Article 118](articles-2000/art-118-10.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-2000/art-119-10.md)
+  - [Article 120](articles-2000/art-120-10.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-2000/art-121-10.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-2000/art-122-10.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-2000/art-123-10.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-2000/art-124-10.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-2000/art-125-10.md)
+  - [Article 126](articles-2000/art-126-10.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-2000/art-127-10.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-2000/art-128-10.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-2000/art-129-10.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-2000/art-130-10.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-2000/art-131-10.md)
+  - [Article 132](articles-2000/art-132-10.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-2000/art-133-10.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-2000/art-134-10.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-2000/art-135-10.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-2000/art-136-10.md)
+  - [Article 137](articles-2000/art-137-10.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-2000/art-138-10.md)
+  - [Article 139](articles-2000/art-139-10.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-2000/art-140-10.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-2000/art-141-10.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-2000/art-142-10.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-2000/art-143-10.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-2000/art-144-10.md)
+  - [Article 145](articles-2000/art-145-10.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-2000/art-146-10.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-2000/art-147-10.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-2000/art-148-10.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-2000/art-149-10.md)
+  - [Article 150](articles-2000/art-150-10.md)
+  - [Article 151](articles-2000/art-151-10.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-2000/art-152-10.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-2000/art-153-10.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-2000/art-154-10.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-2000/art-155-10.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-2000/art-156-10.md)
+  - [Article 157](articles-2000/art-157-10.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-2000/art-158-10.md)
+  - [Article 159](articles-2000/art-159-10.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-2000/art-160-10.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-2000/art-161-10.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-2000/art-162-10.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-2000/art-163-10.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-2000/art-164-10.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-2000/art-165-10.md)
+  - [Article 166](articles-2000/art-166-10.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-2000/art-167-10.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-2000/art-168-10.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-2000/art-169-10.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-2000/art-170-10.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-2000/art-171-10.md)
+  - [Article 172](articles-2000/art-172-10.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-2000/art-173-10.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-2000/art-174-10.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-2000/art-175-10.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-2000/art-176-10.md)
+  - [Article 177](articles-2000/art-177-10.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-2000/art-178-10.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-2000/art-179-10.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-2000/art-180-10.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-2000/art-181-10.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-2000/art-182-10.md)
+  - [Article 183](articles-2000/art-183-10.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-2000/art-184-10.md)
+  - [Article 185](articles-2000/art-185-10.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-2000/art-186-10.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-2000/art-187-10.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-2000/art-188-10.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-2000/art-189-10.md)
+  - [Article 190](articles-2000/art-190-10.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-2000/art-191-10.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-2000/art-192-10.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-2000/art-193-10.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-2000/art-194-10.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-2000/art-195-10.md)
+  - [Article 196](articles-2000/art-196-10.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-2000/art-197-10.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-2000/art-198-10.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-2000/art-199-10.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-2000/art-200-10.md)
+  - [Article 201](articles-2000/art-201-10.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-2000/art-202-10.md)
+  - [Article 203](articles-2000/art-203-10.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-2000/art-204-10.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-2000/art-205-10.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-2000/art-206-10.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-2000/art-207-10.md)
+  - [Article 208](articles-2000/art-208-10.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-2000/art-209-10.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-2000/art-210-10.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-2000/art-211-10.md)
+  - [Article 212](articles-2000/art-212-10.md)
+  - [Article 213](articles-2000/art-213-10.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-2000/art-214-10.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-2000/art-215-10.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-2000/art-216-10.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-2000/art-217-10.md)
+  - [Article 218](articles-2000/art-218-10.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-2000/art-219-10.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-2000/art-220-10.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-2000/art-221-10.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-2000/art-222-10.md)
+  - [Article 223](articles-2000/art-223-10.md)
+  - [Article 224](articles-2000/art-224-10.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-2000/art-225-10.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-2000/art-226-10.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-2000/art-227-10.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-2000/art-228-10.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-2000/art-229-10.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-2000/art-230-10.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-2000/art-231-10.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-2000/art-232-10.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-2000/art-233-10.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-2000/art-234-10.md)
+  - [Article 235](articles-2000/art-235-10.md)
+  - [Article 236](articles-2000/art-236-10.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-2000/art-237-10.md)
+  - [Article 238](articles-2000/art-238-10.md)
+  - [Article 1er](articles-2000/art-001-11.md)
+- Titre I : Des attributions
+  - [Article 2](articles-2000/art-002-11.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-2000/art-003-11.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-2000/art-004-11.md)
+  - [Article 5](articles-2000/art-005-11.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-2000/art-006-11.md)
+  - [Article 7](articles-2000/art-007-11.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-2000/art-008-11.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-2000/art-009-11.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-2000/art-010-11.md)
+  - [Article 11](articles-2000/art-011-11.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-2000/art-012-11.md)
+  - [Article 13](articles-2000/art-013-11.md)
+  - [Article 14](articles-2000/art-014-11.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-2000/art-015-11.md)
+  - [Article 16](articles-2000/art-016-11.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-2000/art-017-11.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-2000/art-018-11.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-2000/art-019-11.md)
+  - [Article 20](articles-2000/art-020-11.md)
+  - [Article 21](articles-2000/art-021-11.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-2000/art-022-11.md)
+  - [Article 23](articles-2000/art-023-11.md)
+  - [Article 24](articles-2000/art-024-11.md)
+  - [Article 25](articles-2000/art-025-11.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-2000/art-026-11.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-2000/art-027-11.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-2000/art-028-11.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-2000/art-029-11.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-2000/art-030-11.md)
+  - [Article 31](articles-2000/art-031-11.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-2000/art-032-11.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-2000/art-033-11.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-2000/art-034-11.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-2000/art-035-11.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-2000/art-036-11.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-2000/art-037-11.md)
+  - [Article 38](articles-2000/art-038-11.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-2000/art-039-11.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-2000/art-040-11.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-2000/art-041-11.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-2000/art-042-11.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-2000/art-043-11.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-2000/art-044-11.md)
+  - [Article 45](articles-2000/art-045-11.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-2000/art-046-11.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-2000/art-047-11.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-2000/art-048-11.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-2000/art-049-11.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-2000/art-050-11.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-2000/art-051-11.md)
+  - [Article 52](articles-2000/art-052-11.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-2000/art-053-11.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-2000/art-054-11.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-2000/art-055-11.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-2000/art-056-11.md)
+  - [Article 57](articles-2000/art-057-11.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-2000/art-058-11.md)
+  - [Article 59](articles-2000/art-059-11.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-2000/art-060-11.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-2000/art-061-11.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-2000/art-062-11.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-2000/art-063-11.md)
+  - [Article 64](articles-2000/art-064-11.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-2000/art-065-11.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-2000/art-066-11.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-2000/art-067-11.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-2000/art-068-11.md)
+  - [Article 69](articles-2000/art-069-11.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-2000/art-070-11.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-2000/art-071-11.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-2000/art-072-11.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-2000/art-073-11.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-2000/art-074-11.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-2000/art-075-11.md)
+  - [Article 76](articles-2000/art-076-11.md)
+  - [Article 77](articles-2000/art-077-11.md)
+  - [Article 78](articles-2000/art-078-11.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-2000/art-079-11.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-2000/art-080-11.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-2000/art-081-11.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-2000/art-082-11.md)
+  - [Article 83](articles-2000/art-083-11.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-2000/art-084-11.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-2000/art-085-11.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-2000/art-086-11.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-2000/art-087-11.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-2000/art-088-11.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-2000/art-089-11.md)
+  - [Article 90](articles-2000/art-090-11.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-2000/art-091-11.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-2000/art-092-11.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-2000/art-093-11.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-2000/art-094-11.md)
+  - [Article 95](articles-2000/art-095-11.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-2000/art-096-11.md)
+  - [Article 97](articles-2000/art-097-11.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-2000/art-098-11.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-2000/art-099-11.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-2000/art-100-11.md)
+  - [Article 101](articles-2000/art-101-11.md)
+  - [Article 102](articles-2000/art-102-11.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-2000/art-103-11.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-2000/art-104-11.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-2000/art-105-11.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-2000/art-106-11.md)
+  - [Article 107](articles-2000/art-107-11.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-2000/art-108-11.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-2000/art-109-11.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-2000/art-110-11.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-2000/art-111-11.md)
+  - [Article 112](articles-2000/art-112-11.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-2000/art-113-11.md)
+  - [Article 114](articles-2000/art-114-11.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-2000/art-115-11.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-2000/art-116-11.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-2000/art-117-11.md)
+  - [Article 118](articles-2000/art-118-11.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-2000/art-119-11.md)
+  - [Article 120](articles-2000/art-120-11.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-2500/art-121-11.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-2500/art-122-11.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-2500/art-123-11.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-2500/art-124-11.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-2500/art-125-11.md)
+  - [Article 126](articles-2500/art-126-11.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-2500/art-127-11.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-2500/art-128-11.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-2500/art-129-11.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-2500/art-130-11.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-2500/art-131-11.md)
+  - [Article 132](articles-2500/art-132-11.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-2500/art-133-11.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-2500/art-134-11.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-2500/art-135-11.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-2500/art-136-11.md)
+  - [Article 137](articles-2500/art-137-11.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-2500/art-138-11.md)
+  - [Article 139](articles-2500/art-139-11.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-2500/art-140-11.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-2500/art-141-11.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-2500/art-142-11.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-2500/art-143-11.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-2500/art-144-11.md)
+  - [Article 145](articles-2500/art-145-11.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-2500/art-146-11.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-2500/art-147-11.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-2500/art-148-11.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-2500/art-149-11.md)
+  - [Article 150](articles-2500/art-150-11.md)
+  - [Article 151](articles-2500/art-151-11.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-2500/art-152-11.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-2500/art-153-11.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-2500/art-154-11.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-2500/art-155-11.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-2500/art-156-11.md)
+  - [Article 157](articles-2500/art-157-11.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-2500/art-158-11.md)
+  - [Article 159](articles-2500/art-159-11.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-2500/art-160-11.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-2500/art-161-11.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-2500/art-162-11.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-2500/art-163-11.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-2500/art-164-11.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-2500/art-165-11.md)
+  - [Article 166](articles-2500/art-166-11.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-2500/art-167-11.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-2500/art-168-11.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-2500/art-169-11.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-2500/art-170-11.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-2500/art-171-11.md)
+  - [Article 172](articles-2500/art-172-11.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-2500/art-173-11.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-2500/art-174-11.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-2500/art-175-11.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-2500/art-176-11.md)
+  - [Article 177](articles-2500/art-177-11.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-2500/art-178-11.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-2500/art-179-11.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-2500/art-180-11.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-2500/art-181-11.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-2500/art-182-11.md)
+  - [Article 183](articles-2500/art-183-11.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-2500/art-184-11.md)
+  - [Article 185](articles-2500/art-185-11.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-2500/art-186-11.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-2500/art-187-11.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-2500/art-188-11.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-2500/art-189-11.md)
+  - [Article 190](articles-2500/art-190-11.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-2500/art-191-11.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-2500/art-192-11.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-2500/art-193-11.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-2500/art-194-11.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-2500/art-195-11.md)
+  - [Article 196](articles-2500/art-196-11.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-2500/art-197-11.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-2500/art-198-11.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-2500/art-199-11.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-2500/art-200-11.md)
+  - [Article 201](articles-2500/art-201-11.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-2500/art-202-11.md)
+  - [Article 203](articles-2500/art-203-11.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-2500/art-204-11.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-2500/art-205-11.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-2500/art-206-11.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-2500/art-207-11.md)
+  - [Article 208](articles-2500/art-208-11.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-2500/art-209-11.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-2500/art-210-11.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-2500/art-211-11.md)
+  - [Article 212](articles-2500/art-212-11.md)
+  - [Article 213](articles-2500/art-213-11.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-2500/art-214-11.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-2500/art-215-11.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-2500/art-216-11.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-2500/art-217-11.md)
+  - [Article 218](articles-2500/art-218-11.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-2500/art-219-11.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-2500/art-220-11.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-2500/art-221-11.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-2500/art-222-11.md)
+  - [Article 223](articles-2500/art-223-11.md)
+  - [Article 224](articles-2500/art-224-11.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-2500/art-225-11.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-2500/art-226-11.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-2500/art-227-11.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-2500/art-228-11.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-2500/art-229-11.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-2500/art-230-11.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-2500/art-231-11.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-2500/art-232-11.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-2500/art-233-11.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-2500/art-234-11.md)
+  - [Article 235](articles-2500/art-235-11.md)
+  - [Article 236](articles-2500/art-236-11.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-2500/art-237-11.md)
+  - [Article 238](articles-2500/art-238-11.md)
+  - [Article 1er](articles-2500/art-001-12.md)
+- Titre I : Des attributions
+  - [Article 2](articles-2500/art-002-12.md)
+- Titre II : De l'organisation
+  - [Article 3](articles-2500/art-003-12.md)
+- Chapitre I : Du Cabinet du Ministre et des
+  - [Article 4](articles-2500/art-004-12.md)
+  - [Article 5](articles-2500/art-005-12.md)
+- Section I : De la Direction des Affaires Juridiques
+  - [Article 6](articles-2500/art-006-12.md)
+  - [Article 7](articles-2500/art-007-12.md)
+- Sous-Section I : Du Service de la Réglementation
+  - [Article 8](articles-2500/art-008-12.md)
+- Sous-Section II : Du Service du Contentieux
+  - [Article 9](articles-2500/art-009-12.md)
+- Sous-Section III : Du Service des Conventions
+  - [Article 10](articles-2500/art-010-12.md)
+  - [Article 11](articles-2500/art-011-12.md)
+- Section Il : De la Direction des Relations
+  - [Article 12](articles-2500/art-012-12.md)
+  - [Article 13](articles-2500/art-013-12.md)
+  - [Article 14](articles-2500/art-014-12.md)
+- Sous-Section Il : Du Service de la Coopération
+  - [Article 15](articles-2500/art-015-12.md)
+  - [Article 16](articles-2500/art-016-12.md)
+- Section III : De la Direction Centrale des Affaires Financières, du COLUSIMEN, de la Commission Nationale pour l'UNESCO
+  - [Article 17](articles-2500/art-017-12.md)
+- Section IV : Du Service Central du Courrier
+  - [Article 18](articles-2500/art-018-12.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 19](articles-2500/art-019-12.md)
+  - [Article 20](articles-2500/art-020-12.md)
+  - [Article 21](articles-2500/art-021-12.md)
+- Section I : De la Direction Générale de l'Enseignement Scolaire et Normal
+  - [Article 22](articles-2500/art-022-12.md)
+  - [Article 23](articles-2500/art-023-12.md)
+  - [Article 24](articles-2500/art-024-12.md)
+  - [Article 25](articles-2500/art-025-12.md)
+- Paragraphe 1 : Du Service des Equipements
+  - [Article 26](articles-2500/art-026-12.md)
+- Paragraphe 2 : Du Service des Programmes
+  - [Article 27](articles-2500/art-027-12.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 28](articles-2500/art-028-12.md)
+- Paragraphe 4 : Du Service d'Aide Psychopédagogique
+  - [Article 29](articles-2500/art-029-12.md)
+- Sous-Section II : De la Direction de l'Enseignement Primaire
+  - [Article 30](articles-2500/art-030-12.md)
+  - [Article 31](articles-2500/art-031-12.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 32](articles-2500/art-032-12.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 33](articles-2500/art-033-12.md)
+- Paragraphe 3: Du Service des Programmes
+  - [Article 34](articles-2500/art-034-12.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 35](articles-2500/art-035-12.md)
+- Paragraphe 5: Du Service des Ecoles Publiques Conventionnées
+  - [Article 36](articles-2500/art-036-12.md)
+- Sous-Section III : De la Direction de l'Enseignement Secondaire
+  - [Article 37](articles-2500/art-037-12.md)
+  - [Article 38](articles-2500/art-038-12.md)
+- Paragraphe 1 : Du Service de la Scolarité
+  - [Article 39](articles-2500/art-039-12.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 40](articles-2500/art-040-12.md)
+- Paragraphe 3 : Du Service des Programmes
+  - [Article 41](articles-2500/art-041-12.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 42](articles-2500/art-042-12.md)
+- Paragraphe 5 : Du Service de l'Information
+  - [Article 43](articles-2500/art-043-12.md)
+- Sous-Section IV : De la Direction de l'Enseignement Normal
+  - [Article 44](articles-2500/art-044-12.md)
+  - [Article 45](articles-2500/art-045-12.md)
+- Paragraphe 1 : Du Service de la Formation Initiale et Continue du Pré-Primaire et du Primaire
+  - [Article 46](articles-2500/art-046-12.md)
+- Paragraphe 2 : Du Service de la Formation Initiale
+  - [Article 47](articles-2500/art-047-12.md)
+- Paragraphe 3 : Du Service de la Recherche Psychopédagogique
+  - [Article 48](articles-2500/art-048-12.md)
+- Paragraphe 4 : Du Service des Statistiques
+  - [Article 49](articles-2500/art-049-12.md)
+- Paragraphe 5 : Du Service des Equipements
+  - [Article 50](articles-2500/art-050-12.md)
+- Sous-Section V : De la Direction de l'Education
+  - [Article 51](articles-2500/art-051-12.md)
+  - [Article 52](articles-2500/art-052-12.md)
+- Paragraphe 1: Du Service de l'Ethique
+  - [Article 53](articles-2500/art-053-12.md)
+- Paragraphe 2 : Du Service de l'Environnement
+  - [Article 54](articles-2500/art-054-12.md)
+- Paragraphe 3 : Du Service de la Vie Civique
+  - [Article 55](articles-2500/art-055-12.md)
+- Section II : De la Direction Générale de
+  - [Article 56](articles-2500/art-056-12.md)
+  - [Article 57](articles-2500/art-057-12.md)
+- Sous-Section I : De la Direction de l'Orientation et de Bourses
+  - [Article 58](articles-2500/art-058-12.md)
+  - [Article 59](articles-2500/art-059-12.md)
+- Paragraphe 1 : Du Service de l'Orientation
+  - [Article 60](articles-2500/art-060-12.md)
+- Paragraphe 2 : Du Service des Bourses
+  - [Article 61](articles-2500/art-061-12.md)
+- Paragraphe 3 : Du Service des Statistiques
+  - [Article 62](articles-2500/art-062-12.md)
+- Sous-Section II : De la Direction des Universités, des Grandes Ecoles et des Instituts
+  - [Article 63](articles-2500/art-063-12.md)
+  - [Article 64](articles-2500/art-064-12.md)
+- Paragraphe 1: Du Service des Universités
+  - [Article 65](articles-2500/art-065-12.md)
+- Paragraphe 2 : Du Service des Grandes
+  - [Article 66](articles-2500/art-066-12.md)
+- Paragraphe 3 : Du Service des Centres de Recherche
+  - [Article 67](articles-2500/art-067-12.md)
+- Sous-section III : De la Direction des Partenariats
+  - [Article 68](articles-2500/art-068-12.md)
+  - [Article 69](articles-2500/art-069-12.md)
+- Paragraphe 1 : Du Service Afrique et CEMAC
+  - [Article 70](articles-2500/art-070-12.md)
+- Paragraphe 2 : Du Service Amérique
+  - [Article 71](articles-2500/art-071-12.md)
+- Paragraphe 3 : Du Service Chine et Asie
+  - [Article 72](articles-2500/art-072-12.md)
+- Paragraphe 4 : Du Service France et Union Européenne
+  - [Article 73](articles-2500/art-073-12.md)
+- Paragraphe 5 : Du Service des Partenaires
+  - [Article 74](articles-2500/art-074-12.md)
+- Section III : De la Direction Générale de la Recherche Scientifique et de l'Innovation
+  - [Article 75](articles-2500/art-075-12.md)
+  - [Article 76](articles-2500/art-076-12.md)
+  - [Article 77](articles-2500/art-077-12.md)
+  - [Article 78](articles-2500/art-078-12.md)
+- Paragraphe 1 : Du Service de la Recherche en
+  - [Article 79](articles-2500/art-079-12.md)
+- Paragraphe 2 : Du Service de la Recherche en
+  - [Article 80](articles-2500/art-080-12.md)
+- Paragraphe 3 : Du Service de la Recherche en
+  - [Article 81](articles-2500/art-081-12.md)
+- Sous-Section II : De la Direction de l'Institut
+  - [Article 82](articles-2500/art-082-12.md)
+  - [Article 83](articles-2500/art-083-12.md)
+- Paragraphe 1 : Du Service de la Recherche Appliquée
+  - [Article 84](articles-2500/art-084-12.md)
+- Paragraphe 2 : Du Service de la Recherche Appliquée
+  - [Article 85](articles-2500/art-085-12.md)
+- Paragraphe 3 : Du Service de la Recherche Appliquée
+  - [Article 86](articles-2500/art-086-12.md)
+- Paragraphe 4 : Du Service de la Recherche Appliquée
+  - [Article 87](articles-2500/art-087-12.md)
+- Paragraphe 5 : Du Service de Psychologie et
+  - [Article 88](articles-2500/art-088-12.md)
+- Sous-Section III : De la Direction de l'Innovation
+  - [Article 89](articles-2500/art-089-12.md)
+  - [Article 90](articles-2500/art-090-12.md)
+- Paragraphe 1 : Du Service de l'Innovation Scientifique
+  - [Article 91](articles-2500/art-091-12.md)
+- Paragraphe 2 : Du Service de l'Innovation Technologique
+  - [Article 92](articles-2500/art-092-12.md)
+- Paragraphe 3 : Du Service de la Propriété Intellectuelle
+  - [Article 93](articles-2500/art-093-12.md)
+- Section IV : De la Direction Générale de l'Appui
+  - [Article 94](articles-2500/art-094-12.md)
+  - [Article 95](articles-2500/art-095-12.md)
+- Sous-Section I : De la Direction de l'Imprimerie
+  - [Article 96](articles-2500/art-096-12.md)
+  - [Article 97](articles-2500/art-097-12.md)
+- Paragraphe 1 : Du Service de l’Approvisionnement
+  - [Article 98](articles-2500/art-098-12.md)
+- Paragraphe 2 : Du Service de la Production
+  - [Article 99](articles-2500/art-099-12.md)
+- Paragraphe 3 : Du Service de la Diffusion
+  - [Article 100](articles-2500/art-100-12.md)
+  - [Article 101](articles-2500/art-101-12.md)
+  - [Article 102](articles-2500/art-102-12.md)
+- Paragraphe 1 : Du Service de la Radio Emergence
+  - [Article 103](articles-2500/art-103-12.md)
+- Paragraphe 2 : Du Service de la Radio Campus
+  - [Article 104](articles-2500/art-104-12.md)
+- Paragraphe 3 : Du Service des Nouvelles Technologies
+  - [Article 105](articles-2500/art-105-12.md)
+- Sous-Section III : De la Direction de l'Appui Logistique
+  - [Article 106](articles-2500/art-106-12.md)
+  - [Article 107](articles-2500/art-107-12.md)
+- Paragraphe 1 : Du Service de l'Equipement Informatique
+  - [Article 108](articles-2500/art-108-12.md)
+- Paragraphe 2 : Du Service des Centres de Documentation et des Bibliothèques
+  - [Article 109](articles-2500/art-109-12.md)
+- Paragraphe 3 : Du Service de Production du
+  - [Article 110](articles-2500/art-110-12.md)
+- Section V : De la Direction Générale des
+  - [Article 111](articles-2500/art-111-12.md)
+  - [Article 112](articles-2500/art-112-12.md)
+- Sous-Section I : De la Direction du Baccalauréat
+  - [Article 113](articles-2500/art-113-12.md)
+  - [Article 114](articles-2500/art-114-12.md)
+- Paragraphe 1 : Du Service de la Gestion du Baccalauréat
+  - [Article 115](articles-2500/art-115-12.md)
+- Paragraphe 2 : Du Service de la Gestion des Sujets
+  - [Article 116](articles-2500/art-116-12.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 117](articles-2500/art-117-12.md)
+  - [Article 118](articles-2500/art-118-12.md)
+- Sous-Section II : De la Direction des Examens
+  - [Article 119](articles-2500/art-119-12.md)
+  - [Article 120](articles-2500/art-120-12.md)
+- Paragraphe 1 : Du Service des Examens de
+  - [Article 121](articles-2500/art-121-12.md)
+- Paragraphe 2 : Du Service des Examens de
+  - [Article 122](articles-2500/art-122-12.md)
+- Paragraphe 3 : Du Service des Examens de
+  - [Article 123](articles-2500/art-123-12.md)
+- Paragraphe 4 : Du Service du Registre des Examens
+  - [Article 124](articles-2500/art-124-12.md)
+- Sous-Section III : De la Direction des Concours
+  - [Article 125](articles-2500/art-125-12.md)
+  - [Article 126](articles-2500/art-126-12.md)
+- Paragraphe 1 : Du Service des Concours
+  - [Article 127](articles-2500/art-127-12.md)
+- Paragraphe 2 : Du Service des Concours
+  - [Article 128](articles-2500/art-128-12.md)
+- Paragraphe 3 : Du Service des Concours Scolaires
+  - [Article 129](articles-2500/art-129-12.md)
+- Paragraphe 4 : Du Service du Registre des Concours
+  - [Article 130](articles-2500/art-130-12.md)
+- Sous-Section IV : De la Direction de la Collation des Grades
+  - [Article 131](articles-2500/art-131-12.md)
+  - [Article 132](articles-2500/art-132-12.md)
+- Paragraphe 1 : Du Service des Grades
+  - [Article 133](articles-2500/art-133-12.md)
+- Paragraphe 2 : Du Service des Equivalences
+  - [Article 134](articles-2500/art-134-12.md)
+- Paragraphe 3 : Du Service du Registre National des Récipiendaires
+  - [Article 135](articles-2500/art-135-12.md)
+- Section VI : De la Direction Générale des Œuvres
+  - [Article 136](articles-2500/art-136-12.md)
+  - [Article 137](articles-2500/art-137-12.md)
+- Sous-Section I : De la Direction des Activités
+  - [Article 138](articles-2500/art-138-12.md)
+  - [Article 139](articles-2500/art-139-12.md)
+- Paragraphe 1 : Du Service de l'Assurance Scolaire
+  - [Article 140](articles-2500/art-140-12.md)
+- Paragraphe 2 : Du Service des Coopératives
+  - [Article 141](articles-2500/art-141-12.md)
+- Paragraphe 3 : Du Service des Sports Scolaires
+  - [Article 142](articles-2500/art-142-12.md)
+- Paragraphe 4 : Du Service des Activités Socioculturelles
+  - [Article 143](articles-2500/art-143-12.md)
+- Sous-Section II : De la Direction des Internats
+  - [Article 144](articles-2500/art-144-12.md)
+  - [Article 145](articles-2500/art-145-12.md)
+- Paragraphe 1 : Du Service du Patrimoine
+  - [Article 146](articles-2500/art-146-12.md)
+- Paragraphe 2 : Du Service de la Restauration
+  - [Article 147](articles-2500/art-147-12.md)
+- Paragraphe 3 : Du Service de l'Hébergement
+  - [Article 148](articles-2500/art-148-12.md)
+- Paragraphe 4 : Du Service de la Médecine
+  - [Article 149](articles-2500/art-149-12.md)
+  - [Article 150](articles-2500/art-150-12.md)
+  - [Article 151](articles-2500/art-151-12.md)
+- Paragraphe 1 : Du Service des Campus
+  - [Article 152](articles-2500/art-152-12.md)
+- Paragraphe 2 : Du Service des Activités Socioculturelles
+  - [Article 153](articles-2500/art-153-12.md)
+- Paragraphe 3 : Du Service des Sports Universitaires
+  - [Article 154](articles-2500/art-154-12.md)
+- Paragraphe 4 : Du Service des Mutuelles Universitaires
+  - [Article 155](articles-2500/art-155-12.md)
+- Section VII : De la Direction Générale des
+  - [Article 156](articles-2500/art-156-12.md)
+  - [Article 157](articles-2500/art-157-12.md)
+- Sous-Section I : De la Direction du Recrutement
+  - [Article 158](articles-2500/art-158-12.md)
+  - [Article 159](articles-2500/art-159-12.md)
+- Paragraphe 1 : Du Service des Personnels du Pré-Primaire
+  - [Article 160](articles-2500/art-160-12.md)
+- Paragraphe 2 : Du Service des Personnels du Primaire
+  - [Article 161](articles-2500/art-161-12.md)
+- Paragraphe 3 : Du Service des Personnels du Secondaire
+  - [Article 162](articles-2500/art-162-12.md)
+- Paragraphe 4 : Du Service des Enseignants du
+  - [Article 163](articles-2500/art-163-12.md)
+- Paragraphe 5 : Du Service des Agents Techniques
+  - [Article 164](articles-2500/art-164-12.md)
+- Sous-Section II : De la Direction de la Carrière
+  - [Article 165](articles-2500/art-165-12.md)
+  - [Article 166](articles-2500/art-166-12.md)
+- Paragraphe 1 : Du Service des Confirmations
+  - [Article 167](articles-2500/art-167-12.md)
+- Paragraphe 2 : Du Service des Avancements
+  - [Article 168](articles-2500/art-168-12.md)
+- Paragraphe 3 : Du Service du Reclassement
+  - [Article 169](articles-2500/art-169-12.md)
+- Paragraphe 4 : Du Service des Retraites
+  - [Article 170](articles-2500/art-170-12.md)
+- Sous-Section III : De la Direction de la Formation
+  - [Article 171](articles-2500/art-171-12.md)
+  - [Article 172](articles-2500/art-172-12.md)
+- Paragraphe 1 : Du Service de l'Information
+  - [Article 173](articles-2500/art-173-12.md)
+- Paragraphe 2 : Du Service de la Formation Continue
+  - [Article 174](articles-2500/art-174-12.md)
+- Paragraphe 3 : Du Service des Stages
+  - [Article 175](articles-2500/art-175-12.md)
+- Sous-Section IV : De la Direction des Affaires Sociales
+  - [Article 176](articles-2500/art-176-12.md)
+  - [Article 177](articles-2500/art-177-12.md)
+- Paragraphe 1 : Du Service du Logement
+  - [Article 178](articles-2500/art-178-12.md)
+- Paragraphe 2 : Du Service du Suivi Médical
+  - [Article 179](articles-2500/art-179-12.md)
+- Paragraphe 3 : Du Service des Congés
+  - [Article 180](articles-2500/art-180-12.md)
+- Paragraphe 4 : Du Service de l'Informatique
+  - [Article 181](articles-2500/art-181-12.md)
+- Section VIII : De la Direction Générale du Patrimoine
+  - [Article 182](articles-2500/art-182-12.md)
+  - [Article 183](articles-2500/art-183-12.md)
+- Sous-Section I : De la Direction de la Programmation
+  - [Article 184](articles-2500/art-184-12.md)
+  - [Article 185](articles-2500/art-185-12.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 186](articles-2500/art-186-12.md)
+- Paragraphe 2 : Du Service de la Programmation
+  - [Article 187](articles-2500/art-187-12.md)
+- Paragraphe 3 : Du Service de la Programmation
+  - [Article 188](articles-2500/art-188-12.md)
+- Sous-Section II : De la Direction des Equipements et de la Logistique
+  - [Article 189](articles-2500/art-189-12.md)
+  - [Article 190](articles-2500/art-190-12.md)
+- Paragraphe 1 : Du Service de la Programmation
+  - [Article 191](articles-2500/art-191-12.md)
+- Paragraphe 2 : Du Service des Equipements
+  - [Article 192](articles-2500/art-192-12.md)
+- Paragraphe 3 : Du Service de la Logistique
+  - [Article 193](articles-2500/art-193-12.md)
+- Paragraphe 4 : Du Service du Registre des Dotations
+  - [Article 194](articles-2500/art-194-12.md)
+- Sous-Section III : De la Direction du Patrimoine
+  - [Article 195](articles-2500/art-195-12.md)
+  - [Article 196](articles-2500/art-196-12.md)
+- Paragraphe 1 : Du Service du Patrimoine Immobilier
+  - [Article 197](articles-2500/art-197-12.md)
+- Paragraphe 2 : Du Service du Foncier
+  - [Article 198](articles-2500/art-198-12.md)
+- Paragraphe 3 : Du Service des Constructions
+  - [Article 199](articles-2500/art-199-12.md)
+- Section IX : De la Direction Générale des Statistiques, de
+  - [Article 200](articles-2500/art-200-12.md)
+  - [Article 201](articles-2500/art-201-12.md)
+- Sous-Section I : De la Direction des Statistiques et des Etudes
+  - [Article 202](articles-2500/art-202-12.md)
+  - [Article 203](articles-2500/art-203-12.md)
+- Paragraphe 1 : Du Service des Instruments de Collecte
+  - [Article 204](articles-2500/art-204-12.md)
+- Paragraphe 2 : Du Service du Traitement Informatique
+  - [Article 205](articles-2500/art-205-12.md)
+- Paragraphe 3 : Du Service de la Publication
+  - [Article 206](articles-2500/art-206-12.md)
+- Sous-Section II : De la Direction de la Planification
+  - [Article 207](articles-2500/art-207-12.md)
+  - [Article 208](articles-2500/art-208-12.md)
+- Paragraphe 1 : Du Service de la Planification Sectorielle
+  - [Article 209](articles-2500/art-209-12.md)
+- Paragraphe 2: Du Service de la Planification Globale
+  - [Article 210](articles-2500/art-210-12.md)
+- Paragraphe 3: Du Service de la Carte Scolaire
+  - [Article 211](articles-2500/art-211-12.md)
+  - [Article 212](articles-2500/art-212-12.md)
+  - [Article 213](articles-2500/art-213-12.md)
+- Paragraphe 1 : Du Service de la Collecte des Données
+  - [Article 214](articles-2500/art-214-12.md)
+- Paragraphe 2 : Du Service de la Prospective Stratégique
+  - [Article 215](articles-2500/art-215-12.md)
+- Paragraphe 3 : Du Service de la Prospective Tactique
+  - [Article 216](articles-2500/art-216-12.md)
+- Sous-Section IV : De la Direction du Registre National
+  - [Article 217](articles-2500/art-217-12.md)
+  - [Article 218](articles-2500/art-218-12.md)
+- Paragraphe 1 : Du Service du Registre National
+  - [Article 219](articles-2500/art-219-12.md)
+- Paragraphe 2 : Du Service du Registre National des
+  - [Article 220](articles-2500/art-220-12.md)
+- Paragraphe 3 : Du Service du Registre National des Personnels de Service
+  - [Article 221](articles-2500/art-221-12.md)
+- Section X : Des Directions d'Académie Provinciales
+  - [Article 222](articles-2500/art-222-12.md)
+  - [Article 223](articles-2500/art-223-12.md)
+  - [Article 224](articles-2500/art-224-12.md)
+- Sous-Section I : Du Service Provincial de l'Enseignement
+  - [Article 225](articles-2500/art-225-12.md)
+- Sous-Section II : Du Service Provincial de
+  - [Article 226](articles-2500/art-226-12.md)
+- Sous-Section III : Du Service Provincial de la Carte Scolaire
+  - [Article 227](articles-2500/art-227-12.md)
+- Sous-Section IV : Du Service Provincial du Registre
+  - [Article 228](articles-2500/art-228-12.md)
+- Sous-Section V : Du Service Provincial des Œuvres
+  - [Article 229](articles-2500/art-229-12.md)
+- Sous-Section VI : Du Service Provincial des
+  - [Article 230](articles-2500/art-230-12.md)
+- Sous-Section VII: Des Circonscriptions Scolaires et
+  - [Article 231](articles-2500/art-231-12.md)
+- Chapitre III : Des Organismes et Etablissements
+  - [Article 232](articles-2500/art-232-12.md)
+- Chapitre IV : De l'Inspection Générale
+  - [Article 233](articles-2500/art-233-12.md)
+- Titre III : Des dispositions communes
+  - [Article 234](articles-2500/art-234-12.md)
+  - [Article 235](articles-2500/art-235-12.md)
+  - [Article 236](articles-2500/art-236-12.md)
+- Titre IV : Dispositions diverses et finales
+  - [Article 237](articles-2500/art-237-12.md)
+  - [Article 238](articles-2500/art-238-12.md)
