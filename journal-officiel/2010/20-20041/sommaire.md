@@ -1,0 +1,5 @@
+# Journal officiel n°20 du 2010-11-01
+
+Source : https://www.journal-officiel.ga/20041-journal-officiel-n20/
+
+- PRIMATURE — [Arrêté N° 00546/PM du 23/08/2010 portant création et organisation du Comité National de Pilotage et de Suivi du Projet de Développement et d'Investissement Agricole au Gabon.](../../../arretes/2010/08/00546-pm-portant-creation-et-organisation-du-comite/index.md)
