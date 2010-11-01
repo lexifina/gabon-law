@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/20041-journal-officiel-n20/
 
 - PRIMATURE — [Arrêté N° 00546/PM du 23/08/2010 portant création et organisation du Comité National de Pilotage et de Suivi du Projet de Développement et d'Investissement Agricole au Gabon.](../../../arretes/2010/08/00546-pm-portant-creation-et-organisation-du-comite/index.md)
+- PRIMATURE — [Arrêté N° 00541/PM/MEF du 22/08/2010 portant désignation du personnel du Secrétariat Permanent de l'Accord de conversion de dettes](../../../arretes/2010/08/00541-pm-mef-portant-designation-du-personnel-du-secretariat/index.md)
