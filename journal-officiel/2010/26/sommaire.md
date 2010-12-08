@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/20308-journal-officiel-n26/
 
 - PRIMATURE — [Arrêté N° 00978/PM/MT du 11/11/2010 portant encadrement du trafic de marchandises conteneurisées au départ ou à destination de la Province du Haut-Ogooué](../../../arretes/2010/11/00978-pm-mt-portant-encadrement-du-trafic-de-marchandises/index.md)
 - PRIMATURE — [Arrêté N° 00980/PM/MT du 11/11/2010 portant modification du système d’immatriculation des véhicules à moteur en République Gabonaise](../../../arretes/2010/11/00980-pm-mt-portant-modification-du-systeme-d-immatriculation/index.md)
+- PRIMATURE — [Arrêté N° 00981/PM/MAEPDR du 11/11/2010 portant création, attributions, organisation et fonctionnement du Comité National de Pilotage et de Suivi du Projet de Développement et d’Investissement Agricole au Gabon](../../../arretes/2010/11/00981-pm-maepdr-portant-creation-attributions-organisation-et/index.md)
