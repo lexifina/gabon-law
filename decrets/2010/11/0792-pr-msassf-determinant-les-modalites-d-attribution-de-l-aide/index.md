@@ -1,0 +1,57 @@
+# Décret N° 0792/PR/MSASSF du 12/11/2010 déterminant les modalités d'attribution de l'aide sociale en République Gabonaise
+
+- Nature: Décret
+- Numéro: 0792/PR/MSASSF
+- Date du texte: 2010-11-12
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°27 du 2010-12-16
+- Source: https://www.journal-officiel.ga/3872-0792-pr-msassf-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- Chapitre I : Dispositions générales
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Chapitre II : Des catégories d'aide
+  - [Article 4](art-004.md)
+- Section 1 : Aide sociale aux personnes handicapées
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Section 2 : Aide sociale aux personnes du troisième âge
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Section 3 : Aide sociale aux veufs, veuves et orphelins
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Section 4 : Aide sociale aux familles économiquement faibles
+  - [Article 12](art-012.md)
+- Section 5 : Aide sociale aux personnes
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- Chapitre III : De la demande d'aide
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Chapitre IV : De la Commission Nationale
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+- Chapitre V : Du paiement des aides et secours
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Chapitre VI : Dispositions diverses et finales
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
