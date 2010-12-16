@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/20246-journal-officiel-n27/
 
 - PRIMATURE — [Arrêté N° 00991/PM du 15/11/2010 Portant création et composition d’une Commission Interministérielle chargée de la régularisation de la situation des fonctionnaires en service à la Poste S.A](../../../arretes/2010/11/00991-pm-portant-creation-et-composition-d-une-commission/index.md)
 - PRIMATURE — [Arrêté N° 00987/PM du 11/11/2010 Portant création et organisation de la Commission Interministérielle pour la construction de bâtiments administratifs et l’aménagement des espaces de loisirs et sportifs dans la vallée Sainte-Marie](../../../arretes/2010/11/00987-pm-portant-creation-et-organisation-de-la-commission/index.md)
+- PARLEMENT — [Loi N° 038/2010 du 12/11/2010 portant création, organisation et fonctionnement de l'Institut Supérieur de Technologie](../../../lois/2010/038-2010-portant-creation-organisation-et-fonctionnement/index.md)
