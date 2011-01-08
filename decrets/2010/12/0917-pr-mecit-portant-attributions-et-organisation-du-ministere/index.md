@@ -1,0 +1,51 @@
+# Décret N° 0917/PR/MECIT du 29/12/2010 portant attributions et organisation du Ministère de l'Economie, du Commerce, de l'Industrie et du Tourisme
+
+- Nature: Décret
+- Numéro: 0917/PR/MECIT
+- Date du texte: 2010-12-29
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°31 du 2011-01-08
+- Source: https://www.journal-officiel.ga/2774-0917-pr-mecit/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des attributions
+  - [Article 2](art-002.md)
+- Titre II : De l'organisation
+  - [Article 3](art-003.md)
+- Chapitre I : Du Cabinet du Ministre et des Services Rattachés
+- Section 1 : Du Cabinet du Ministre
+  - [Article 4](art-004.md)
+- Section 2 : Des Services Rattachés
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- Chapitre II : de l'Inspection Générale des Services
+  - [Article 7](art-007.md)
+- Chapitre III : Du Secrétariat Général
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Section 1 : De la Direction Centrale du Personnel
+  - [Article 10](art-010.md)
+- Section 2 : De la Direction Centrale des Affaires Financières
+  - [Article 11](art-011.md)
+- Section 3 : De la Direction de la Documentation, des Publications et des Archives
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Section 4 : Du Service Central du Courrier
+  - [Article 17](art-017.md)
+- Section 5 : Du Service Central de Gestion de la main d’œuvre non permanente
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Chapitre IV : Des Directions Générales
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Chapitre V : Des Structures Sous Tutelle
+  - [Article 23](art-023.md)
+- Titre III : Dispositions diverses et finales
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
