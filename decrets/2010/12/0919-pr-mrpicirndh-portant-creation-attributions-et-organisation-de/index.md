@@ -1,0 +1,76 @@
+# Décret N° 0919/PR/MRPICIRNDH du 29/12/2010 portant création, attributions et organisation de la Direction Générale de la Météorologie
+
+- Nature: Décret
+- Numéro: 0919/PR/MRPICIRNDH
+- Date du texte: 2010-12-29
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°31 du 2011-01-08
+- Source: https://www.journal-officiel.ga/2776-0919-pr-mrpicirndh/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre I : De la création et des attributions
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+- Chapitre II : De l'organisation et du fonctionnement
+  - [Article 6](art-006.md)
+- Section 1 : Les Services Rattachés
+  - [Article 7](art-007.md)
+- Paragraphe 1 : Du Service des Ressources Humaines et de la Formation
+  - [Article 8](art-008.md)
+- Paragraphe 2 : Du Service Financier et du Patrimoine
+  - [Article 9](art-009.md)
+- Paragraphe 3 : Du Service des Archives Météorologiques et du Courrier
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Section 2 : Des Directions
+  - [Article 12](art-012.md)
+- Sous-section 1 : De la Direction d'Exploitation Météorologique
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- Paragraphe I : Du Service des Prévisions Météorologiques
+  - [Article 15](art-015.md)
+- Paragraphe II : Du Service de Climatologie
+  - [Article 16](art-016.md)
+- Paragraphe III : Du Service de Publication
+  - [Article 17](art-017.md)
+- Sous-section 2 : De la Direction des Applications Météorologiques
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Paragraphe I : Du Service d'Agrométéorologie
+  - [Article 20](art-020.md)
+- Paragraphe II : Du Service de L'Hydrométéorologie
+  - [Article 21](art-021.md)
+- Paragraphe III : Du Service de Météorologie Maritime
+  - [Article 22](art-022.md)
+- Paragraphe IV: Du Service de Météorologie Aéronautique
+  - [Article 23](art-023.md)
+- Sous-section 3 : De la Direction de la Recherche, du Risque et du Contentieux
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Paragraphe I : Du Service des Litiges et du Contentieux
+  - [Article 26](art-026.md)
+- Paragraphe II : Du Service d'Etudes et de la Recherche
+  - [Article 27](art-027.md)
+- Paragraphe III : Du Service de Météo Satellitaire et de Télédétection
+  - [Article 28](art-028.md)
+- Sous-section 4 : De la Direction des Réseaux Météorologiques
+  - [Article 29](art-029.md)
+- Paragraphe I : Du Service d'Installation et de Maintenance
+  - [Article 30](art-030.md)
+- Paragraphe II : Du Service d'Infrastructures, de l'Approvisionnement et du Magasinage
+  - [Article 31](art-031.md)
+- Paragraphe II : Du Service de Normalisation des Codes et des Méthodes d'Observation
+  - [Article 32](art-032.md)
+- Sous-section 5 : Des Directions Territoriales
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Chapitre III : Dispositions diverses et finales
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
