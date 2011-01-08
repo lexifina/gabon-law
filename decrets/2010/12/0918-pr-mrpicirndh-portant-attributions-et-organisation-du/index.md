@@ -1,0 +1,56 @@
+# Décret N° 0918/PR/MRPICIRNDH du 29/12/2010 portant attributions et organisation du Secrétariat Général de la Commission Nationale des Droits de l'Homme
+
+- Nature: Décret
+- Numéro: 0918/PR/MRPICIRNDH
+- Date du texte: 2010-12-29
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°31 du 2011-01-08
+- Source: https://www.journal-officiel.ga/2775-0918-pr-mrpicirndh-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre I : Des attributions
+  - [Article 2](art-002.md)
+- Chapitre II : De l'organisation
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Section 1 : Du Service Central du Courrier
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- Section 2 : Du Service des Relations Publiques
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Section 3 : Du Service de la Coopération, de la Traduction et de l'Interprétariat
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Section 4 : De la Direction des Services Législatifs et Réglementaires
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- Sous-section 1 : Du Service des Etudes et de la Séance
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Sous-section 3 : Du Service des Relations avec les Associations et les Organisations Non Gouvernementales
+  - [Article 16](art-016.md)
+- Sous-section 4: Du Service de la Documentation et des Archives
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- Section 5 : De la Direction Administrative, Financière et du Matériel
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Sous-section 1 : Du Service des Personnels
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Sous-section 2 : Du Service des Finances, du Budget et du Matériel
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Sous-section 3 : Du Service Informatique
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+- Chapitre III : Dispositions diverses et finales
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
