@@ -1,0 +1,61 @@
+# Loi N° 044/2010 du 12/01/2011 déterminant les ressources et les charges de l’Etat pour l’année 2011
+
+- Nature: Loi
+- Numéro: 044/2010
+- Date du texte: 2011-01-12
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°36 du 2011-02-07
+- Source: https://www.journal-officiel.ga/2805-044-2010-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PARTIE I : DISPOSITIONS RELATIVES A L’EQUILIBRE FINANCIER
+- TITRE I : IMPOTS ET RESSOURCES AUTORISES
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- TITRE II : PLAFONDS DES GRANDES CATEGORIES DE DEPENSES
+  - [Article 4](art-004.md)
+- TITRE III : DONNEES GENERALES DE L’EQUILIBRE FINANCIER ET VOIES ET MOYENS Y RELATIFS
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Titre I : IMPOT SUR LES SOCIETES (IS)
+- Chapitre 1er : Champ d’application de l’impôt
+- Section 2 : Exonérations
+  - [Article 6](art-006-2.md)
+- Titre II- IMPOT SUR LE REVENU DES PERSONNES PHYSIQUES (IRPP)
+- Chapitre 2 : Revenus imposables
+- Section 1 : Détermination des bénéfices ou des revenus nets des diverses catégories de revenus
+- Sous-section 5 : Bénéfices professionnels ou des revenus nets des diverses catégories de revenus
+- Paragraphe 1 : Définitions
+  - [Article 130 bis](art-130-bis.md)
+- LIVRE 2 : Taxes sur le chiffre d’affaires
+- Titre I : TAXE SUR LA VALEUR AJOUTEE (TVA)
+- Chapitre 1er : Champ d’application
+- Section 3 : Exonérations
+  - [Article 210](art-210.md)
+- LIVRE 3 : Impôts et taxes divers
+- Titre I : IMPOTS PROFESSIONNELS
+- Chapitre 1er : Contributions des patentes
+- Section 2 : Exemptions
+  - [Article 254](art-254.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 12](art-012-2.md)
+- PARTIE II : EMPLOI DES CREDITS
+- TITRE I : REPARTITION, AFFECTATION ET UTILISATION DES CREDITS
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- TITRE III : MONTANT ET AFFECTATION DES EMPRUNTS ET CREDITS ACHETEURS
+  - [Article 15](art-015.md)
+- TITRE IV : TIRAGES SUR EMPRUNTS OU LIGNES DE CREDITS
+  - [Article 16](art-016.md)
+- TITRE V : COMPTES SPECIAUX
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- TITRE VII : DISPOSITIONS DIVERSES ET FINALES
+  - [Article 19](art-019.md)
