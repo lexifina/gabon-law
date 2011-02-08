@@ -1,0 +1,5 @@
+# Journal officiel n°37 du 2011-02-08
+
+Source : https://www.journal-officiel.ga/20303-journal-officiel-n37/
+
+- MINISTERE DE L'EDUCATION NATIONALE, DE L'ENSEIGNEMENT SUPERIEUR, DE LA RECHERCHE SCIENTIFIQUE, DE L'INNOVATION ET DE LA CULTURE — [Décret N° 0268/PR/MENESRSI du 02/02/2011 portant habilitation à fonder un établissement d'enseignement privé pré-primaire, primaire et secondaire](../../../decrets/2011/02/0268-pr-menesrsi-portant-habilitation-a-fonder-un-etablissement-d/index.md)
