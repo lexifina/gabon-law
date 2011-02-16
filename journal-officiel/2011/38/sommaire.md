@@ -5,3 +5,4 @@ Source : https://www.journal-officiel.ga/20337-journal-officiel-n38/
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0278/PR/MEF du 04/02/2011 fixant les conditions de délivrance de l'agrément professionnel des métiers du secteur forêt/bois](../../../decrets/2011/02/0278-pr-mef-fixant-les-conditions-de-delivrance-de-l-agrement/index.md)
 - PRESIDENCE DE LA REPUBLIQUE —  N° 0273/PR/MEF du 02/02/2011 fixant le statut des bois abandonnés (non repris)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0274/PR/METFP du 02/02/2011 portant création du Baccalauréat Professionnel](../../../decrets/2011/02/0274-pr-metfp-portant-creation-du-baccalaureat-professionnel/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0275/PR/METFP du 02/02/2011 fixant les modalités d'organisation de l'enseignement technique et professionnel](../../../decrets/2011/02/0275-pr-metfp-fixant-les-modalites-d-organisation-de-l/index.md)
