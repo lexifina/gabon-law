@@ -1,0 +1,296 @@
+# Décret N° 0291/PR/MEF du 18/02/2011 portant attributions et organisation du Ministère des Eaux et Forêts
+
+- Nature: Décret
+- Numéro: 0291/PR/MEF
+- Date du texte: 2011-02-18
+- Autorité: Ministère des Eaux et Forêts
+- Publication: Journal officiel n°40 du 2011-03-01
+- Source: https://www.journal-officiel.ga/2851-0291-pr-mef-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des attributions
+  - [Article 2](art-002.md)
+- Titre II : De l'organisation
+  - [Article 3](art-003.md)
+- Chapitre I : Du Cabinet du Ministre
+  - [Article 4](art-004.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Section 1 : De la Direction Centrale des Ressources Humaines
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Sous-section 1 : Du Service du Recrutement
+  - [Article 11](art-011.md)
+- Sous-section 2 : Du Service de la Formation
+  - [Article 12](art-012.md)
+- Sous-section 3 : Du Service de la Gestion des Carrières
+  - [Article 13](art-013.md)
+- Sous-section 4 : Du Service de la Gestion des Emplois et des Structures
+  - [Article 14](art-014.md)
+- Sous-section 5 : Du Service du Contentieux et des Affaires Sociales
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Section 2 : De la Direction Centrale des Systèmes d'Information
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Sous-section 1 : Du Service du Courrier
+  - [Article 20](art-020.md)
+- Sous-section 2 : Du Service de la Documentation et des Archives
+  - [Article 21](art-021.md)
+- Sous-section 3 : Du Service de la Communication
+  - [Article 22](art-022.md)
+- Sous-section 4: Du Service du Développement Informatique
+  - [Article 23](art-023.md)
+- Sous-section 5 : Du Service de la Maintenance, des Systèmes et Réseaux
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Section 3 : De la Direction Centrale des Etudes, des Statistiques et des Programmes
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Sous-section 1 : Du Service des Etudes et des Statistiques
+  - [Article 29](art-029.md)
+- Sous-section 2 : Du Service Juridique
+  - [Article 30](art-030.md)
+- Sous-section 3: Du Service des Programmes et des Projets
+  - [Article 31](art-031.md)
+- Sous-section 4 : Du Service de la Géomatique
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Sous-section 5 : De la Direction Centrale des Affaires Financières
+  - [Article 34](art-034.md)
+- Chapitre III : Des Directions Générales
+  - [Article 35](art-035.md)
+- Section 1 : De la Direction Générale des Forêts
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- Sous-section 1 : De la Direction du Développement des Forêts
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+- Sous-section 2 : De la Direction des Forêts Communautaires
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+- Sous-section 3 : De la Direction des Etudes, de la Programmation, de la Réglementation et de la Communication
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+- Sous-section 4 : Des Directions Provinciales
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+- Sous-section 5 : Du Service du Personnel et des Affaires Administratives
+  - [Article 78](art-078.md)
+- Sous-section 6 : Du Service Financier et Comptable
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+- Section 2 : De la Direction Générale de la Faune et des Aires protégées
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+- Sous-section 1 : De la Direction de la Gestion de la Faune et de la Chasse
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+- Sous-section 2 : De la Direction de l'Aménagement des Aires Protégées
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+- Sous-section 3 : De la Direction de la Lutte Contre le Braconnage
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+- Sous-section 4 : De la Direction du Commerce des Produits Cynégétiques
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+- Sous-section 5 : De la Direction des Etudes, de la Programmation et de la Communication
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+- Sous-section 7: Du Service du Personnel et des Affaires Administratives
+  - [Article 134](art-134.md)
+- Sous-section 8 : Du Service Financier et Comptable
+  - [Article 135](art-135.md)
+  - [Article 136](art-136.md)
+- Section 3 : De la Direction Générale des Ecosystèmes Aquatiques
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+- Sous-section 1 : De la Direction des Inventaires et de la Surveillance des Ecosystèmes Aquatiques
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+  - [Article 143](art-143.md)
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+- Sous-section 2 : De la Direction de l'Aménagement et de la Restauration des Ecosystèmes Aquatiques
+  - [Article 147](art-147.md)
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+- Sous-section 3: De la Direction des Etudes, de la Réglementation et de la Communication
+  - [Article 154](art-154.md)
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+  - [Article 157](art-157.md)
+  - [Article 158](art-158.md)
+  - [Article 159](art-159.md)
+  - [Article 160](art-160.md)
+  - [Article 161](art-161.md)
+- Sous-section 4 : Des Directions Provinciales
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+  - [Article 164](art-164.md)
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+  - [Article 169](art-169.md)
+  - [Article 170](art-170.md)
+  - [Article 171](art-171.md)
+  - [Article 172](art-172.md)
+  - [Article 173](art-173.md)
+  - [Article 174](art-174.md)
+- Sous-section 5 : Du Service du Personnel et des Affaires Administratives
+  - [Article 175](art-175.md)
+- Sous-section 6 : Du Service Financier et Comptable
+  - [Article 176](art-176.md)
+  - [Article 177](art-177.md)
+- Section 4 : De la Direction Générale des Industries, du Commerce du Bois et de la Valorisation des Produits Forestiers
+  - [Article 178](art-178.md)
+  - [Article 179](art-179.md)
+  - [Article 180](art-180.md)
+- Sous-section 1 : De la Direction des Industries et du Commerce du Bois
+  - [Article 181](art-181.md)
+  - [Article 182](art-182.md)
+  - [Article 183](art-183.md)
+  - [Article 184](art-184.md)
+  - [Article 185](art-185.md)
+  - [Article 186](art-186.md)
+  - [Article 187](art-187.md)
+- Sous-section 2 : De la Direction de la Valorisation des Rebuts Industriels du Bois et de la Promotion des Bioénergies
+  - [Article 188](art-188.md)
+  - [Article 189](art-189.md)
+  - [Article 190](art-190.md)
+  - [Article 191](art-191.md)
+  - [Article 192](art-192.md)
+  - [Article 193](art-193.md)
+  - [Article 194](art-194.md)
+- Sous-section 3 : De la Direction de la Valorisation des Produits Forestiers Autres que le Bois d’Œuvre
+  - [Article 195](art-195.md)
+  - [Article 196](art-196.md)
+  - [Article 197](art-197.md)
+  - [Article 198](art-198.md)
+  - [Article 199](art-199.md)
+  - [Article 200](art-200.md)
+  - [Article 201](art-201.md)
+- Sous-section 4: De la Direction des Etudes, de la Programmation, de la Réglementation et de la Communication
+  - [Article 202](art-202.md)
+  - [Article 203](art-203.md)
+  - [Article 204](art-204.md)
+  - [Article 205](art-205.md)
+  - [Article 206](art-206.md)
+  - [Article 207](art-207.md)
+- Sous-section 5 : Des Directions Provinciales
+  - [Article 208](art-208.md)
+  - [Article 209](art-209.md)
+  - [Article 210](art-210.md)
+  - [Article 211](art-211.md)
+  - [Article 212](art-212.md)
+  - [Article 213](art-213.md)
+  - [Article 214](art-214.md)
+  - [Article 215](art-215.md)
+  - [Article 216](art-216.md)
+  - [Article 217](art-217.md)
+  - [Article 218](art-218.md)
+  - [Article 219](art-219.md)
+  - [Article 220](art-220.md)
+  - [Article 221](art-221.md)
+  - [Article 222](art-222.md)
+- Sous-section 6 : Du Service du Personnel et des Affaires Administratives
+  - [Article 223](art-223.md)
+- Sous-section 7 : Du Service Financier et Comptable
+  - [Article 224](art-224.md)
+  - [Article 225](art-225.md)
+- Chapitre IV : Des Etablissements et Organismes Sous Tutelle
+  - [Article 226](art-226.md)
+- Chapitre V : De l'Inspection Générale des Services
+  - [Article 227](art-227.md)
+- Titre III : Dispositions diverses et finales
+  - [Article 228](art-228.md)
+  - [Article 229](art-229.md)
