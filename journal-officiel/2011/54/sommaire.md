@@ -1,0 +1,5 @@
+# Journal officiel n°54 du 2011-06-07
+
+Source : https://www.journal-officiel.ga/2963-journal-officiel-n54-/
+
+- MINISTERE DE L'ECONOMIE, DU COMMERCE, DE l'INDUSTRIE ET DU TOURISME — [Décret N° 0665/PR/MECIT du 29/04/2011 portant création et organisation de la Société Gabonaise d'Hôtellerie et du Tourisme](../../../decrets/2011/04/0665-pr-mecit-portant-creation-et-organisation-de-la-societe/index.md)
