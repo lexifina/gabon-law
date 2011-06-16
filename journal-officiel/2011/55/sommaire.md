@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/20681-journal-officiel-n55/
 
 - PARLEMENT — [Loi N° 043/2010 du 01/05/2011 portant ratification de l'ordonnance n°023/PR/2010 du 12 août 2010 portant institution du Médiateur de la Républiqu](../../../lois/2011/043-2010-portant-ratification-de-l-ordonnance-n-023-pr/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0666/PR du 01/05/2011 portant promulgation de la loi n°043/2010 portant ratification de l'ordonnance n°023/PR/2010 du 12 août 2010 portant institution du Médiateur de la République](../../../decrets/2011/05/0666-pr-portant-promulgation-de-la-loi-n-043-2010-portant/index.md)
