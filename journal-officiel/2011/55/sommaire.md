@@ -1,0 +1,5 @@
+# Journal officiel n°55 du 2011-06-16
+
+Source : https://www.journal-officiel.ga/20681-journal-officiel-n55/
+
+- PARLEMENT — [Loi N° 043/2010 du 01/05/2011 portant ratification de l'ordonnance n°023/PR/2010 du 12 août 2010 portant institution du Médiateur de la Républiqu](../../../lois/2011/043-2010-portant-ratification-de-l-ordonnance-n-023-pr/index.md)
