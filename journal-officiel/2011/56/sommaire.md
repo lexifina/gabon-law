@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/20481-journal-officiel-n56/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0669/PR/MTEPS du 15/05/2011 déterminant les conditions de dépôt et de publication des conventions collectives du travail](../../../decrets/2011/05/0669-pr-mteps-determinant-les-conditions-de-depot-et-de/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0670/PR/PM du 15/05/2011 portant réorganisation de la Direction Générale des Archives Nationales, de la Bibliothèque Nationale et de la Documentation Gabonaise+](../../../decrets/2011/05/0670-pr-pm-portant-reorganisation-de-la-direction-generale/index.md)
