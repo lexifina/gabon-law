@@ -1,0 +1,5 @@
+# Journal officiel n°58 du 2011-07-08
+
+Source : https://www.journal-officiel.ga/19866-journal-officiel-n58/
+
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0717/PR/MISPID du 07/06/2011 fixant les conditions d'ouverture et d'exploitation des débits de boissons](../../../decrets/2011/06/0717-pr-mispid-fixant-les-conditions-d-ouverture-et-d/index.md)
