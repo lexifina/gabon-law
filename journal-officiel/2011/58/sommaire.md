@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/19866-journal-officiel-n58/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0717/PR/MISPID du 07/06/2011 fixant les conditions d'ouverture et d'exploitation des débits de boissons](../../../decrets/2011/06/0717-pr-mispid-fixant-les-conditions-d-ouverture-et-d/index.md)
+- Ministère de la Justice Garde des Sceaux — [Décret N° 0701/PR/MJGS du 06/06/2011 portant attribution de la nationalité gabonaise par voie de naturalisation](../../../decrets/2011/06/0701-pr-mjgs-portant-attribution-de-la-nationalite-gabonaise/index.md)
