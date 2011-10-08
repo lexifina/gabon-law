@@ -1,0 +1,122 @@
+# Décret N° 1015/PR/MDN du 23/08/2011 portant réorganisation de l'Armée de l'Air
+
+- Nature: Décret
+- Numéro: 1015/PR/MDN
+- Date du texte: 2011-08-23
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°70 du 2011-10-08
+- Source: https://www.journal-officiel.ga/3327-1015-pr-mdn-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des attributions
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- Titre II : De l'organisation
+  - [Article 7](art-007.md)
+- Chapitre 1er : De l'Etat-major
+  - [Article 8](art-008.md)
+- Section 1 : Du Secrétariat de Coordination
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Section 2 : De la Direction des Opérations et de l'Instruction
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- Section 3 : De la Direction des Personnels et de la Chancellerie
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Section 4 : De la Direction des Services Techniques
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Section 5 : De la Direction des Services Administratifs et Financiers
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Section 6 : De la Direction des Transmissions
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Section 7 : De la Direction de l'Informatique
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Section 8 : De la Direction de la Programmation et de l'Infrastructure
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+- Chapitre 2 : Des Régions Militaires Aériennes
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- Section 1 : Du Commandement de la Région Militaire Aérienne
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+- Section 2 : Des bases aériennes
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Sous-section 2 : Des moyens
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+- Section 3 : Du Groupement des Fusiliers Commandos de l'Air
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+- Section 4 : Du groupement des liaisons aériennes ministérielles
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+- Sous-section 1 : Du Commandement
+  - [Article 69](art-069.md)
+- Sous-section 2 : Des moyens
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+- Chapitre 3 : Des Centres d'Instruction et de Formation
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- Titre III : Des dispositions diverses et finales
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
