@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/3315-journal-officiel-n70/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 1015/PR/MDN du 23/08/2011 portant réorganisation de l'Armée de l'Air](../../../decrets/2011/08/1015-pr-mdn-portant-reorganisation-de-l-armee-de-l-air/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 1016/PR/MAEPDR du 23/08/2011 fixant le barème d’indemnisation à verser en cas de destruction volontaire de cultures, de bétail, de bâtiments d'élevage, d'étangs piscicoles ou de ressources halieutiques](../../../decrets/2011/08/1016-pr-maepdr-fixant-le-bareme-d-indemnisation-a-verser-en-cas/index.md)
