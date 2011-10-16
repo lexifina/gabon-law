@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/20555-journal-officiel-n71/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 1017/PR/MMPH du 23/08/2011 portant création, attributions et organisation de la Société Nationale des Hydrocarbures du Gabon](../../../decrets/2011/08/1017-pr-mmph-portant-creation-attributions-et-organisation-de/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 1018/PR/MMPH du 23/08/2011 portant création, attributions et organisation de la Société Equatoriale des Mines](../../../decrets/2011/08/1018-pr-mmph-portant-creation-attributions-et-organisation-de/index.md)
