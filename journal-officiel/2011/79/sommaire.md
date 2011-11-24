@@ -3,3 +3,5 @@
 Source : https://www.journal-officiel.ga/20558-journal-officiel-n79/
 
 - PRIMATURE — [Arrêté N° 02173/PM/MDN/MBCPFPRE du 29/09/2011 fixant le taux et les modalités d'attribution de l'indemnité de sujétion spécifique allouée aux personnels du Génie Militaire](../../../arretes/2011/09/02173-pm-mdn-mbcpfpre-fixant-le-taux-et-les-modalites-d-attribution-de/index.md)
+- COUR CONSTITUTIONNELLE — Décision N° 038/CC du 22/09/2011 relative à la nomination du Président de la Commission Electorale Nationale Autonome et Permanente (jurisprudence, dépôt séparé)
+- CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 000016/CNC/2011 du 19/09/2011 portant suspension des émissions de la télévision privée « Télé Hermon »](../../../autres/2011/decision-000016-cnc-2011-portant-suspension-des-emissions-de-la-television/index.md)
