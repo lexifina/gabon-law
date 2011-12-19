@@ -1,0 +1,51 @@
+# Décret N° 0161/PR/MEF du 19/01/2011 fixant les conditions de délivrance des permis et licences de chasse et de capture
+
+- Nature: Décret
+- Numéro: 0161/PR/MEF
+- Date du texte: 2011-01-19
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°82 du 2011-12-19
+- Source: https://www.journal-officiel.ga/3567-0161-pr-mef-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre I : Des dispositions générales
+- Section 1 : Des différents types de permis et licences de chasse et de capture
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Section 2 : Des dispositions communes aux permis et licences de chasse et de capture
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- Chapitre II : Des dispositions spécifiques aux permis et licences de chasse et de capture
+- Section 1 : Des dispositions relatives au permis de petite chasse
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Section 2 : Des dispositions relatives au permis de grande chasse
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Section 3 : Des conditions d'attribution des permis scientifiques de chasse et de capture
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Section 4 : Des dispositions relatives à la licence de capture commerciale
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Section 5 : Des dispositions relatives à la licence de chasse d'images
+  - [Article 24](art-024.md)
+- Chapitre III : Des conditions de renouvellement des permis et licences de chasse et de capture
+  - [Article 25](art-025.md)
+- Chapitre IV : Dispositions diverses et finales
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
