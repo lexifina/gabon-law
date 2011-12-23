@@ -1,0 +1,72 @@
+# Décret N° 01379/PR/MBCPFPRE du 22/11/2011 relatif à la comptabilité spéciale des matières de l'Etat
+
+- Nature: Décret
+- Numéro: 01379/PR/MBCPFPRE
+- Date du texte: 2011-11-22
+- Autorité: MINISTERE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE, CHARGE DE LA REFORME DE L’ETAT
+- Publication: Journal officiel n°85 du 2011-12-23
+- Source: https://www.journal-officiel.ga/3616-01379-pr-mbcpfpre-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Chapitre I : Des matières
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Chapitre II : Des ordonnateurs, des administrateurs et des comptables des matières
+- Section 1 : Des ordonnateurs et des administrateurs des matières
+- Sous-section 1 : De la nature et des compétences
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- Sous-section 2 : De la responsabilité
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Section 2 : Des comptables des matières
+- Sous-section 1 : De la tenue de la comptabilité-matières
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Sous-section 2 : De la responsabilité
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Section 3 : Des incompatibilités et interdictions
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Chapitre III : Des livres et des écritures
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+- Chapitre IV : Des mouvements et des matières
+  - [Article 31](art-031.md)
+- Section 1 : De la réception des matières
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Section 2 : De la cession et de la réforme des matières
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Section 3 : De la perte des matières
+  - [Article 36](art-036.md)
+- Chapitre V : Du contrôle
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+- Chapitre VII : Des dispositions diverses et finales
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
