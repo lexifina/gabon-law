@@ -1,0 +1,124 @@
+# Décret N° 01392/PR/MRPICIRDHN du 06/12/2011 portant attributions et organisation du Ministère des Relations avec le Parlement, les Institutions Constitutionnelles, de l'Intégration Régionale, chargé des droits de l’Homme et du NEPAD
+
+- Nature: Décret
+- Numéro: 01392/PR/MRPICIRDHN
+- Date du texte: 2011-12-06
+- Autorité: MINISTERE DES RELATIONS AVEC LE PARLEMENT, LES INSTITUTIONS CONSTITUTIONNELLES, DE L’INTEGRATION REGIONALE, CHARGE DES DROITS DE L’HOMME ET DU NEPAD
+- Publication: Journal officiel n°86 du 2011-12-26
+- Source: https://www.journal-officiel.ga/3625-01392-pr-mrpicirdhn-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des attributions
+  - [Article 2](art-002.md)
+- Titre II : De l'organisation
+  - [Article 4](art-004.md)
+- Chapitre I : Du Cabinet du Ministre
+  - [Article 5](art-005.md)
+- Section 1 : De la Cellule du suivi du NEPAD
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Section 2 : Du Service Central du Courrier
+  - [Article 8](art-008.md)
+- Chapitre II : Du Secrétariat Général
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Sous-section 2 : De la Direction Centrale des Affaires Financières
+  - [Article 12](art-012.md)
+- Chapitre III : Des directions générales
+  - [Article 13](art-013.md)
+- Section 1 : De la Direction Générale des Relations avec le Parlement et les Institutions Constitutionnelles
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Sous-section 1 : De la Direction des Relations avec le Parlement
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Paragraphe 1 : Du Service des Travaux Législatifs
+  - [Article 18](art-018.md)
+- Paragraphe 2 : Du Service de la Séance et du Contrôle Parlementaire
+  - [Article 19](art-019.md)
+- Sous-section 2 : De la Direction de la Prospective et de l'Evaluation de l'Action Législative
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Paragraphe 1 : Du Service de la Prospective
+  - [Article 22](art-022.md)
+- Paragraphe 2 : Du Service de l'Evaluation
+  - [Article 23](art-023.md)
+- Sous-section 3 : De la Direction des Relations avec les Institutions Constitutionnelles
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Paragraphe 1 : Du Service des Relations avec les Institutions-Conseils
+  - [Article 26](art-026.md)
+- Paragraphe 2 : Du Service de l'Analyse
+  - [Article 27](art-027.md)
+- Section 2 : De la Direction Générale de l'Intégration Régionale
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Sous-section 1 : De la Direction de l'Intégration Juridique et Institutionnelle
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+- Paragraphe 1 : Du Service Affaires Juridiques et Institutionnelles
+  - [Article 32](art-032.md)
+- Paragraphe 2 : Du Service des Politiques Régionales
+  - [Article 33](art-033.md)
+- Paragraphe 2 : Du Service de la Libre Circulation
+  - [Article 34](art-034.md)
+- Sous-section 2 : De la Direction de l'Intégration Economique, Commerciale et Industrielle
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+- Paragraphe 1 : Du Service de l'Analyse Economique
+  - [Article 37](art-037.md)
+- Paragraphe 2 : Du Service des Politiques Financières et Monétaires
+  - [Article 38](art-038.md)
+- Paragraphe 3 : Du Service de l'Information et des Statistiques
+  - [Article 39](art-039.md)
+- Sous-section 3 : De la Direction de l'Intégration Sociale, Technique et Culturelle
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Paragraphe 1 : Du Service de l'Ethique Communautaire
+  - [Article 42](art-042.md)
+- Paragraphe 2 : Du Service des Enseignements et de la Recherche
+  - [Article 43](art-043.md)
+- Paragraphe 3 : Du Service des Echanges Culturels
+  - [Article 44](art-044.md)
+- Section 3 : De la Direction Générale des droits de l’Homme
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Sous-section 1 : De la Direction de la Promotion
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+- Paragraphe 1 : Du Service de la Promotion et de la Vulgarisation
+  - [Article 49](art-049.md)
+- Paragraphe 2 : Du Service chargé des Relations avec les Associations et Organisations non Gouvernementales
+  - [Article 50](art-050.md)
+- Sous-section 2 : De la Direction de la Protection
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+- Paragraphe 1 : Du Service de la Protection des Droits du Citoyen et des Libertés
+  - [Article 53](art-053.md)
+- Paragraphe 2 : Du Service de la Protection des Personnes Vulnérables
+  - [Article 54](art-054.md)
+- Paragraphe 3 : Du Service des Enquêtes
+  - [Article 55](art-055.md)
+- Sous-section 3 : De la Direction des Relations Internationales
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+- Paragraphe 1 : Du Service de la Coopération
+  - [Article 58](art-058.md)
+- Paragraphe 2 : Du Service de la Législation
+  - [Article 59](art-059.md)
+- Section 4 : De la Direction Générale de la Communication, de l’Informatique et des Statistiques
+  - [Article 60](art-060.md)
+- Chapitre 4 : De l'Inspection Générale des Services
+  - [Article 61](art-061.md)
+- Chapitre 5 : Des organismes et établissements sous tutelle
+  - [Article 62](art-062.md)
+- Titre III : Des dispositions communes
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+- Titre IV : Des dispositions diverses et finales
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
