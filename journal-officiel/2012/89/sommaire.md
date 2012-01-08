@@ -1,0 +1,5 @@
+# Journal officiel n°89 du 2012-01-08
+
+Source : https://www.journal-officiel.ga/20897-journal-officiel-n89/
+
+- MINISTERE DES PETITES ET MOYENNES ENTREPRISES ET DE L’ARTISANAT — [Décret N° 01404/PR/MPMEA du 06/12/2011 portant attributions et organisation de la Direction Générale de l'Economie Sociale](../../../decrets/2011/12/01404-pr-mpmea-portant-attributions-et-organisation-de-la/index.md)
