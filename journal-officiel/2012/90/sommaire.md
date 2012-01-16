@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/20915-journal-officiel-n90/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 01490/PR du 29/12/2011 portant promulgation de la loi n°013/2011 ratifiant l'ordonnance n°0016/PR/2011 autorisant l'Etat Gabonais à garantir un emprunt de cent cinquante sept millions (157.000.000) de dollars américains auprès de la Banque Nationale de Paris Paribas et de la Banque Industrielle et Commerciale Chinoise](../../../decrets/2011/12/01490-pr-portant-promulgation-de-la-loi-n-013-2011/index.md)
+- MINISTERE DE LA DEFENSE NATIONALE — [Décret N° 01491/PR/MDN du 29/12/2011 portant réglementation de la condition d'enfant de troupe](../../../decrets/2011/12/01491-pr-mdn-portant-reglementation-de-la-condition-d-enfant/index.md)
