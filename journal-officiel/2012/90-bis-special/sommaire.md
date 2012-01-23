@@ -1,0 +1,5 @@
+# Journal officiel n°90 BIS SPéCIAL du 2012-01-23
+
+Source : https://www.journal-officiel.ga/7582-journal-officiel-n90-bis-special/
+
+- PRIMATURE — [Arrêté N° 0101/PM du 20/01/2012 fixant les règles d'élection des membres du Conseil Economique et Social.](../../../arretes/2012/01/0101-pm-fixant-les-regles-d-election-des-membres-du/index.md)
