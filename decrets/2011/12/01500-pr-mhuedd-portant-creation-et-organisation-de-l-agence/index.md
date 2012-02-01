@@ -1,0 +1,123 @@
+# Décret N° 01500/PR/MHUEDD du 29/12/2011 portant création et organisation de l'Agence Nationale de l'Urbanisme, des Travaux Topographiques et du Cadastre.
+
+- Nature: Décret
+- Numéro: 01500/PR/MHUEDD
+- Date du texte: 2011-12-29
+- Autorité: MINISTERE DE L’HABITAT, DE L’URBANISME, DE L’ECOLOGIE ET DU DEVELOPPEMENT DURABLE
+- Publication: Journal officiel n°93 du 2012-02-01
+- Source: https://www.journal-officiel.ga/2359-01500-pr-mhuedd/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre I : De la création et des attributions
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Chapitre II : De l'organisation
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- Chapitre III : Des ressources
+  - [Article 7](art-007.md)
+- Chapitre IV : Des personnels
+  - [Article 8](art-008.md)
+- Chapitre V : Des dispositions diverses et finales
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 1er](art-001-2.md)
+- Chapitre I : De la création et des attributions
+  - [Article 2](art-002-2.md)
+  - [Article 3](art-003-2.md)
+  - [Article 4](art-004-2.md)
+- Chapitre II : De l'organisation
+  - [Article 5](art-005-2.md)
+  - [Article 6](art-006-2.md)
+- Chapitre III : Des ressources
+  - [Article 7](art-007-2.md)
+- Chapitre IV : Des personnels
+  - [Article 8](art-008-2.md)
+- Chapitre V : Des dispositions diverses et finales
+  - [Article 9](art-009-2.md)
+  - [Article 10](art-010-2.md)
+  - [Article 11](art-011-2.md)
+  - [Article 1er](art-001-3.md)
+- Chapitre I : De la création et des attributions
+  - [Article 2](art-002-3.md)
+  - [Article 3](art-003-3.md)
+  - [Article 4](art-004-3.md)
+- Chapitre II : De l'organisation
+  - [Article 5](art-005-3.md)
+  - [Article 6](art-006-3.md)
+- Chapitre III : Des ressources
+  - [Article 7](art-007-3.md)
+- Chapitre IV : Des personnels
+  - [Article 8](art-008-3.md)
+- Chapitre V : Des dispositions diverses et finales
+  - [Article 9](art-009-3.md)
+  - [Article 10](art-010-3.md)
+  - [Article 11](art-011-3.md)
+  - [Article 1er](art-001-4.md)
+- Chapitre I : De la création et des attributions
+  - [Article 2](art-002-4.md)
+  - [Article 3](art-003-4.md)
+  - [Article 4](art-004-4.md)
+- Chapitre II : De l'organisation
+  - [Article 5](art-005-4.md)
+  - [Article 6](art-006-4.md)
+- Chapitre III : Des ressources
+  - [Article 7](art-007-4.md)
+- Chapitre IV : Des personnels
+  - [Article 8](art-008-4.md)
+- Chapitre V : Des dispositions diverses et finales
+  - [Article 9](art-009-4.md)
+  - [Article 10](art-010-4.md)
+  - [Article 11](art-011-4.md)
+  - [Article 1er](art-001-5.md)
+- Chapitre I : De la création et des attributions
+  - [Article 2](art-002-5.md)
+  - [Article 3](art-003-5.md)
+  - [Article 4](art-004-5.md)
+- Chapitre II : De l'organisation
+  - [Article 5](art-005-5.md)
+  - [Article 6](art-006-5.md)
+- Chapitre III : Des ressources
+  - [Article 7](art-007-5.md)
+- Chapitre IV : Des personnels
+  - [Article 8](art-008-5.md)
+- Chapitre V : Des dispositions diverses et finales
+  - [Article 9](art-009-5.md)
+  - [Article 10](art-010-5.md)
+  - [Article 11](art-011-5.md)
+  - [Article 1er](art-001-6.md)
+- Chapitre I : De la création et des attributions
+  - [Article 2](art-002-6.md)
+  - [Article 3](art-003-6.md)
+  - [Article 4](art-004-6.md)
+- Chapitre II : De l'organisation
+  - [Article 5](art-005-6.md)
+  - [Article 6](art-006-6.md)
+- Chapitre III : Des ressources
+  - [Article 7](art-007-6.md)
+- Chapitre IV : Des personnels
+  - [Article 8](art-008-6.md)
+- Chapitre V : Des dispositions diverses et finales
+  - [Article 9](art-009-6.md)
+  - [Article 10](art-010-6.md)
+  - [Article 11](art-011-6.md)
+  - [Article 1er](art-001-7.md)
+- Chapitre I : De la création et des attributions
+  - [Article 2](art-002-7.md)
+  - [Article 3](art-003-7.md)
+  - [Article 4](art-004-7.md)
+- Chapitre II : De l'organisation
+  - [Article 5](art-005-7.md)
+  - [Article 6](art-006-7.md)
+- Chapitre III : Des ressources
+  - [Article 7](art-007-7.md)
+- Chapitre IV : Des personnels
+  - [Article 8](art-008-7.md)
+- Chapitre V : Des dispositions diverses et finales
+  - [Article 9](art-009-7.md)
+  - [Article 10](art-010-7.md)
+  - [Article 11](art-011-7.md)
