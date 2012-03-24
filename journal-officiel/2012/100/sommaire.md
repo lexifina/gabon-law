@@ -1,0 +1,5 @@
+# Journal officiel n°100 du 2012-03-24
+
+Source : https://www.journal-officiel.ga/20900-journal-officiel-n100/
+
+- PARLEMENT — [Loi N° 21/2011 du 14/02/2012 portant orientation générale de l'Education, de la Formation et de la Recherche](../../../lois/2012/21-2011-portant-orientation-generale-de-l-education-de-la/index.md)
