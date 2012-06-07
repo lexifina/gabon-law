@@ -1,0 +1,56 @@
+# Décret N° 0192/PR/MISPID du 22/05/2012 portant attributions et organisation du Ministère de l'Intérieur, de la Sécurité Publique, de l'Immigration et de la Décentralisation
+
+- Nature: Décret
+- Numéro: 0192/PR/MISPID
+- Date du texte: 2012-05-22
+- Autorité: MINISTERE DE L’INTERIEUR, DE LA SECURITE PUBLIQUE, DE L’IMMIGRATION ET DE LA DECENTRALISATION
+- Publication: Journal officiel n°110 du 2012-06-07
+- Source: https://www.journal-officiel.ga/2561-0192-pr-mispid-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des attributions
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Titre II : De l'organisation
+  - [Article 4](art-004.md)
+- Chapitre 1 : Des services centraux
+  - [Article 5](art-005.md)
+- Section 1 : Du Cabinet du Ministre et de l'Inspection Générale des services
+  - [Article 6](art-006.md)
+- Section 2 : Du Secrétariat Général
+  - [Article 7](art-007.md)
+- Paragraphe 1 : Du Cabinet du Secrétaire Général
+  - [Article 8](art-008.md)
+- Paragraphe 2 : Des services d'appui
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+- Section 3 : Des directions générales
+  - [Article 28](art-028.md)
+- Chapitre II : Des services déconcentrés
+  - [Article 29](art-029.md)
+- Chapitre III : Des services, établissements et organismes ou institutions rattachés ou sous-tutelle
+  - [Article 30](art-030.md)
+- Titre III : Des dispositions diverses et finales
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
