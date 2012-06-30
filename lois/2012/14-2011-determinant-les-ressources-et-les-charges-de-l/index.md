@@ -1,0 +1,119 @@
+# Loi N° 14/2011 du 02/01/2012 déterminant les ressources et les charges de l’Etat pour l’année 2012.
+
+- Nature: Loi
+- Numéro: 14/2011
+- Date du texte: 2012-01-02
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°92 du 2012-06-30
+- Source: https://www.journal-officiel.ga/2332-14-2011-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PARTIE I : DISPOSITIONS RELATIVES A
+- TITRE I : IMPOTS ET RESSOURCES AUTORISES
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- TITRE II : PLAFONDS DES GRANDES CATEGORIES
+  - [Article 4](art-004.md)
+- PARTIE I : CHARGES DE LA DETTE PUBLIQUE
+- PARTIE II : DEPENSES DE FONCTIONNEMENT
+- PARTIE III : DEPENSES D’INVESTISSEMENT
+- PARTIE IV : PRETS, AVANCES & DEPÔTS
+- TITRE III : DONNEES GENERALES DE
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- PARTIE I : RESSOURCES PROPRES
+- Titre 1 : Ressources courantes
+- Titre 2 : Ressources exceptionnelles
+- PARTIE II : RESSOURCES D'EMPRUNTS
+- Titre 4 : Emprunts liés
+- Titre 5 : Emprunts d'équilibre
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- PARTIE I : SERVICE DE LA DETTE PUBLIQUE
+- Titre 1 : Remboursement des emprunts et des crédits fournisseurs
+- Titre 2 : Intérêts sur emprunts et crédits fournisseurs
+- PARTIE II : FONCTIONNEMENT
+- Titre 3 : Personnel permanent
+- Titre 4 : Main d'œuvre non permanente
+- Titre 5 : Biens & services
+- Titre 6 : Transferts et interventions
+- PARTIE III : INVESTISSEMENTS
+- Titre 7 : Dépenses de développement
+- Titre 8 : Dépenses d'équipement
+- PARTIE IV : PRETS, AVANCES & DEPÔTS
+- Titre 9 : Prêts, avances et dépôts
+- Chapitre 1 : Dispositions du Code Général des Impôts
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Chapitre 2 : Des mesures fiscales incitatives
+  - [Article 12](art-012.md)
+- Section 1 : Des mesures incitatives de l’industrie du bois
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+- Section 2 : Des mesures incitatives en faveur de
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+- Section 3 : Des mesures incitatives en faveur du
+  - [Article 48](art-048.md)
+- Chapitre 3 : Dispositions diverses
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+- PARTIE II : EMPLOI DES CREDITS
+- TITRE I : REPARTITION, AFFECTATION ET UTILISATION DES CREDITS
+  - [Article 52](art-052.md)
+- Titre I Remboursements en capital (en F.cfa)
+- Titre II Paiements d’intérêts (en F.cfa)
+  - [Article 53](art-053.md)
+- TITRE 3 : Solde permanente
+- TITRE 4: Main d'œuvre non permanente
+- TITRE 5: Biens et services
+- TITRE 6: Transferts et interventions
+- TITRE 7: Développement
+- TITRE 7 : Développement
+- TITRE 8 : Equipement
+- TITRE 9 : Prêts avances et dépôts
+- TITRE II : MONTANT ET AFFECTATION DES EMPRUNTS ET CREDITS ACHETEURS
+  - [Article 54](art-054.md)
+- TITRE III : TIRAGES SUR EMPRUNTS OU LIGNES DE CREDITS
+  - [Article 55](art-055.md)
+- TITRE IV : COMPTES SPECIAUX
+  - [Article 56](art-056.md)
+- TITRE V : AVALS CONSENTIS PAR L’ETAT
+  - [Article 57](art-057.md)
+- TITRE VI : DISPOSITIONS DIVERSES ET FINALES
+  - [Article 58](art-058.md)
