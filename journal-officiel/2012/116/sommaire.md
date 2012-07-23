@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/2091-journal-officiel-n116/
 
 - MINISTERE DE L'ECONOMIE, DE L'EMPLOI ET DU DEVELOPPEMENT DURABLE — [Décret N° 0246/PR/MEEDD/MFAS du 19/06/2012 fixant la nature des travaux interdits aux femmes](../../../decrets/2012/06/0246-pr-meedd-mfas-fixant-la-nature-des-travaux-interdits-aux-femmes/index.md)
+- MINISTERE DE L'ECONOMIE, DE L'EMPLOI ET DU DEVELOPPEMENT DURABLE — [Décret N° 0249/PR/MEEDD du 19/06/2012 fixant l'organisation des conservations de la propriété foncière et des hypothèques](../../../decrets/2012/06/0249-pr-meedd-fixant-l-organisation-des-conservations-de-la/index.md)
