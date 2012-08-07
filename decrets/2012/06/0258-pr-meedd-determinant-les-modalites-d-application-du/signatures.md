@@ -1,0 +1,23 @@
+# Signatures
+
+Fait à Libreville, le 19 juin 2012
+
+Par le Président de la République,
+
+Chef de l’Etat
+
+Ali BONGO ONDIMBA
+
+Le Premier Ministre, Chef du Gouvernement
+
+Raymond NDONG SIMA
+
+Le Ministre de l’Economie, de l’Emploi et du Développement Durable
+
+Luc OYOUBI
+
+Le Ministre de la Santé
+
+Professeur Léon NZOUBA
+
+<section class="
