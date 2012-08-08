@@ -1,0 +1,319 @@
+# Décret N° 0254/PR/MEEDD du 17/06/2012 portant Code des Marchés Publics
+
+- Nature: Décret
+- Numéro: 0254/PR/MEEDD
+- Date du texte: 2012-06-17
+- Autorité: MINISTERE DE L’ECONOMIE, DE L’EMPLOI ET DU DEVELOPPEMENT DURABLE
+- Publication: Journal officiel n°118 du 2012-08-08
+- Source: https://www.journal-officiel.ga/2062-0254-pr-meedd-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre 1 : Des dispositions générales
+- Chapitre 1er : Des définitions
+  - [Article 2](art-002.md)
+- Chapitre II : Du champ d'application
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+- Chapitre III : Des principes généraux et des seuils
+- Section 1 : Des principes clés de la commande publique
+  - [Article 6](art-006.md)
+- Section 2 : Des seuils de passation
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Titre II : Du cadre institutionnel
+  - [Article 9](art-009.md)
+- Chapitre I : Des organes de passation
+  - [Article 10](art-010.md)
+- Section 1 : De la Personne Responsable du Marché
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- Section 2 : De la Commission d'Evaluation des Offres
+  - [Article 14](art-014.md)
+- Sous-section 1 : De la Commission Ordinaire
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Sous-section 2 : Des Commissions Spéciales d'Evaluation des Offres des marchés couverts par le secret défense et de la sécurité intérieure
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Chapitre II : Des organes de contrôle
+  - [Article 25](art-025.md)
+- Section 1 : De la Direction Générale des Marchés Publics
+  - [Article 26](art-026.md)
+- Section 2 : De la Cellule de Passation des Marches Publics
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Section 3 : De la Délégation Provinciale des Marchés Publics
+  - [Article 30](art-030.md)
+- Chapitre III : De l'organe de régulation
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Titre III : Des procédures de passation des marchés publics
+- Chapitre 1er : De la planification des marchés publics
+- Section 1 : Du plan de passation des marchés publics
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+- Section 2 : Des préalables à la passation
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+- Section 3 : Du groupement des commandes
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- Chapitre II : Des modes de passation des marchés publics
+  - [Article 43](art-043.md)
+- Section 1 : De l'appel d'offres
+  - [Article 44](art-044.md)
+- Sous-section 1 : De l'appel d'offres ouvert
+  - [Article 45](art-045.md)
+- Sous-section 2 : De l'appel d'offres restreint
+  - [Article 46](art-046.md)
+- Sous-section 3 : De l'appel d'offres précédé de pré-qualification
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+- Sous-section 4 : De l'appel d'offres ouvert en deux étapes
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+- Section 2 : Du concours
+  - [Article 51](art-051.md)
+- Section 3 : De l'entente directe
+  - [Article 52](art-052.md)
+- Sous-section 1 : Des conditions requises pour les marchés par entente directe
+  - [Article 53](art-053.md)
+- Sous-section 2 : Du plafonnement des marchés par entente directe
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+- Sous-section 3 : Du contrôle des prix spécifiques
+  - [Article 56](art-056.md)
+- Chapitre III : Du dossier d'appel d'offres
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+- Section 1 : Du règlement particulier d'appel d'offres
+  - [Article 59](art-059.md)
+- Section 2 : Des normes et agréments techniques
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+- Chapitre IV : De la publicité et du délai de remise des offres
+- Section 1 : De la publicité
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+- Sous-section 1 : Des moyens de publicité
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+- Sous-section 2 : Des caractéristiques des moyens électroniques
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+- Section 2 : Des délais de réception des offres ou des candidatures
+  - [Article 70](art-070.md)
+- Chapitre V : Des soumissionnaires
+- Section 1 : De la capacité des candidats
+- Sous-section 1 : Des capacités juridique, technique et financière
+  - [Article 71](art-071.md)
+- Sous-section 2 : De la justification des capacités
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Section 2 : Des exclusions et des incapacités
+  - [Article 74](art-074.md)
+- Section 3 : De la qualification technique
+- Sous-section 1: Du certificat de qualification
+  - [Article 75](art-075.md)
+- Sous-section 2 : Des déclarations inexactes
+  - [Article 76](art-076.md)
+- Chapitre VI : De la présentation, de la réception des offres et de l'ouverture des plis
+- Section 1 : De la présentation et de la réception des offres
+- Sous-section 1 : De la présentation des offres
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+- Sous-section 2 : De la réception des offres
+  - [Article 83](art-083.md)
+- Section 2 : De l'ouverture des plis
+- Sous-section 1 : De la séance d'ouverture des plis
+  - [Article 84](art-084.md)
+- Sous-section 2 : De l'appel d'offres infructueux
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- Chapitre VII : De l'évaluation des offres
+- Section 1 : De la Commission d'Evaluation des Offres
+- Sous-section 1 : Des séances d'ouverture des plis et d'analyse des offres
+  - [Article 87](art-087.md)
+- Sous-section 2 : Des critères d'évaluation des offres
+  - [Article 88](art-088.md)
+- Sous-section 3 : De la conformité des offres
+  - [Article 89](art-089.md)
+- Section 2 : De la préférence nationale et communautaire
+- Sous-section 1 : Des bénéficiaires
+  - [Article 90](art-090.md)
+- Sous-section 2 : Du régime de préférence
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+- Chapitre VIII : De l'attribution des marchés publics
+- Section 1 : Des procédures et des acteurs de la commande publique
+- Sous-section 1 : De l'avis de non objection de la Direction Générale des Marchés Publics
+  - [Article 94](art-094.md)
+- Sous-section 2 : Du rôle de la Commission d'Evaluation des Offres
+  - [Article 95](art-095.md)
+- Sous-section 3 : Des obligations de l'autorité contractante
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+- Sous-section 4 : Des offres anormalement basses et de la négociation
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+- Section 2 : De l'approbation des marchés et des formalités nécessaires
+- Sous-section 1 : De l'approbation des marchés publics
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+- Sous-section 2 : De la notification du marché
+  - [Article 104](art-104.md)
+- Sous-section 3 : De l'enregistrement, de l'entrée en vigueur et de la publication du marché
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+- Titre IV : De la délégation de service public
+- Chapitre 1er : De la personne publique délégante
+- Section 1 : De l'Etat et des collectivités locales
+  - [Article 108](art-108.md)
+- Section 2 : Des autres personnes délégantes
+  - [Article 109](art-109.md)
+- Chapitre 2 : De la sélection du délégataire
+- Section 1 : De la pré-qualification et de la négociation
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+  - [Article 112](art-112.md)
+- Section 2 : Des critères d'attribution
+  - [Article 113](art-113.md)
+- Titre V : Du partenariat public-privé
+- Chapitre I : Des dispositions générales
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+- Chapitre II : De la sélection de l'operateur du projet et du transfert du contrat
+- Section 1 : De la sélection
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+- Section 2 : Du transfert
+  - [Article 121](art-121.md)
+- Titre VI : De la forme et du contenu des marchés publics
+- Chapitre 1er : De la forme des marchés publics
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+- Chapitre II : Du contenu des marchés publics
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+- Titre VII : De l'exécution et du règlement des marchés publics
+- Chapitre I : De l'exécution des marchés publics
+- Section 1 : Du respect du cahier des charges
+- Sous-section 1 : Du cahier des clauses administratives
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+- Sous-section 2 : Des cahiers des clauses techniques
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+- Section 1 : Des prix des marchés publics
+- Sous-section 1 : De la rémunération du titulaire du marché
+  - [Article 136](art-136.md)
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+- Sous-section 2 : Du montant des travaux en régie
+  - [Article 141](art-141.md)
+- Section 3 : Des changements en cours d'exécution du contrat
+- Sous-section 1 : Des seuils de modification des marchés publics
+  - [Article 142](art-142.md)
+  - [Article 143](art-143.md)
+- Sous-section 2 : Du dépassement des délais contractuels
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+- Section 4 : De la sous-traitance et de la co-traitance
+- Sous-section 1 : De la sous-traitance
+  - [Article 146](art-146.md)
+- Sous-section 2 : De la co-traitance
+  - [Article 147](art-147.md)
+- Section 5 : Du nantissement et de la cession de créances
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+- Section 6 : Du règlement des marchés publics
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+- Sous-section 1 : Des avances aux marchés
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+- Sous-section 2 : Des acomptes
+  - [Article 157](art-157.md)
+  - [Article 158](art-158.md)
+  - [Article 159](art-159.md)
+  - [Article 160](art-160.md)
+- Sous-section 3 : Du paiement des sous-traitants
+  - [Article 161](art-161.md)
+  - [Article 162](art-162.md)
+- Sous-section 4 : Du virement bancaire
+  - [Article 163](art-163.md)
+- Chapitre II : Du contrôle de l'exécution, de la résiliation et de l'ajournement des marchés publics
+- Section 1 : Du contrôle de l'exécution des marchés publics
+  - [Article 164](art-164.md)
+- Section 2 : De la résiliation des marchés publics
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+- Section 3 : De l'ajournement des marchés publics
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+- Titre VIII : Du contentieux et des autres sanctions relatives aux marches publics
+- Chapitre I : Du contentieux de la passation des marchés publics
+- Section 1 : Du recours auprès de l'autorité contractante
+  - [Article 169](art-169.md)
+  - [Article 170](art-170.md)
+- Section 2 : Du recours auprès de l'Agence de Régulation des Marchés Publics
+  - [Article 171](art-171.md)
+  - [Article 172](art-172.md)
+  - [Article 173](art-173.md)
+  - [Article 174](art-174.md)
+  - [Article 175](art-175.md)
+  - [Article 176](art-176.md)
+- Chapitre II : Du contentieux de l'exécution des marchés publics
+  - [Article 177](art-177.md)
+  - [Article 178](art-178.md)
+- Chapitre IV : Des sanctions en cas de violation de la réglementation en matière de marchés publics
+- Section 1 : Des sanctions à l'encontre du soumissionnaire ou du titulaire
+  - [Article 179](art-179.md)
+  - [Article 180](art-180.md)
+  - [Article 181](art-181.md)
+  - [Article 182](art-182.md)
+- Section 2 : Des sanctions à l'encontre des acteurs de la commande publique
+  - [Article 183](art-183.md)
+- Titre IX : Des dispositions diverses et finales
+  - [Article 184](art-184.md)
+  - [Article 185](art-185.md)
+  - [Article 186](art-186.md)
