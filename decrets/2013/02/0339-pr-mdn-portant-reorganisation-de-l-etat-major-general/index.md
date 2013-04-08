@@ -1,0 +1,222 @@
+# Décret N° 0339/PR/MDN du 28/02/2013 Portant réorganisation de l’Etat-Major Général des forces armées
+
+- Nature: Décret
+- Numéro: 0339/PR/MDN
+- Date du texte: 2013-02-28
+- Autorité: MINISTERE DE LA DEFENSE NATIONALE
+- Publication: Journal officiel n°153 du 2013-04-08
+- Source: https://www.journal-officiel.ga/6343-0339-pr-mdn-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des attributions
+  - [Article 2](art-002.md)
+- Titre II : De l'organisation
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- Chapitre I : Du Cabinet
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Section I : Du Secrétariat de Coordination
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Section II : Du Secrétariat Particulier
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Section III : Du Secrétariat Central
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- Section IV : Du Service de Santé des forces armées
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Chapitre II : Des inspections
+  - [Article 21](art-021.md)
+- Section I : De l'Inspection des Services Administratifs et
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Section II : De l'Inspection des Services Techniques.
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+- Chapitre III : Des directions générales
+  - [Article 28](art-028.md)
+- Section I : De la Direction Générale des Opérations.
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+- Sous-section I : Du Secrétariat Particulier
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+- Sous-section II : De la Direction de l'Instruction
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Sous-section III : De la Direction des Plans et Emploi
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+- Sous-section IV : De la Direction des Renseignements
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+- Sous-section V : De la Direction des Relations Extérieures
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Sous-section VI : De la Direction des Sports et Loisirs
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+- Section II : De la Direction Générale des Transmissions et de
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+- Sous-section I : Du Secrétariat Particulier.
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+- Sous-section II : De la Direction des Transmissions
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+- Sous-section III : De la Direction de l'Informatique
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+- Sous-section IV : De la Direction des Equipements et de la
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+- Section III : De la Direction Générale de l'Organisation et des
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+- Sous-section I : Du Secrétariat Particulier
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+- Sous-section II : De la Direction de la Gestion des Personnels
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Sous-section III : De la Direction de la Chancellerie
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+- Sous-section IV : De la Direction de l'Organisation et des
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+- Sous-section V : De la Direction des Affaires Sociales
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+- Section IV : De la Direction Générale de la Logistique
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- Sous-section I : Du Secrétariat Particulier
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+- Sous-section II : De la Direction de la Logistique
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+- Sous-section III : De la Direction de l'infrastructure et du
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+- Sous-section III : De la Direction du Budget
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+- Sous-section IV : De la Direction de l'Armement et Munitions.
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+- Sous-section V : De la Direction du Service des Essences
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+- Sous-section VI : De la Direction des Transports Maritimes, Aériens et de Surface
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+- Section V : De la Direction Générale des Ecoles.
+  - [Article 107](art-107.md)
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+- Sous-section I : Du Secrétariat Particulier.
+  - [Article 111](art-111.md)
+  - [Article 112](art-112.md)
+- Sous-section II : De l'Ecole Nationale de Formation des
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+- Sous-section III : De l'Ecole Nationale des Sous-officiers
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+- Sous-section IV : Des Centres de Formation et d'Instruction
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+- Section VI : De la Direction Générale des Contre-Ingérences
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+- Sous-section 1 : Du Secrétariat de Coordination
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+  - [Article 136](art-136.md)
+- Sous-section II : De la Direction des Contre-Ingérences
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+- Sous-section III : De la Direction de la Sécurité Militaire
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+- Sous-section IV : De la Direction des Investigations
+  - [Article 143](art-143.md)
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+- Sous-section VII : De la Direction de l'Informatique et de la
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+- Sous-section VIII : De la Direction des Services Administratifs
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+  - [Article 157](art-157.md)
+- Sous-section IX : Des Postes des Contre-Ingérences et de la
+  - [Article 158](art-158.md)
+  - [Article 159](art-159.md)
+  - [Article 160](art-160.md)
+  - [Article 161](art-161.md)
+- Titre III : Des dispositions diverses et finales
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+  - [Article 164](art-164.md)
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+  - [Article 167](art-167.md)
