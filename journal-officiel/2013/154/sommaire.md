@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/2341-journal-officiel-n154/
 
 - CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 00001/CNC/2013 du 31/03/2013 portant retrait de la publicité relative aux produits de l'industrie du sexe et mise en demeure du journal « LA NATION »](../../../autres/2013/decision-00001-cnc-2013-portant-retrait-de-la-publicite-relative-aux/index.md)
+- CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 00005/CNC/2013 du 01/03/2013 infligeant une amende à l'entreprise privée de communication audiovisuelle « TELE HERMON »](../../../autres/2013/decision-00005-cnc-2013-infligeant-une-amende-a-l-entreprise-privee-de/index.md)
