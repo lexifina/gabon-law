@@ -1,0 +1,5 @@
+# Journal officiel n°154 du 2013-04-16
+
+Source : https://www.journal-officiel.ga/2341-journal-officiel-n154/
+
+- CONSEIL NATIONAL DE LA COMMUNICATION — [Décision N° 00001/CNC/2013 du 31/03/2013 portant retrait de la publicité relative aux produits de l'industrie du sexe et mise en demeure du journal « LA NATION »](../../../autres/2013/decision-00001-cnc-2013-portant-retrait-de-la-publicite-relative-aux/index.md)
