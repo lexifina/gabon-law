@@ -1,0 +1,68 @@
+# Décret N° 450/PR/MENESTFPRSCJS du 18/04/2013 fixant les modalités de préparation, d'organisation et de délivrance du Baccalauréat
+
+- Nature: Décret
+- Numéro: 450/PR/MENESTFPRSCJS
+- Date du texte: 2013-04-18
+- Autorité: MINISTERE DE L'EDUCATION NATIONALE, DE L'ENSEIGNEMENT SUPERIEUR ET TECHNIQUE, DE LA FORMATION PROFESSIONNELLE ET DE LA RECHERCHE SCIENTIFIQUE, CHARGE DE LA CULTURE, DE LA JEUNESSE ET DES SPORTS ________
+- Publication: Journal officiel n°155 BIS du 2013-04-24
+- Source: https://www.journal-officiel.ga/6392-450-pr-menestfprscjs-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- Chapitre I : De la définition du diplôme
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+- Section 1 : Du Baccalauréat d'Enseignement Général
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Section 2 : Du Baccalauréat Technologique
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Section 3 : Du Baccalauréat Professionnel
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Chapitre II : De la préparation du diplôme
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Chapitre III : De l'organisation de l'examen et de la
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Chapitre IV : De l'inscription
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Chapitre V : Des épreuves
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Chapitre VI : De l'admission et de la délivrance du
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Chapitre VII : Des réclamations, fraudes et sanctions
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+- Chapitre VIII : Dispositions transitoires, diverses et finales
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
