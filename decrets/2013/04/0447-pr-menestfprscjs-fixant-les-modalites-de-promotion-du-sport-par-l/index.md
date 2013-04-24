@@ -1,0 +1,65 @@
+# Décret N° 0447/PR/MENESTFPRSCJS du 18/04/2013 fixant les modalités de promotion du sport par l'Etat et d'autres collectivités publiques
+
+- Nature: Décret
+- Numéro: 0447/PR/MENESTFPRSCJS
+- Date du texte: 2013-04-18
+- Autorité: MINISTERE DE L'EDUCATION NATIONALE, DE L'ENSEIGNEMENT SUPERIEUR ET TECHNIQUE, DE LA FORMATION PROFESSIONNELLE ET DE LA RECHERCHE SCIENTIFIQUE, CHARGE DE LA CULTURE, DE LA JEUNESSE ET DES SPORTS ________
+- Publication: Journal officiel n°155 BIS du 2013-04-24
+- Source: https://www.journal-officiel.ga/6386-0447-pr-menestfprscjs-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- Chapitre I : Des dispositions générales
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Chapitre II : De l'organisation sportive nationale
+  - [Article 5](art-005.md)
+- Section I : De l'association
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Section II : De la ligue
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Section III : De la fédération
+  - [Article 11](art-011.md)
+- Section IV : Du Comité National Olympique
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- Section V : Du Conseil National des Sports
+  - [Article 14](art-014.md)
+- Chapitre III : Du Comité National des Promoteurs et
+  - [Article 15](art-015.md)
+- Chapitre IV : De la délégation de la maitrise d'ouvrage en
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Chapitre V : Du partenariat Etat, collectivités publiques et
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Chapitre VI : Du sport non développé
+  - [Article 20](art-020.md)
+- Chapitre VII : Des relations entre groupements sportifs,
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Chapitre VIII : De l'organisation des évènements sportifs
+  - [Article 24](art-024.md)
+- Chapitre IX : Des primes et privilèges
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Chapitre X : Du sport et de l'école
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Chapitre XI : Du sport en entreprise
+  - [Article 30](art-030.md)
+- Chapitre XII : De l'organisation territoriale du sport
+  - [Article 31](art-031.md)
+- Chapitre XIII : De la professionnalisation du sport
+  - [Article 32](art-032.md)
+- Chapitre XIV : Des dispositions transitoires et finales
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
