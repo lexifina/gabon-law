@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/3965-journal-officiel-n158-/
 
 - MINISTERE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE — [Décret N° 0457/PR/MBCPFP du 19/04/2013 réglementant la démission des agents publics permanents](../../../decrets/2013/04/0457-pr-mbcpfp-reglementant-la-demission-des-agents-publics/index.md)
+- MINISTERE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE — [Décret N° 0459/PR/MBCPFP du 19/04/2013 portant création et organisation de la Trésorerie Spéciale des Financements Extérieurs et des Contreparties](../../../decrets/2013/04/0459-pr-mbcpfp-portant-creation-et-organisation-de-la-tresorerie/index.md)
