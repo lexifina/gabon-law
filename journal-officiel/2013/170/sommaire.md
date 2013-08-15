@@ -1,0 +1,5 @@
+# Journal officiel n°170 du 2013-08-15
+
+Source : https://www.journal-officiel.ga/6674-journal-officiel-n170/
+
+- PRIMATURE — [Arrêté N° 1971/PM du 31/07/2013 modifiant certaines dispositions de l'arrêté n°4231/PM/MISPID du 8 juin 2012 portant création, attributions, composition et fonctionnement du projet Etat civil biométrique, fichier électoral et documents d'identité](../../../arretes/2013/07/1971-pm-modifiant-certaines-dispositions-de-l-arrete-n/index.md)
