@@ -1,0 +1,53 @@
+# Loi N° 004/2013 du 13/08/2013 complétant certaines dispositions de la loi n°14/63 du 8 mai1963 fixant la composition du domaine de l’Etat et les règles qui en déterminent les modes de gestion et d’aliénation
+
+- Nature: Loi
+- Numéro: 004/2013
+- Date du texte: 2013-08-13
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°171 du 2013-08-23
+- Source: https://www.journal-officiel.ga/6742-004-2013-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des dispositions générales
+- Chapitre I : Des définitions
+  - [Article 2](art-002.md)
+- Chapitre II : Des conditions d’occupation du domaine public maritime
+  - [Article 3](art-003.md)
+- Titre II : De la délimitation et de la consistance du domaine public maritime
+- Chapitre I : De la délimitation du domaine public maritime
+  - [Article 4](art-004.md)
+- Chapitre II : De la consistance du domaine public maritime
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- Titre III : Des principes de l’occupation du domaine public maritime
+- Chapitre I : De l’usage du domaine public maritime
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Chapitre II : De l’autorisation d’occupation temporaire
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- Chapitre III : Des concessions
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Titre IV : De la redevance
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Titre V : Des sanctions
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Titre VI : Des dispositions diverses et finales
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
