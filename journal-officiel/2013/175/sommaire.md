@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/6260-journal-officiel-n175-/
 
 - PARLEMENT — [Loi N° n°006/2013 du 21/08/2013 Loi n°006/2013 du 21 août 2013 portant instauration des mesures en faveur de la lutte antitabac en République Gabonaise](../../../lois/2013/n-006-2013-loi-n-006-2013-du-21-aout-2013-portant/index.md)
+- PARLEMENT — [Loi N° n°017/2013 du 21/08/2013 Loi n°017/2013 du 21 août 2013 portant organisation du régime de la sûreté et de la sécurité radiologiques et nucléaires et des garanties](../../../lois/2013/n-017-2013-loi-n-017-2013-du-21-aout-2013-portant/index.md)
