@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/2016-journal-officiel-n187-bis/
 
 - MINISTERE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE — [Arrêté N° 000328/MBCPFP/CAB/SG/AJE du 07/11/2013 portant mise sous séquestre des biens meubles et immeubles appartenant à Monsieur NDONG NKOUNA Jacques](../../../arretes/2013/11/000328-mbcpfp-cab-sg-aje-portant-mise-sous-sequestre-des-biens-meubles-et/index.md)
+- MINISTERE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE — [Arrêté N° 000329/MBCPFP/CAB/SG/AJE du 07/11/2013 portant mise sous séquestre des biens meubles et immeubles appartenant à Monsieur NDONG NKOUNA Jacques](../../../arretes/2013/11/000329-mbcpfp-cab-sg-aje-portant-mise-sous-sequestre-des-biens-meubles-et/index.md)
