@@ -1,0 +1,5 @@
+# Journal officiel n°193 BIS du 2014-02-14
+
+Source : https://www.journal-officiel.ga/21637-journal-officiel-n193-bis/
+
+- MINISTERE DE LA JUSTICE, GARDE DES SCEAUX, DES DROITS HUMAINS ET DES RELATIONS AVEC LES INSTITUTIONS CONSTITUTIONNELLES, PORTE-PAROLE DU GOUVERNEMENT — [Décret N° 0062/PR/MJGS/DHRIC/PPG du 07/02/2014 portant attribution de la nationalité gabonaise par voie de naturalisation](../../../decrets/2014/02/0062-pr-mjgs-dhric-ppg-portant-attribution-de-la-nationalite-gabonaise/index.md)
