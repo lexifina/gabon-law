@@ -1,0 +1,5 @@
+# Journal officiel n°205 du 2014-05-07
+
+Source : https://www.journal-officiel.ga/2521-journal-officiel-n205-/
+
+- MINISTERE DU BUDGET ET DES COMPTES PUBLICS — [Décret N° 0116/PR/MBCP du 15/04/2014 portant création et organisation de l'Agence Judiciaire de l'Etat](../../../decrets/2014/04/0116-pr-mbcp-portant-creation-et-organisation-de-l-agence/index.md)
