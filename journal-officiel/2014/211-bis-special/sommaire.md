@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/4357-journal-officiel-n211-bis-special-/
 
 - MINISTERE DE LA PREVOYANCE SOCIALE ET DE LA SOLIDARITE NATIONALE — [Décret N° 0225/PR/MPSSN du 23/06/2014 fixant les modalités de financement des activités génératrices de revenus des gabonais économiquement faibles en République Gabonaise](../../../decrets/2014/06/0225-pr-mpssn-fixant-les-modalites-de-financement-des-activites/index.md)
+- MINISTERE DE LA PREVOYANCE SOCIALE ET DE LA SOLIDARITE NATIONALE — [Décret N° 0226/PR/MPSSN du 23/06/2014 déterminant les modalités d'attribution des filets de protection économiques et des revenus solidaires en République Gabonaise](../../../decrets/2014/06/0226-pr-mpssn-determinant-les-modalites-d-attribution-des/index.md)
