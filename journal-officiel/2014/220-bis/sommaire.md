@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/6604-journal-officiel-n220-bis/
 
 - MINISTERE DE L’ECONOMIE ET DE LA PROSPECTIVE — [Décret N° 0278/PR/MEP du 21/08/2014 portant organisation de l’Agence de Régulation des Marchés Publics](../../../decrets/2014/08/0278-pr-mep-portant-organisation-de-l-agence-de-regulation/index.md)
+- MINISTERE DE L’ENERGIE ET DES RESSOURCES HYDRAULIQUES — [Décret N° 0279/PR/MBCP du 21/08/2014 portant création et organisation de la Société de Production et de Transport d’Electricité du Gabon](../../../decrets/2014/08/0279-pr-mbcp-portant-creation-et-organisation-de-la-societe-de/index.md)
