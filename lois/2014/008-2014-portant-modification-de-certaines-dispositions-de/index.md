@@ -1,0 +1,73 @@
+# Loi N° 008/2014 du 27/08/2014 portant modification de certaines dispositions de la loi n°22/2013 du 06 février 2014 déterminant les ressources et les charges de l'Etat pour l'année 2014
+
+- Nature: Loi
+- Numéro: 008/2014
+- Date du texte: 2014-08-27
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°220 TER du 2014-09-01
+- Source: https://www.journal-officiel.ga/6165-008-2014/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PARTIE I : DISPOSITIONS RELATIVES A L'EQUILIBRE FINANCIER
+- TITRE I : IMPOTS ET RESSOURCES AUTORISES
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- TITRE II : PLAFONDS DES GRANDES CATEGORIES DE DEPENSES
+  - [Article 4](art-004.md)
+- PARTIE I : CHARGES DE LA DETTE
+- PARTIE II: DEPENSES DE
+- PARTIE III : DEPENSES D'INVESTISSEMENT
+- PARTIE IV: PRETS,
+- TITRE III : DONNEES GENERALES DE L'EQUILIBRE FINANCIER ET VOIES ET MOYENS Y RELATIFS
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- PARTIE I : RESSOURCES PROPRES
+- Titre I : Ressources courantes
+- Titre II : Ressources exceptionnelles
+- PARTIE II : RESSOURCES D’EMPRUNTS DDD'EMPRUNTS
+- Titre I : Emprunts liés
+- Titre II : Emprunts d'équilibre
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- PARTIE I : SERVICE DE LA DETTE PUBLIQUE
+- Titre 1 : Remboursement des emprunts et des crédits
+- Titre 2 : Intérêts sur emprunts et crédits fournisseurs
+- PARTIE II : FONCTIONNEMENT
+- Titre 3 : Personnel permanent
+- Titre 4 : Main d'œuvre non permanente
+- Titre 5 : Biens & services
+- Titre 6 : Transferts et interventions
+- PARTIE III : INVESTISSEMENTS
+- Titre 7 : Dépenses de développement
+- Titre 8 : Dépenses d'équipement
+- PARTIE IV: PRETS, AVANCES & DEPÔTS
+- Titre 9 : Prêts, avances et dépôts
+  - [Article 10](art-010.md)
+- PARTIE II : EMPLOI DES CREDITS
+- TITRE Ier : REPARTITION, AFFECTATION ET UTILISATION DES CREDITS
+  - [Article 11](art-011.md)
+- Titre I Remboursements en capital (en F. CFA)
+- Titre II Paiements d'intérêts (en F. CFA)
+  - [Article 12](art-012.md)
+- TITRE III Solde Permanente
+- TITRE IV Main d’œuvre non permanente
+- TITRE IV Main d’œuvre non permanente
+- TITRE V Biens et Services
+- TITRE VI Transferts et Interventions
+- TITRE VII
+- TITRE VIII
+  - [Article 13](art-013.md)
+- TITRE IX Prêts, avances et dépôts
+- TITRE II : MONTANT ET AFFECTATION DES EMPRUNTS
+  - [Article 14](art-014.md)
+- TITRE III : TIRAGES SUR EMPRUNTS OU LIGNES DE CREDITS
+  - [Article 15](art-015.md)
+- TITRE IV : COMPTES SPECIAUX
+  - [Article 16](art-016.md)
+- TITRE V : AVALS CONSENTIS PAR L'ETAT
+  - [Article 17](art-017.md)
+- TITRE VI : DISPOSITIONS DIVERSES ET FINALES
+  - [Article 18](art-018.md)
