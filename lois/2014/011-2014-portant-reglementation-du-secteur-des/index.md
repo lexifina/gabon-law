@@ -1,0 +1,342 @@
+# Loi N° 011/2014 du 24/08/2014 portant réglementation du secteur des Hydrocarbures en République Gabonaise
+
+- Nature: Loi
+- Numéro: 011/2014
+- Date du texte: 2014-08-24
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°221 du 2014-09-08
+- Source: https://www.journal-officiel.ga/6172-011-2014/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- TITRE I : Des dispositions générales
+- Chapitre I : Des règles, principes et objectifs
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Chapitre II : Des définitions
+  - [Article 5](art-005.md)
+- Chapitre III : Ou régime des ressources, des données et informations du cadastre des hydrocarbures
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- TITRE II : Du cadre institutionnel
+  - [Article 11](art-011.md)
+- Chapitre I : Du Ministère
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Chapitre Il : De l'autorité de régulation
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Chapitre III : De l'opérateur national
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Chapitre IV : Des organes consultatifs
+  - [Article 29](art-029.md)
+- TITRE III : Des activités amont
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+- Chapitre 1 : Des contrats d'hydrocarbures
+  - [Article 35](art-035.md)
+- Section 1 : Des dispositions communes
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+- Section 2 : Des dispositions spécifiques à chaque type de contrat d'hydrocarbures
+- Sous-section 1 : Du contrat de services
+  - [Article 40](art-040.md)
+- Sous-section 2 : Du contrat d'évaluation technique
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- Sous-section 3 : Du contrat d'exploration
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+- Sous-section 4 : Du contrat de production et de partage de production
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+- Sous-section 5 : Du contrat d'exploration et de partage de production
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+- Chapitre II : Des titres pétroliers ou des autorisations
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+- Section 1 : De l'autorisation de prospection
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+- Section 2 : De l'autorisation exclusive d'exploration
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+  - [Article 108](art-108.md)
+- Section 3 : De l'Autorisation Exclusive de Développement et d'Exploitation
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+- Chapitre III : Du transport et du stockage des hydrocarbures
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+- Chapitre IV : De l'obligation de fourniture de pétrole brut
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+- Chapitre V : Des dispositions spécifiques au gaz naturel
+- Section 1 : Du gaz non associé
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+- Section 2 : Du gaz associé
+  - [Article 128](art-128.md)
+- Section 3 : Du torchage
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+- TITRE IV: Des Activités Aval
+- Chapitre 1 : Des dispositions générales
+- Section 1 : Des conditions d'exercice
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+  - [Article 136](art-136.md)
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+- Section 2 : Des autorisations
+  - [Article 139](art-139.md)
+- Chapitre II : Des dispositions spécifiques à chaque activité aval
+- Section 1 : De la transformation des hydrocarbures
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+- Section 2 : De l'importation et exportation d'hydrocarbures, de produits pétroliers, de produits gaziers et de leurs dérivés
+  - [Article 143](art-143.md)
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+  - [Article 147](art-147.md)
+  - [Article 148](art-148.md)
+- Section 3 : Du transport de produits pétroliers, de produits gaziers et de leurs dérivés
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+- Section 4 : Du stockage et de l'entreposage de Produits pétroliers, de produits gaziers et de leurs dérivés
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+- Section 5 : De la distribution de produits pétroliers, gaziers et de leurs dérivés
+  - [Article 154](art-154.md)
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+  - [Article 157](art-157.md)
+  - [Article 158](art-158.md)
+- Section 6 : De la détermination du prix de vente des produits pétroliers
+  - [Article 159](art-159.md)
+  - [Article 160](art-160.md)
+  - [Article 161](art-161.md)
+- TITRE V : Des contrôles et des sanctions
+- Chapitre 1 : Des dispositions communes au contrôle et aux sanctions des activités amont et aval
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+  - [Article 164](art-164.md)
+- Section 1: Du contrôle technique
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+  - [Article 169](art-169.md)
+  - [Article 170](art-170.md)
+  - [Article 171](art-171.md)
+  - [Article 172](art-172.md)
+- Section 2 : Du contrôle comptable, juridique et financier
+  - [Article 173](art-173.md)
+  - [Article 174](art-174.md)
+  - [Article 175](art-175.md)
+  - [Article 176](art-176.md)
+- Section 3 : Des sanctions relatives aux activités Amont
+  - [Article 177](art-177.md)
+  - [Article 178](art-178.md)
+  - [Article 179](art-179.md)
+  - [Article 180](art-180.md)
+- Section 4 : Des sanctions relatives aux activités Aval
+  - [Article 181](art-181.md)
+  - [Article 182](art-182.md)
+  - [Article 183](art-183.md)
+  - [Article 184](art-184.md)
+- Section 5 : Des autres sanctions et pénalités
+  - [Article 185](art-185.md)
+  - [Article 186](art-186.md)
+- TITRE VI : Des dispositions communes aux activités d'hydrocarbures
+- Chapitre 1 : Du contenu local et de la responsabilité sociale des entreprises
+- Section 1 : Du contenu local
+  - [Article 187](art-187.md)
+  - [Article 188](art-188.md)
+  - [Article 189](art-189.md)
+- Section 2 : De la responsabilité sociale des entreprises
+  - [Article 190](art-190.md)
+  - [Article 191](art-191.md)
+  - [Article 192](art-192.md)
+- Chapitre II : De la qualité, de l'hygiène, de la santé, de la sécurité, de l'environnement et de la sûreté
+  - [Article 193](art-193.md)
+  - [Article 194](art-194.md)
+  - [Article 195](art-195.md)
+  - [Article 196](art-196.md)
+  - [Article 197](art-197.md)
+  - [Article 198](art-198.md)
+- Chapitre III : De la responsabilité industrielle et des assurances
+  - [Article 199](art-199.md)
+  - [Article 200](art-200.md)
+  - [Article 201](art-201.md)
+- Chapitre IV : De l'obligation d'information
+  - [Article 202](art-202.md)
+  - [Article 203](art-203.md)
+  - [Article 204](art-204.md)
+- Chapitre V: De la sous-traitance pétrolière
+  - [Article 205](art-205.md)
+  - [Article 206](art-206.md)
+  - [Article 207](art-207.md)
+- TITRE VII: Du régime fiscal, douanier, de changes et des contributions diverses
+- Chapitre 1 : Des activités amont
+  - [Article 208](art-208.md)
+  - [Article 209](art-209.md)
+  - [Article 210](art-210.md)
+  - [Article 211](art-211.md)
+- Section 1 : Du régime fiscal
+  - [Article 212](art-212.md)
+- Sous-Section 3 : De la redevance minière proportionnelle
+  - [Article 216](art-216.md)
+  - [Article 217](art-217.md)
+  - [Article 218](art-218.md)
+  - [Article 219](art-219.md)
+- Sous-Section 4 : De l'impôt sur les sociétés
+  - [Article 220](art-220.md)
+  - [Article 221](art-221.md)
+  - [Article 222](art-222.md)
+  - [Article 223](art-223.md)
+  - [Article 224](art-224.md)
+  - [Article 225](art-225.md)
+  - [Article 226](art-226.md)
+  - [Article 227](art-227.md)
+  - [Article 228](art-228.md)
+  - [Article 229](art-229.md)
+  - [Article 230](art-230.md)
+- Sous-Section 5 : Du droit de mutation et des plus-values de cession
+  - [Article 231](art-231.md)
+  - [Article 232](art-232.md)
+  - [Article 233](art-233.md)
+  - [Article 234](art-234.md)
+- Sous-section 6 : De la taxe sur la valeur ajoutée
+  - [Article 235](art-235.md)
+- Section 2 : Du régime douanier
+  - [Article 236](art-236.md)
+  - [Article 237](art-237.md)
+  - [Article 238](art-238.md)
+  - [Article 239](art-239.md)
+  - [Article 240](art-240.md)
+  - [Article 241](art-241.md)
+  - [Article 242](art-242.md)
+  - [Article 243](art-243.md)
+  - [Article 244](art-244.md)
+  - [Article 245](art-245.md)
+- Section 3 : Des contributions diverses
+  - [Article 246](art-246.md)
+- Section 4 : Des exonérations
+  - [Article 247](art-247.md)
+- Chapitre II : Des activités aval
+- Section 1 : Du régime fiscal
+  - [Article 248](art-248.md)
+  - [Article 249](art-249.md)
+- Section 2 : Du régime douanier
+  - [Article 250](art-250.md)
+- Chapitre III : Du régime des changes
+  - [Article 251](art-251.md)
+- TITRE VIII : Des dispositions diverses, transitoires et finales
+- Chapitre 1 : Des dispositions diverses
+  - [Article 252](art-252.md)
+- Section 1 : De la loi applicable
+  - [Article 253](art-253.md)
+- Section 2 : Du règlement des différends
+  - [Article 254](art-254.md)
+- Chapitre II : Des dispositions transitoires
+  - [Article 255](art-255.md)
+  - [Article 256](art-256.md)
+  - [Article 257](art-257.md)
+  - [Article 258](art-258.md)
+- Chapitre III : Des dispositions finales
+  - [Article 259](art-259.md)
+  - [Article 260](art-260.md)
