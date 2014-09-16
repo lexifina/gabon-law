@@ -1,0 +1,239 @@
+# Loi N° 007/2014 du 31/07/2014 relative à la protection de l'environnement en République Gabonaise
+
+- Nature: Loi
+- Numéro: 007/2014
+- Date du texte: 2014-07-31
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°222 du 2014-09-16
+- Source: https://www.journal-officiel.ga/6186-007-2014/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des dispositions générales
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+- Titre II : Des définitions, des règles et des principes fondamentaux
+- Chapitre 1er : Des définitions
+  - [Article 6](art-006.md)
+- Chapitre 2 : Des règles et des principes fondamentaux
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Titre III : Du cadre institutionnel
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Chapitre 1er : Du Fonds de Sauvegarde de l’Environnement
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Chapitre 2 : Des associations de protection de l’environnement
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- Titre IV : Des outils, moyens et mécanismes
+- Chapitre 1er : Du plan national de l’environnement
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- Chapitre 2 : De l'éducation à l'environnement et la sensibilisation du public
+- Section 1 : De l'éducation à l'environnement
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Section 2 : De la sensibilisation du public
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Section 3 : Du droit à l’information environnementale
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Chapitre 3 : Des procédures environnementales
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Section 1 : De l’évaluation environnementale stratégique
+  - [Article 29](art-029.md)
+- Section 2 : Des études d’impact d’audits et des charges
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Section 3 : Des enquêtes et autres consultations publiques
+  - [Article 38](art-038.md)
+- Titre V : Du changement climatique, des énergies renouvelables et des économies d'énergie
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+- Chapitre 1er : De l’atténuation des émissions de gaz à
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+- Chapitre 2 : De l'efficacité énergétique et de l'adaptation au changement climatique
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+- Chapitre III : Des énergies renouvelables
+  - [Article 51](art-051.md)
+- Titre VI : De la protection des ressources naturelles et de l'aménagement durable du territoire
+  - [Article 52](art-052.md)
+- Chapitre 1er : De l’air et l’atmosphère
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+- Chapitre 2 : Des mers, des océans et du littoral
+  - [Article 56](art-056.md)
+- Section 1 : Des mers et des océans
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+- Section 2 : De l'exploration et de l'exploitation des ressources en milieu marin
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+- Section 3 : Du littoral
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+- Chapitre 3 : Des eaux continentales
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+- Chapitre 4 : De l'exploitation du sol et du sous-sol
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Chapitre 5 : De la faune, de la flore et de la biodiversité
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+- Chapitre 6 : Des aires protégées
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+- Chapitre 7 : De l’aménagement durable du territoire
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+- Titre VII : De la prévention et de la gestion des risques, des pollutions et des nuisances
+- Chapitre 1er : Des moyens de lutte et de prévention
+- Section 1 : Des plans d’urgence
+  - [Article 84](art-084.md)
+- Section 2 : Des dispositions techniques pour prévenir les pollutions et les nuisances
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- Chapitre 2 : Des facteurs potentiels de pollutions et de nuisances
+  - [Article 87](art-087.md)
+- Section 1 : Des installations classées
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+- Section 2 : Des déchets
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+- Sous-section 1 : De la prévention par réduction à la source
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+- Sous-section 2 : De la collecte et de l’élimination des déchets
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+- Sous-section 3 : Des déchets dangereux
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+- Section 3 : Des substances dangereuses
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+- Section 4 : Des biotechnologies
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+- Section 5 : Des nuisances sonores et vibratoires
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+- Section 6 : Des nuisances olfactives
+  - [Article 114](art-114.md)
+- Section 7 : Des nuisances visuelles
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+- Section 8 : Des nuisances lumineuses
+  - [Article 117](art-117.md)
+- Section 9 : Des champs magnétiques
+  - [Article 118](art-118.md)
+- Titre VIII : Du régime de prévention et de réparation des dommages causés à l'environnement
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+- Chapitre 1er : Du champ d’application
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+- Chapitre 2 : Des modalités de prévention et de réparation
+- Section 1 : Des principes
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+- Section 2 : Des mesures de prévention
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+- Section 3 : Des mesures de réparation
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+- Section 4 : Des pouvoirs de police administrative
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+  - [Article 136](art-136.md)
+  - [Article 137](art-137.md)
+- Chapitre 3 : De la responsabilité civile
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+- Titre IX : Du régime de répression
+- Chapitre 1er : Des sanctions administratives
+  - [Article 142](art-142.md)
+- Chapitre 2 : De la mise en œuvre de la responsabilité pénale
+- Section 1 : De la constatation des infractions
+  - [Article 143](art-143.md)
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+  - [Article 147](art-147.md)
+- Section 2 : De la responsabilité pénale des personnes physiques
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+- Section 3 : De la responsabilité pénale des personnes morales
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+  - [Article 157](art-157.md)
+  - [Article 158](art-158.md)
+- Titre X : Des dispositions fiscales
+  - [Article 159](art-159.md)
+  - [Article 160](art-160.md)
+- Titre XI : Des dispositions diverses et finales
+  - [Article 161](art-161.md)
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+  - [Article 164](art-164.md)
