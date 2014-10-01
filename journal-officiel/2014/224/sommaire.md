@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/2762-journal-officiel-n224/
 
 - MINISTERE DE LA PROMOTION DES INVESTISSEMENTS, DES TRAVAUX PUBLICS, DES TRANSPORTS, DE L’HABITAT ET DU TOURISME, CHARGE DE L’AMENAGEMENT DU TERRITOIRE — [Décret N° 0316/PR/MPIIHAT du 25/09/2014 portant déclaration d'utilité publique](../../../decrets/2014/09/0316-pr-mpiihat-portant-declaration-d-utilite-publique/index.md)
+- MINISTERE DE LA PROMOTION DES INVESTISSEMENTS, DES TRAVAUX PUBLICS, DES TRANSPORTS, DE L’HABITAT ET DU TOURISME, CHARGE DE L’AMENAGEMENT DU TERRITOIRE — [Décret N° 0317/PR/MPIIHAT du 25/09/2014 portant déclaration d'utilité publique](../../../decrets/2014/09/0317-pr-mpiihat-portant-declaration-d-utilite-publique/index.md)
