@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/6527-journal-officiel-n230-bis-special/
 
 - MINISTERE DE L’INTERIEUR, DE LA SECURITE PUBLIQUE ET DE LA DECENTRALISATION — [Décret N° 0389/PR/MISPD du 14/11/2014 portant nomination des membres des bureaux des commissions électorales locales pour l’organisation de l’élection des sénateurs de l’année 2014](../../../decrets/2014/11/0389-pr-mispd-portant-nomination-des-membres-des-bureaux-des/index.md)
+- MINISTERE DE L’INTERIEUR, DE LA SECURITE PUBLIQUE ET DE LA DECENTRALISATION — [Décret N° 0390/PR/MISPD du 14/11/2014 dressant le tableau des électeurs sénatoriaux pour l'élection des sénateurs de l’année 2014](../../../decrets/2014/11/0390-pr-mispd-dressant-le-tableau-des-electeurs-senatoriaux/index.md)
