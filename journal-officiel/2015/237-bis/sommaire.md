@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/1756-journal-officiel-n237-bis/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0551/PR/MTL du 16/12/2016 portant modification de certaines dispositions du décret n°0051/PR/MT du 12 janvier 2015 relatif à l'importation des véhicules d'occasion en République Gabonaise](../../../decrets/2015/01/0551-pr-mtl-portant-modification-de-certaines-dispositions-du/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0059/PR du 19/01/2015 portant promulgation de la loi n°025/2014 autorisant le Président de la République à légiférer par ordonnances pendant l'intersession parlementaire](../../../decrets/2015/01/0059-pr-portant-promulgation-de-la-loi-n-025-2014/index.md)
