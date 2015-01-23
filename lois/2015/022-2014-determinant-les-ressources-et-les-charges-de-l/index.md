@@ -1,0 +1,175 @@
+# Loi N° 022/2014 du 19/01/2015 déterminant les ressources et les charges de l'Etat pour l'année 2015
+
+- Nature: Loi
+- Numéro: 022/2014
+- Date du texte: 2015-01-19
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°237 TER du 2015-01-23
+- Source: https://www.journal-officiel.ga/1814-022-2014/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PREMIERE PARTIE : CONDITIONS GENERALES DE L'EQUILIBRE
+- TITRE Ier : DISPOSITIONS RELATIVES AUX RESSOURCES
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- LIVRE I : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE Ier : IMPOT SUR LES SOCIETES
+- Chapitre 1er : Champ d’application de l’impôt
+- Section 1 : Sociétés et collectivités imposables
+- LIVRE I : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE Ier : IMPOT SUR LES SOCIETES
+- Chapitre 2 : Bénéfices imposables
+- Section 3 : Charges déductibles
+- Sous-section 1 : Frais généraux
+- Paragraphe 1 : Rémunérations et prestations diverses
+- LIVRE I : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE Ier : IMPOT SUR LES SOCIETES
+- Chapitre 2 : Bénéfices imposables
+- Section 3 : Charges déductibles
+- Sous-section 1 : Frais généraux
+- Paragraphe 2 : Dépenses locatives
+- LIVRE I : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE Ier : IMPOT SUR LES SOCIETES
+- Chapitre 2 : Bénéfices imposables
+- Section 2 : Plus-values
+- LIVRE I : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE Ier : IMPOT SUR LES SOCIETES
+- Chapitre 2 : Bénéfices imposables
+- Section 3 : Charges déductibles
+- LIVRE I : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE Ier : IMPOT SUR LES SOCIETES
+- Chapitre 3 : Prix de transferts
+- LIVRE I : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE Ier : IMPOT SUR LES SOCIETES
+- Chapitre 2 : Bénéfices imposables
+- Section 3 : Charges déductibles
+- Sous-section 1 : Frais généraux
+- Paragraphe 1 : Rémunérations et prestations diverses
+- LIVRE I : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE Ier : IMPOT SUR LES SOCIETES
+- Chapitre 5 : Obligations des personnes imposables
+- Section 2 : Déclaration annuelle des résultats
+- LIVRE I : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE Ier : IMPOT SUR LES SOCIETES
+- Chapitre 6 : Paiement de l’impôt
+- Section 1 : Modalités de recouvrement
+- LIVRE I : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE 2 : IMPOT SUR LE REVENU DES PERSONNES PHYSIQUES
+- Chapitre 2 : Revenus imposables
+- Section 1 : Détermination des bénéfices ou des revenus nets des diverses catégories de revenus
+- Sous-section 3 : Revenus des capitaux mobiliers
+- Paragraphe 1 : Définitions
+- LIVRE II : TAXE SUR LE CHIFFRE D’AFFAIRES
+- TITRE Ier : TAXE SUR LA VALEUR AJOUTEE (TVA)
+- Chapitre 2 : Modalité de calcul
+- Section 1 : Fait générateur et exigibilité
+- TITRE II : DROITS D’ACCISES
+- Chapitre 1er : Champ d’application et taux des droits d’accises
+- LIVRE III : IMPOTS ET TAXES DIVERS
+- TITRE IV : TAXES DIVERSES
+- Chapitre 3 : Redevance d’Usure de la Route (RUR)
+- LIVRE III : IMPOT ET TAXES DIVERS
+- Chapitre 9 : Taxe sur les jeux de hasard
+- Section 2 : Taux
+- LIVRE IV : DROITS D’ENREGISTREMENT ET DU TIMBRE
+- TITRE Ier : DROITS D’ENREGISTREMENT
+- Chapitre 8 : Fixation des droits
+- Section 2 : Actes soumis au droit proportionnel
+- Sous-section 6 : Actes soumis au droit proportionnel de 6%.
+- LIVRE V : PROCEDURES FISCALES
+- TITRE Ier : ASSIETTE DE L’IMPOT
+- Chapitre unique : Obligations des contribuables
+- Section 3 : Obligations au paiement de l’impôt
+- TITRE II : CONTROLE DE L’IMPOT
+- Chapitre 5 : Droit de renseignement
+- TITRE IV : SANCTIONS
+- Chapitre 1 : Sanctions fiscales
+- Section 1 : Pénalité d’assiette
+- Sous-section 2 : Retard dans la déclaration ou absence de déclaration
+- Section 3 : Pénalités particulières
+- Sous-section 3 : Refus de se soumettre au droit de communication et au droit de renseignement
+  - [Article 5](art-005.md)
+- Chapitre 1er : Des dispositions générales
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Chapitre 2 : Des incidences fiscales
+- Section 1 : De l’impôt sur les sociétés
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Section 2 : De la Taxe sur la Valeur Ajoutée
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Section 3 : Des droits d’enregistrement
+  - [Article 24](art-024.md)
+- Section 4 : Du droit de reprise
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+- Titre 1 : Recettes fiscales
+- Titre 2 : Dons, legs et fonds de concours
+- Titre 3 : Cotisations sociales
+- Titre 4 : Autres recettes
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- TITRE II : PLAFONDS DES DEPENSES
+  - [Article 30](art-030.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- TITRE III : EQUILIBRE FINANCIER DES RESSOURCES ET DES CHARGES
+  - [Article 31](art-031.md)
+- Titre 1. Recettes fiscales
+- Titre 1. Charges financières de la dette
+- Titre 2. Dons, legs et fonds de concours
+- Titre 2.Dépenses de personnel
+- Titre 3. Cotisations sociales
+- Titre 3. Dépenses de biens et services
+- Titre 4. Autres recettes
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 36](art-036.md)
+- TITRE Ier : REPARTITION DES CREDITS DES MISSIONS
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- TITRE IV : GARANTIES CONSENTIES PAR L’ETAT
+  - [Article 39](art-039.md)
+- TITRE V : CONVENTIONS DE PRET AVEC LES BAILLEURS DE FONDS
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- TITRE VI : PRETS ET AVANCES
+  - [Article 42](art-042.md)
+- TITRE VII : DISPOSITIONS DIVERSES ET FINALES
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
