@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/720-journal-officiel-n241/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 00003/PR/2015 du 29/01/2015 autorisant l'Etat Gabonais à contracter un emprunt](../../../ordonnances/2015/00003-pr-2015-autorisant-l-etat-gabonais-a-contracter-un-emprunt/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0036/PR du 07/01/2015 portant promulgation de la loi n°014/2014 modifiant certains articles du Code Civil.](../../../decrets/2015/01/0036-pr-portant-promulgation-de-la-loi-n-014-2014/index.md)
