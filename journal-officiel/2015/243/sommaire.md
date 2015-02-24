@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/1892-journal-officiel-n243/
 
 - PARLEMENT — [Loi N° 018/2014 du 30/01/2015 autorisant la ratification de l’Accord portant Traité Révise de la CEMAC](../../../lois/2015/018-2014-autorisant-la-ratification-de-l-accord-portant/index.md)
+- PARLEMENT — [Loi N° 019/2014 du 30/01/2015 modifiant et complétant certaines dispositions de l'ordonnance n°024/PR/2010 du 12 août 2010 portant création et organisation de la Caisse des Dépôts et Consignations](../../../lois/2015/019-2014-modifiant-et-completant-certaines-dispositions-de/index.md)
