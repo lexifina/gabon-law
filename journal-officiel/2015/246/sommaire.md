@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/1929-journal-officiel-n246/
 
 - MINISTERE DE LA FONCTION PUBLIQUE ET DE LA REFORME ADMINISTRAVE — [Décret N° 0139/PR/MFPRA du 02/03/2015 portant révision du décret n°25/PR/MBCPFP du 16 janvier 2013 portant création et organisation d'une Direction Centrale des Ressources Humaines](../../../decrets/2015/03/0139-pr-mfpra-portant-revision-du-decret-n-25-pr-mbcpfp-du-16/index.md)
+- PRIMATURE — [Arrêté N° 0152/PM du 02/03/2015 portant désignation des membres de la Commission Interministérielle chargée de préparer l'échéance de la Convention de Concession du Service Public de l'Eau Potable et de l'Energie Electrique](../../../arretes/2015/03/0152-pm-portant-designation-des-membres-de-la-commission/index.md)
