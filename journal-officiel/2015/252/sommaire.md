@@ -1,0 +1,5 @@
+# Journal officiel n°252 du 2015-05-01
+
+Source : https://www.journal-officiel.ga/20968-journal-officiel-n252/
+
+- MINISTERE DES MINES, DE L’INDUSTRIE ET DU TOURISME — [Décret N° 0236/PR/MMIT du 02/04/2015 portant réorganisation de la Direction Générale du Tourisme et des Loisirs](../../../decrets/2015/04/0236-pr-mmit-portant-reorganisation-de-la-direction-generale/index.md)
