@@ -1,0 +1,483 @@
+# Loi organique N° 001/2014 du 14/06/2015 relative à la décentralisation
+
+- Nature: Loi organique
+- Numéro: 001/2014
+- Date du texte: 2015-06-14
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°260 du 2015-07-07
+- Source: https://www.journal-officiel.ga/2791-001-2014/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des dispositions générales
+- Chapitre Ier : De l'objet de la loi
+  - [Article 2](art-002.md)
+- Chapitre II : Des définitions
+  - [Article 3](art-003.md)
+- Chapitre III : Du classement des communes
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Titre II : De la création, de la délimitation, de la modification et de la suppression des
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- Titre III : De l'organisation des collectivités locales
+- Chapitre Ier : Des dispositions communes
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Chapitre II : Des conseils des collectivités locales
+- Section 1 : De la composition des conseils locaux
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Chapitre III : Des bureaux des conseils des collectivités locales
+- Section 1 : Des dispositions communes
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Section 2 : Du bureau du conseil d'arrondissement
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Titre IV : Des attributions des collectivités locales
+- Chapitre Ier : Des attributions des conseils des collectivités locales
+- Section 1 : Des attributions communes aux conseils des collectivités locales
+  - [Article 36](art-036.md)
+- Section 2 : Des attributions spécifiques aux conseils des collectivités locales
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Chapitre II : Des attributions des bureaux des conseils des collectivités locales
+- Section 1 : Des attributions communes aux bureaux des conseils des collectivités locales
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+- Section 2 : Des attributions spécifiques du président du bureau du conseil municipal
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+- Section 3 : Des attributions spécifiques du président du bureau du conseil d'arrondissement
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+- Section 4 : Des attributions spécifiques du président du bureau du conseil départemental
+  - [Article 61](art-061.md)
+- Titre V : Du fonctionnement des collectivités locales
+- Chapitre Ier : Du fonctionnement des conseils des collectivités locales
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+- Chapitre II : De la délégation spéciale
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+- Chapitre III : De la suppléance, de la vacance et des sanctions
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+- Chapitre IV : De la police municipale
+  - [Article 98](art-098.md)
+- Chapitre V : Des personnels des collectivités locales
+- Section 1 : Des types de personnels des collectivités locales
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+- Section 2 : De la formation et du perfectionnement des personnels des collectivités locales
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+- Titre VI : De la libre gestion des collectivités locales
+- Chapitre Ier : Du domaine des collectivités locales
+  - [Article 107](art-107.md)
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+- Section 1 : Du domaine public
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+- Section 2 : Du domaine privé
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+- Section 3 : Des biens et droits indivis entre collectivités locales
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+- Chapitre II : De l'administration des biens et des services des collectivités locales
+  - [Article 120](art-120.md)
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+- Chapitre III : De la responsabilité des collectivités locales
+  - [Article 136](art-136.md)
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+  - [Article 143](art-143.md)
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+  - [Article 147](art-147.md)
+- Titre VII : De la coopération locale et décentralisée
+- Chapitre Ier : Des dispositions générales
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+- Chapitre II : Des comités d'initiatives et consultatifs
+  - [Article 159](art-159.md)
+  - [Article 160](art-160.md)
+  - [Article 161](art-161.md)
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+  - [Article 164](art-164.md)
+- Chapitre III : De la coopération locale
+- Section 1 : Des dispositions communes
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+- Section 2 : Du syndicat de communes
+- Sous-section 1 : Du statut du syndicat de communes
+  - [Article 169](art-169.md)
+  - [Article 170](art-170.md)
+  - [Article 171](art-171.md)
+- Sous-section 2 : De l'organisation et du fonctionnement du syndicat de communes
+  - [Article 172](art-172.md)
+  - [Article 173](art-173.md)
+  - [Article 174](art-174.md)
+  - [Article 175](art-175.md)
+- Section 3 : De l'entente inter-collectivités locales
+- Sous-section 1 : Du statut de l'entente inter-collectivités locales
+  - [Article 176](art-176.md)
+  - [Article 177](art-177.md)
+  - [Article 178](art-178.md)
+- Sous-section 2 : De l'organisation et du fonctionnement de l'entente
+  - [Article 179](art-179.md)
+- Paragraphe 1 : De la conférence des élus
+  - [Article 180](art-180.md)
+  - [Article 181](art-181.md)
+  - [Article 182](art-182.md)
+  - [Article 183](art-183.md)
+- Paragraphe 2 : Du comité de direction
+  - [Article 184](art-184.md)
+  - [Article 185](art-185.md)
+- Section 4 : De la communauté urbaine
+  - [Article 186](art-186.md)
+  - [Article 187](art-187.md)
+  - [Article 188](art-188.md)
+  - [Article 189](art-189.md)
+  - [Article 190](art-190.md)
+- Sous-section 1 : Du conseil de la communauté urbaine
+  - [Article 191](art-191.md)
+  - [Article 192](art-192.md)
+- Sous-section 2 : Du bureau du conseil de la communauté urbaine
+  - [Article 193](art-193.md)
+  - [Article 194](art-194.md)
+  - [Article 195](art-195.md)
+  - [Article 196](art-196.md)
+- Sous-section 3 : Du financement de la communauté urbaine
+  - [Article 197](art-197.md)
+  - [Article 198](art-198.md)
+- Chapitre IV : De la coopération décentralisée
+- Section 1 : Des dispositions communes
+  - [Article 199](art-199.md)
+  - [Article 200](art-200.md)
+  - [Article 201](art-201.md)
+  - [Article 202](art-202.md)
+  - [Article 203](art-203.md)
+  - [Article 204](art-204.md)
+- Section 2 : Des formes de coopération décentralisée
+  - [Article 205](art-205.md)
+  - [Article 206](art-206.md)
+  - [Article 207](art-207.md)
+  - [Article 208](art-208.md)
+- Titre VIII : Du transfert des compétences
+- Chapitre Ier : Du rôle de l'Etat et des collectivités locales
+  - [Article 209](art-209.md)
+  - [Article 210](art-210.md)
+- Chapitre II : Des organes de la décentralisation
+  - [Article 211](art-211.md)
+  - [Article 212](art-212.md)
+  - [Article 213](art-213.md)
+  - [Article 214](art-214.md)
+  - [Article 215](art-215.md)
+- Chapitre III : Des principes de répartition et de transfert des compétences
+  - [Article 216](art-216.md)
+  - [Article 217](art-217.md)
+  - [Article 218](art-218.md)
+- Chapitre IV : Du champ et des modalités de transfert des compétences
+  - [Article 219](art-219.md)
+  - [Article 220](art-220.md)
+  - [Article 221](art-221.md)
+  - [Article 222](art-222.md)
+- Titre IX : Des charges et des ressources des collectivités locales
+- Chapitre Ier : Des charges des collectivités locales
+  - [Article 223](art-223.md)
+- Section 1 : Des charges obligatoires
+  - [Article 224](art-224.md)
+  - [Article 225](art-225.md)
+- Section 2 : Des autres charges
+  - [Article 226](art-226.md)
+  - [Article 227](art-227.md)
+- Chapitre II : Des ressources des collectivités locales
+  - [Article 228](art-228.md)
+- Section 1 : Des recettes propres
+  - [Article 229](art-229.md)
+  - [Article 230](art-230.md)
+  - [Article 231](art-231.md)
+  - [Article 232](art-232.md)
+  - [Article 233](art-233.md)
+  - [Article 234](art-234.md)
+  - [Article 235](art-235.md)
+  - [Article 236](art-236.md)
+  - [Article 237](art-237.md)
+- Section 2 : Du financement par transferts de l'Etat
+  - [Article 238](art-238.md)
+  - [Article 239](art-239.md)
+  - [Article 240](art-240.md)
+  - [Article 241](art-241.md)
+- Section 3 : Du financement par emprunts
+  - [Article 242](art-242.md)
+  - [Article 243](art-243.md)
+- Section 4 : Du financement par ressources diverses
+  - [Article 244](art-244.md)
+- Chapitre III : Des ressources pour l'investissement public
+  - [Article 245](art-245.md)
+  - [Article 246](art-246.md)
+  - [Article 247](art-247.md)
+  - [Article 248](art-248.md)
+  - [Article 249](art-249.md)
+  - [Article 250](art-250.md)
+  - [Article 251](art-251.md)
+  - [Article 252](art-252.md)
+  - [Article 253](art-253.md)
+  - [Article 254](art-254.md)
+  - [Article 255](art-255.md)
+- Chapitre IV : Du financement du transfert des compétences
+  - [Article 256](art-256.md)
+  - [Article 257](art-257.md)
+  - [Article 258](art-258.md)
+  - [Article 259](art-259.md)
+  - [Article 260](art-260.md)
+- Chapitre V : Des charges d’investissement public
+- Section 1 : De la normalisation budgétaire
+  - [Article 261](art-261.md)
+  - [Article 262](art-262.md)
+  - [Article 263](art-263.md)
+  - [Article 264](art-264.md)
+  - [Article 265](art-265.md)
+  - [Article 266](art-266.md)
+  - [Article 267](art-267.md)
+  - [Article 268](art-268.md)
+  - [Article 269](art-269.md)
+  - [Article 270](art-270.md)
+  - [Article 271](art-271.md)
+  - [Article 272](art-272.md)
+  - [Article 273](art-273.md)
+  - [Article 274](art-274.md)
+  - [Article 275](art-275.md)
+  - [Article 276](art-276.md)
+  - [Article 277](art-277.md)
+  - [Article 278](art-278.md)
+- Section 2 : De l'élaboration et de l'approbation du budget de la collectivité locale
+  - [Article 279](art-279.md)
+  - [Article 280](art-280.md)
+  - [Article 281](art-281.md)
+  - [Article 282](art-282.md)
+  - [Article 283](art-283.md)
+- Section 3 : De l'inscription des ressources et des charges au budget de la collectivité locale
+- Sous-section 1 : Des ressources du budget de la collectivité locale
+  - [Article 284](art-284.md)
+  - [Article 285](art-285.md)
+  - [Article 286](art-286.md)
+  - [Article 287](art-287.md)
+  - [Article 288](art-288.md)
+  - [Article 289](art-289.md)
+  - [Article 290](art-290.md)
+- Sous-section 2 : Des charges du budget de la collectivité locale
+  - [Article 291](art-291.md)
+  - [Article 292](art-292.md)
+  - [Article 293](art-293.md)
+  - [Article 294](art-294.md)
+  - [Article 295](art-295.md)
+  - [Article 296](art-296.md)
+  - [Article 297](art-297.md)
+  - [Article 298](art-298.md)
+- Chapitre VI : De l'exécution et du contrôle du budget de la collectivité locale
+- Section 1 : De l'exécution du budget
+- Sous-section 1 : Des acteurs de l'exécution du budget
+  - [Article 299](art-299.md)
+- Paragraphe 1 : De l'ordonnateur
+  - [Article 300](art-300.md)
+  - [Article 301](art-301.md)
+  - [Article 302](art-302.md)
+- Paragraphe 2 : Du comptable
+  - [Article 303](art-303.md)
+  - [Article 304](art-304.md)
+  - [Article 305](art-305.md)
+  - [Article 306](art-306.md)
+- Paragraphe 3 : Des incompatibilités et interdictions
+  - [Article 307](art-307.md)
+  - [Article 308](art-308.md)
+- Sous-section 2 : Des opérations du budget
+- Paragraphe 1 : Des opérations de recettes
+  - [Article 309](art-309.md)
+  - [Article 310](art-310.md)
+  - [Article 311](art-311.md)
+  - [Article 312](art-312.md)
+  - [Article 313](art-313.md)
+  - [Article 314](art-314.md)
+  - [Article 315](art-315.md)
+  - [Article 316](art-316.md)
+  - [Article 317](art-317.md)
+  - [Article 318](art-318.md)
+  - [Article 319](art-319.md)
+- Paragraphe 2 : Des opérations de dépenses
+  - [Article 320](art-320.md)
+  - [Article 321](art-321.md)
+  - [Article 322](art-322.md)
+  - [Article 323](art-323.md)
+  - [Article 324](art-324.md)
+  - [Article 325](art-325.md)
+  - [Article 326](art-326.md)
+  - [Article 327](art-327.md)
+  - [Article 328](art-328.md)
+  - [Article 329](art-329.md)
+  - [Article 330](art-330.md)
+  - [Article 331](art-331.md)
+  - [Article 332](art-332.md)
+  - [Article 333](art-333.md)
+  - [Article 334](art-334.md)
+- Sous-section 3 : Des autres opérations
+  - [Article 335](art-335.md)
+  - [Article 336](art-336.md)
+  - [Article 337](art-337.md)
+- Section 2 : Des contrôles de l'exécution du budget
+- Sous-section 1 : Des contrôles administratifs
+- Paragraphe 1 : Du contrôle du représentant de l'Etat
+  - [Article 338](art-338.md)
+  - [Article 339](art-339.md)
+- Paragraphe 2 : Du contrôle du receveur de la collectivité locale
+  - [Article 340](art-340.md)
+  - [Article 341](art-341.md)
+  - [Article 342](art-342.md)
+- Paragraphe 3 : Du contrôle de la gestion du receveur
+  - [Article 343](art-343.md)
+  - [Article 344](art-344.md)
+  - [Article 345](art-345.md)
+  - [Article 346](art-346.md)
+  - [Article 347](art-347.md)
+  - [Article 348](art-348.md)
+  - [Article 349](art-349.md)
+- Paragraphe 4 : Du contrôle financier local
+  - [Article 350](art-350.md)
+- Sous-section 2 : Du contrôle juridictionnel
+  - [Article 351](art-351.md)
+- Chapitre VII : Du régime financier et comptable des collectivités locales
+  - [Article 352](art-352.md)
+- Titre X : De la tutelle de l'Etat sur les collectivités locales
+- Chapitre Ier : De la nature de la tutelle
+  - [Article 353](art-353.md)
+  - [Article 354](art-354.md)
+- Chapitre II : De l'étendue de la tutelle
+  - [Article 355](art-355.md)
+  - [Article 356](art-356.md)
+- Chapitre III : De l'exercice de la tutelle
+  - [Article 357](art-357.md)
+  - [Article 358](art-358.md)
+  - [Article 359](art-359.md)
+  - [Article 360](art-360.md)
+  - [Article 361](art-361.md)
+  - [Article 362](art-362.md)
+  - [Article 363](art-363.md)
+  - [Article 364](art-364.md)
+  - [Article 365](art-365.md)
+  - [Article 366](art-366.md)
+  - [Article 367](art-367.md)
+  - [Article 368](art-368.md)
+  - [Article 369](art-369.md)
+- Titre XI : Des dispositions diverses et finales
+  - [Article 370](art-370.md)
+  - [Article 371](art-371.md)
+  - [Article 372](art-372.md)
+  - [Article 373](art-373.md)
