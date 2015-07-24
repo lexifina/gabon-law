@@ -1,0 +1,27 @@
+# Signatures
+
+Fait à Libreville, le 25 juin 2015
+
+Par le Président de la République,
+
+Chef de l’Etat
+
+Ali BONGO ONDIMBA
+
+Le Premier Ministre, Chef du Gouvernement
+
+Pr. Daniel ONA ONDO
+
+Le Ministre de la Justice, Garde des Sceaux
+
+Séraphin MOUNDOUNGA
+
+Le Ministre de la Santé et de la Prévoyance Sociale
+
+Jean-Pierre OYIBA
+
+Le Ministre du Budget et des Comptes Publics
+
+Christian MAGNAGNA
+
+<section class="
