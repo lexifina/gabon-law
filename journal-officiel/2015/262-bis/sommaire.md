@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/2813-journal-officiel-n262-bis/
 
 - MINISTERE DES INFRASTRUCTURES DE L'HABITAT ET DE L'AMENAGEMENT DU TERRITOIRE — [Décret N° 0354/PR/MIHAT du 22/07/2015 portant création et organisation de l’Agence Nationale des Grands Travaux d’Infrastructures](../../../decrets/2015/07/0354-pr-mihat-portant-creation-et-organisation-de-l-agence/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 00009/PR/2015 du 16/07/2015 portant suppression du Fonds d'Entretien Routier de Deuxième Génération](../../../ordonnances/2015/00009-pr-2015-portant-suppression-du-fonds-d-entretien-routier/index.md)
