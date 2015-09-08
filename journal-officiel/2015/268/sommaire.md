@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/3112-journal-officiel-n268-/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 407/PR du 20/08/2015 instituant un visa d’opportunité et de Conformité à la Présidence de la République](../../../decrets/2015/08/407-pr-instituant-un-visa-d-opportunite-et-de-conformite/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° n°0407/PR du 20/08/2015 instituant un visa d’opportunité et de Conformité à la Présidence de la République](../../../decrets/2015/08/n-0407-pr-instituant-un-visa-d-opportunite-et-de-conformite/index.md)
+- MINISTERE DE LA CULTURE, DES ARTS ET DE L’EDUCATION CIVIQUE — [Arrêté N° 0016/MCAEC du 10/08/2015 portant nomination et publication de la liste des membres du Conseil d’Administration du Bureau Gabonais du Droit d’Auteur et des Droits Voisins (BUGADA)](../../../arretes/2015/08/0016-mcaec-portant-nomination-et-publication-de-la-liste-des/index.md)
