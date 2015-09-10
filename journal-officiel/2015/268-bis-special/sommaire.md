@@ -1,0 +1,5 @@
+# Journal officiel n°268 BIS SPéCIAL du 2015-09-10
+
+Source : https://www.journal-officiel.ga/2907-journal-officiel-n268-bis-special-/
+
+- PARLEMENT — [Loi N° 006/2015 du 13/08/2015 portant ratification de l'ordonnance n° 007PR/2015 du 23 février 2015 autorisant l'Etat gabonais à contracter un emprunt d'un montant de cinquante cinq millions (55.000.000) d'euros auprès de l'Agence Française de Développement, en abrégé « AFD»](../../../lois/2015/006-2015-portant-ratification-de-l-ordonnance-n-007pr-2015/index.md)
