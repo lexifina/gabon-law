@@ -17,3 +17,4 @@ Source : https://www.journal-officiel.ga/2907-journal-officiel-n268-bis-special-
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 15/PR/2015 du 11/08/2015 portant organisation et fonctionnement de la Justice](../../../ordonnances/2015/15-pr-2015-portant-organisation-et-fonctionnement-de-la/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 20/PR/2015 du 11/08/2015 portant suppression de l'Office National du Développement Rural](../../../ordonnances/2015/20-pr-2015-portant-suppression-de-l-office-national-du/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 21/PR/2015 du 11/08/2015 autorisant l'Etat Gabonais à contracter un emprunt](../../../ordonnances/2015/21-pr-2015-autorisant-l-etat-gabonais-a-contracter-un-emprunt/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 22/PR/2015 du 11/08/2015 relative aux Partenariats Public-Privé](../../../ordonnances/2015/22-pr-2015-relative-aux-partenariats-public-prive/index.md)
