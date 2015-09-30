@@ -1,0 +1,7 @@
+# Journal officiel n°271 du 2015-09-30
+
+Source : https://www.journal-officiel.ga/3236-journal-officiel-n271/
+
+- MINISTERE DE L'INTERIEUR, DE LA DECENTRALISATION, DE LA SECURITE ET DE L'HYGIENE PUBLIQUES — [Arrêté N° 0005/MIDSHP du 15/10/2015 fixant les attributions, le nombre et les modalités de fonctionnement des commissions d'enrôlement](../../../arretes/2015/10/0005-midshp-fixant-les-attributions-le-nombre-et-les/index.md)
+- MINISTERE DE L'INTERIEUR, DE LA DECENTRALISATION, DE LA SECURITE ET DE L'HYGIENE PUBLIQUES — [Arrêté N° 0006/MIDSHP/SG du 15/10/2015 portant ouverture de la période d'enrôlement](../../../arretes/2015/10/0006-midshp-sg-portant-ouverture-de-la-periode-d-enrolement/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0489/PR/PM du 12/09/2015 portant remaniement du Gouvernement de la République](../../../decrets/2015/09/0489-pr-pm-portant-remaniement-du-gouvernement-de-la/index.md)
