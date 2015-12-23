@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/6015-journal-officiel-n281-du-16-au-23-
 
 - MINISTERE DE LA CULTURE, DES ARTS ET DE L’EDUCATION CIVIQUE — [Décret N° 0571/PR/MCAEC du 23/11/2015 Portant création et organisation de la Direction Générale de l’Education Civique et de l'Alphabétisation](../../../decrets/2015/11/0571-pr-mcaec-portant-creation-et-organisation-de-la-direction/index.md)
 - MINISTERE DE LA CULTURE, DES ARTS ET DE L’EDUCATION CIVIQUE — [Décret N° 0572/PR/MCAEC du 23/11/2015 Portant création et organisation de la Direction Générale du Patrimoine Culturel](../../../decrets/2015/11/0572-pr-mcaec-portant-creation-et-organisation-de-la-direction/index.md)
+- MINISTERE DE LA CULTURE, DES ARTS ET DE L’EDUCATION CIVIQUE — [Décret N° 0573/PR/MCAEC du 23/11/2015 Portant création et organisation de la Direction Générale des Arts et des Industries Culturelles](../../../decrets/2015/11/0573-pr-mcaec-portant-creation-et-organisation-de-la-direction/index.md)
