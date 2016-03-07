@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/2946-journal-officiel-n291-bis/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 009/PR du 11/02/2016 relative aux Partenariats Public-Privé](../../../ordonnances/2016/009-pr-relative-aux-partenariats-public-prive/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° °008/PR/2016 du 11/02/2016 2016 portant modification de certaines dispositions de l’ordonnance n°0022/PR/2007 du 21 août 2007 instituant un Régime Obligatoire d’Assurance Maladie et de Garantie Sociale en République Gabonaise](../../../ordonnances/2016/008-pr-2016-2016-portant-modification-de-certaines/index.md)
