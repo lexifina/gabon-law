@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/17995-journal-officiel-n294/
 
 - PRIMATURE — [Arrêté N° 0521/PM du 31/05/2016 portant création et organisation du Comité d'Organisation de la Journée Nationale de l'Evaluation](../../../arretes/2016/03/0521-pm-portant-creation-et-organisation-du-comite-d/index.md)
+- PRIMATURE — [Arrêté N° 0405/PM du 12/05/2016 portant désignation de la coordination du projet relatif à la création de l'Observatoire institutionnel pour la gestion des produits chimiques en Afrique (African ChemObs)](../../../arretes/2016/03/0405-pm-portant-designation-de-la-coordination-du-projet/index.md)
