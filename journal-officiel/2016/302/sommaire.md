@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/6084-journal-officiel-n-302-/
 
 - PRIMATURE — [Arrêté N° 0267/PM du 12/04/2016 relatif au dispositif de l'élaboration d'une politique nationale de l'égalité des chances](../../../arretes/2016/04/0267-pm-relatif-au-dispositif-de-l-elaboration-d-une/index.md)
+- MINISTERE DU PETROLE ET DES HYDROCARBURES — [Arrêté N° 00039/MPH/SG/DGH/DAEJF du 15/01/2016 portant réglementation des conditions de transfert et de répartition des produits pétroliers dans les dépôts](../../../arretes/2016/01/00039-mph-sg-dgh-daejf-portant-reglementation-des-conditions-de/index.md)
