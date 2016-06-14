@@ -1,0 +1,5 @@
+# Journal officiel n°305 du 2016-06-14
+
+Source : https://www.journal-officiel.ga/1546-journal-officiel-n305/
+
+- MINISTERE DE L'INTERIEUR, DE LA DECENTRALISATION, DE LA SECURITE ET DE L'HYGIENE PUBLIQUES — [Décret N° 347/PR/MIDSHP du 07/06/2016 portant ouverture et clôture de la campagne électorale et convocation du collège électoral pour élection du Président de la République de l’année 2016](../../../decrets/2016/06/347-pr-midshp-portant-ouverture-et-cloture-de-la-campagne/index.md)
