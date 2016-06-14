@@ -1,0 +1,29 @@
+# Signatures
+
+Fait à Libreville, le 7 juin 2016
+
+Par le Président de la République, Chef de l’Etat
+
+Ali BONGO ONDIMBA
+
+Le Premier Ministre, Chef du Gouvernement
+
+Pr. Daniel ONA ONDO
+
+Le Ministre de la Défense Nationale
+
+Mathias OTOUNGA OSSIBADJOUO
+
+Le Ministre du Budget et des Comptes Publics
+
+Christian MAGNAGNA
+
+Le Ministre de la Fonction Publique, de la
+
+Réforme Administrative et de la
+
+Modernisation des Cadres Juridiques et Institutionnels
+
+Jean-Marie OGANDAGA
+
+<section class="
