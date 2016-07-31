@@ -14,3 +14,4 @@ Source : https://www.journal-officiel.ga/1481-journal-officiel-n311/
 - MINISTERE DE LA JUSTICE, GARDE DES SCEAUX — [Décret N° 0678/PR/MJGS du 31/12/2015 portant autorisation de changement de nom](../../../decrets/2015/12/0678-pr-mjgs-portant-autorisation-de-changement-de-nom/index.md)
 - MINISTERE DE LA JUSTICE, GARDE DES SCEAUX — [Décret N° 0674/PR/MJGS du 31/12/2015 portant autorisation de changement de nom](../../../decrets/2015/12/0674-pr-mjgs-portant-autorisation-de-changement-de-nom/index.md)
 - MINISTERE DE LA JUSTICE, GARDE DES SCEAUX — [Décret N° 0279/PR/MJGS du 02/06/2015 portant autorisation de changement de nom](../../../decrets/2015/06/0279-pr-mjgs-portant-autorisation-de-changement-de-nom/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0679/PR/MJGS du 31/12/2015 portant autorisation de changement de nom](../../../decrets/2015/12/0679-pr-mjgs-portant-autorisation-de-changement-de-nom/index.md)
