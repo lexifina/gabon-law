@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/1481-journal-officiel-n311/
 
 - MINISTERE DE LA JUSTICE, GARDE DES SCEAUX — [Décret N° 0280/PR/MJGS du 02/06/2016 portant autorisation de changement de nom](../../../decrets/2016/06/0280-pr-mjgs-portant-autorisation-de-changement-de-nom/index.md)
+- MINISTERE DE LA JUSTICE, GARDE DES SCEAUX — [Décret N° 0283/PR/MJGS du 02/06/2016 portant autorisation de changement de nom](../../../decrets/2016/06/0283-pr-mjgs-portant-autorisation-de-changement-de-nom/index.md)
