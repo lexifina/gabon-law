@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/5929-journal-officiel-n315-/
 
 - PARLEMENT — [Loi N° n°011/2016 du 09/08/2016 Loi n°011/2016 du 9 août 2016 modifiant et complétant les dispositions de l’article 229 du Code Pénal](../../../lois/2016/n-011-2016-loi-n-011-2016-du-9-aout-2016-modifiant-et/index.md)
 - PARLEMENT — [Loi N° n°012/2016 du 09/08/2016 Loi n°012/2016 du 9 août 2016 complétant les dispositions des articles 563 et 580 du Code de Procédure Pénale](../../../lois/2016/n-012-2016-loi-n-012-2016-du-9-aout-2016-completant-les/index.md)
+- PARLEMENT — [Loi N° n°014/2016 du 09/08/2016 Loi n°014/2016 du 9 août 2016 autorisant l'Etat Gabonais à contracter un emprunt de cinquante-trois millions sept cent mille (53. 700. 000) euros auprès de la Banque Internationale pour la Reconstruction et le Développement (BIRD)](../../../lois/2016/n-014-2016-loi-n-014-2016-du-9-aout-2016-autorisant-l-etat/index.md)
