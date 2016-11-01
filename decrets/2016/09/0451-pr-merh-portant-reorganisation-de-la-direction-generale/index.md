@@ -1,0 +1,61 @@
+# Décret N° 0451/PR/MERH du 08/09/2016 portant réorganisation de la Direction Générale des Ressources Hydrauliques
+
+- Nature: Décret
+- Numéro: 0451/PR/MERH
+- Date du texte: 2016-09-08
+- Autorité: MINISTERE DE L'ENERGIE ET DES RESSOURCES HYDRAULIQUES
+- Publication: Journal officiel n°323 du 2016-11-01
+- Source: https://www.journal-officiel.ga/6445-0451-pr-merh-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : Des attributions
+  - [Article 2](art-002.md)
+- Chapitre II : De l'organisation
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Section 1 : Des Services d’Appui
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Section 2: Des Services Centraux
+  - [Article 9](art-009.md)
+- Sous-section 1 : De la Direction de la Gestion des Ressources Hydrauliques
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- Sous-section 2 : De la Direction de l'Hydraulique Urbaine
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Sous-section 3 : De la Direction de l'Hydraulique Rurale
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Sous-section 4 : De la Direction de l’Assainissement
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Sous-section 5 : De la Direction des Affaires Administratives
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Section 3 : Des Services Territoriaux
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Chapitre III : Des dispositions diverses et finales
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
