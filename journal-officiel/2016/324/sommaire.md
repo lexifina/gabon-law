@@ -1,0 +1,5 @@
+# Journal officiel n°324 du 2016-11-08
+
+Source : https://www.journal-officiel.ga/3171-journal-officiel-n324/
+
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0474/PR du 01/10/2016 fixant la composition du Gouvernement de la République](../../../decrets/2016/10/0474-pr-fixant-la-composition-du-gouvernement-de-la/index.md)
