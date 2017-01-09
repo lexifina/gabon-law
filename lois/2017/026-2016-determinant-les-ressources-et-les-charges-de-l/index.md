@@ -1,0 +1,186 @@
+# Loi N° 026/2016 du 06/01/2017 déterminant les ressources et les charges de l'Etat pour l'année 2017.
+
+- Nature: Loi
+- Numéro: 026/2016
+- Date du texte: 2017-01-06
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°331 BIS SPéCIAL du 2017-01-09
+- Source: https://www.journal-officiel.ga/5692-026-2016-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PREMIERE PARTIE : CONDITIONS GENERALES DE L’EQUILIBRE BUDGETAIRE ET FINANCIER
+- TITRE I : DISPOSITIONS RELATIVES AUX RESSOURCES
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- LIVRE 1 : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE 1 : IMPOT SUR LES SOCIETES
+- CHAPITRE 2 : BENEFICES IMPOSABLES
+- Section 3 : Charges déductibles
+- Sous-section 1 : Frais généraux
+- Paragraphe 2 : Dépenses locatives
+- CHAPITRE 4 : LIQUIDATION DE L’IMPOT
+- Section 3 : Calcul de l’impôt
+- CHAPITRE 6 : PAIEMENT DE L’IMPOT
+- Section 2 : Impôt minimum forfaitaire et Minimum de perception
+- LIVRE I : IMPOT SUR LES BENEFICES ET REVENUS
+- TITRE II : IMPOT SUR LE REVENU DES PERSONNES PHYSIQUES
+- CHAPITRE 2 : REVENUS IMPOSABLES
+- Section 1 : Détermination des bénéfices imposables ou des revenus nets des diverses catégories de revenus
+- Sous-section 3 : Revenus des capitaux mobiliers
+- Paragraphe 1 : Définitions
+- Sous-section 4 : Plus-values des personnes physiques et assimilées
+- CHAPITRE 3 : OBLIGATIONS DECLARATIVES
+- CHAPITRE 5 : MODALITES DE RECOUVREMENT DE L’IMPOT
+- Section 1 : Modalités de recouvrement de l’IRPP et du minimum de perception
+- Section 2 : Précomptes de l’IRPP
+- LIVRE 2 : TAXE SUR LE CHIFFRE D’AFFAIRES
+- TITRE I : TAXE SUR LA VALEUR AJOUTEE (TVA)
+- CHAPITRE 3 : MODALITES PRATQUES
+- Section 3 : Retenue à la source
+- CHAPITRE 4 : REGIMES PARTICULIERS
+- Section 3 : Régime applicable aux entreprises relevant du secteur pétrolier
+- LIVRE 3 : IMPOTS ET TAXES DIVERS
+- TITRE I : IMPOTS PROFESSIONNELS
+- CHAPITRE 1 : CONTRIBUTION DES PATENTES
+- Section 6 : Déclaration et paiement de la patente
+- TITRE 4 : TAXES DIVERSES
+- CHAPITRE 5 : TAXE FORFAITAIRE D’HABITATION
+- LIVRE 4 : DROITS D’ENREGISTREMENT ET DE TIMBRE
+- TITRE I : DROITS D’ENREGISTREMENT
+- CHAPITRE 6 : DES OBLIGATIONS DES OFFICIERS, JUGES, ARBITRES, PARTIES ET RECEVEURS ET DES SANCTIONS RELATIVES A L’INOBSERVATION DE CES OBLIGATIONS
+- Section 5 : Répertoire des notaires, huissiers, greffiers, autorités administratives, commissaires-priseurs et courtiers de commerce
+- CHAPITRE 8 : DE LA FIXATION DES DROITS
+- Section 2 : Actes soumis aux droits proportionnels
+- Sous-section 1 : Actes soumis au droit proportionnel de 1%
+- LIVRE 5 : PROCEDURES FISCALES
+- TITRE I : ASSIETTE DE L’IMPOT
+- CHAPITRE UNIQUE : OBLIGATIONS DES CONTRIBUABLES
+- Section 1 : OBLIGATIONS DECLARATIVES
+- Sous-section 1 : PRINCIPE GENERAL
+- Section 4 : Obligations des personnes quittant le Gabon
+- TITRE II : CONTROLE DE L’IMPOT
+- CHAPITRE 1 : DROIT DE CONTROLE
+- Section 4 : Limites du droit de contrôle
+- Sous-section 1 : Droit de reprise de l’Administration
+- TITRE III : RECOUVREMENT DE L’IMPOT
+- CHAPITRE 2 : MODALITES DE RECOUVREMENT
+- Section 1 : Avis de mise en recouvrement
+- TITRE IV : SANCTIONS
+- CHAPITRE 1 : SANCTIONS FISCALES
+- Section 3 : Pénalités particulières
+- Sous-section 11 : Défaut de production ou production partielle de la documentation sur les prix de transfert
+- LIVRE 5 : PROCEDURES FISCALES
+- TITRE 5 : CONTENTIEUX DE L’IMPOT
+- CHAPITRE 1 : CONTENTIEUX DE L’IMPOSITION
+- Section 1 : Procédure préalable auprès de l’administration
+- Sous-section 2 : Délais des réclamations
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- Titre 1 : Recettes fiscales
+- Titre 2 : Dons, legs et fonds de concours
+- Titre 3 : Cotisations sociales
+- Titre 4 : Autres recettes
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+- TITRE II : PLAFONDS ET DISPOSITIONS RELATIVES AUX DEPENSES
+  - [Article 53](art-053.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- TITRE III : EQUILIBRE FINANCIER DES RESSOURCES ET DES CHARGES
+  - [Article 54](art-054.md)
+- Titre 1. Recettes fiscales
+- Titre 1. Charges financières de la dette
+- Titre 2. Dons, legs, et fonds de concours
+- Titre 2. Dépenses de personnel (hors prestations sociales)
+- Titre 3. Cotisations sociales
+- Titre 3. Dépenses de biens et services
+- Titre 4. Autres recettes
+- Titre 4. Dépenses de transfert (hors pensions)
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 3. Cotisations sociales
+- Titre 4. Dépenses de transfert
+- Titre 3. Cotisations sociales
+- Titre 2. Dépenses de personnel
+- Titre 1. Recettes fiscales
+- Titre 4. Dépenses de transfert (hors pensions)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services (hors remboursement TVA)
+- Titre 4. Dépenses de transfert (hors cotisations internationales, pensions)
+- Titre 5. Dépenses d’investissement (hors finex et contreparties)
+- Titre 6. Autres dépenses
+  - [Article 60](art-060.md)
+- TITRE I : REPARTITION DES CREDITS DES MISSIONS
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+- TITRE II : GARANTIES CONSENTIES PAR L’ETAT
+  - [Article 63](art-063.md)
+- TITRE III : CONVENTIONS DE PRET AVEC LES BAILLEURS DE FONDS
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+- TITRE IV : PRETS ET AVANCES
+  - [Article 66](art-066.md)
+- TITRE V : DISPOSITIONS DIVERSES ET FINALES
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
