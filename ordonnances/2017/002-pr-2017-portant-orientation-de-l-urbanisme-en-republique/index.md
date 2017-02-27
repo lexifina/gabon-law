@@ -1,0 +1,90 @@
+# Ordonnance N° 002/PR/2017 du 27/02/2017 portant orientation de l'urbanisme en République Gabonaise.
+
+- Nature: Ordonnance
+- Numéro: 002/PR/2017
+- Date du texte: 2017-02-27
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°338 du 2017-02-24
+- Source: https://www.journal-officiel.ga/5770-002-pr-2017-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des dispositions générales
+- Chapitre Ier : Des principes
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Chapitre II : Des définitions
+  - [Article 5](art-005.md)
+- Titre II : De la planification urbaine
+- Chapitre Ier : Des documents de planification urbaine
+  - [Article 6](art-006.md)
+- Section 1 : Du Schéma Directeur d'Aménagement et d'Urbanisme
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Section 2 : Du Plan d'Occupation des Sols
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Section 3 : Du Plan Directeur d'Urbanisme
+  - [Article 13](art-013.md)
+- Section 4 : Du plan de secteur
+  - [Article 14](art-014.md)
+- Section 5 : Du Plan d'Aménagement de Zone
+  - [Article 15](art-015.md)
+- Section 6 : Du Règlement National d'Urbanisme
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Chapitre II : Du contenu des documents de planification
+  - [Article 18](art-018.md)
+- Titre III : De l'exécution de la planification urbaine
+  - [Article 19](art-019.md)
+- Chapitre Ier : Des réserves foncières
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Chapitre II : Des opérations d'aménagement urbain
+  - [Article 22](art-022.md)
+- Section 1 : Des opérations de renouvellement urbain
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Section 2 : Des opérations d'extension urbaine
+  - [Article 26](art-026.md)
+- Sous-section 1 : De la Zone à Urbaniser en Priorité
+  - [Article 27](art-027.md)
+- Sous-section 2 : De la Zone d'Aménagement Concerté
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Sous-section 3 : De la Zone d'Aménagement Différé
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+- Section 3 : Du lotissement
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Chapitre III : Du cadre institutionnel de l'urbanisme
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Titre IV : Des actes préalables à la construction et à la démolition
+  - [Article 38](art-038.md)
+- Chapitre Ier : Du certificat d'urbanisme
+  - [Article 39](art-039.md)
+- Chapitre II : Du permis de construire
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- Chapitre III : Du permis de lotir
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+- Chapitre IV : Du permis de démolir
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Titre V : Des dispositions répressives
+  - [Article 47](art-047.md)
+- Titre VI : Des dispositions diverses et finales
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
