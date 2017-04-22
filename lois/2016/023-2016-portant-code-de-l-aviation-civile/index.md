@@ -1,0 +1,397 @@
+# Loi N° 023/2016 du 29/12/2016 portant Code de l’Aviation Civile
+
+- Nature: Loi
+- Numéro: 023/2016
+- Date du texte: 2016-12-29
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°345 BIS du 2017-04-22
+- Source: https://www.journal-officiel.ga/5666-023-2016-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- Livre I : Des dispositions générales
+- Titre I : De l’objet et du champ d’application
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+- Titre II : Des définitions et du principe de souveraineté nationale
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Livre II : Du cadre institutionnel
+  - [Article 5](art-005.md)
+- Titre I : Du Ministre chargé de l’Aviation Civile
+  - [Article 6](art-006.md)
+- Titre II : De l’Autorité Aéronautique
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Titre III : De l’Autorité de l’Aviation Civile
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Titre IV : Des organismes de mise en œuvre
+  - [Article 20](art-020.md)
+- Livre III : Du cadre opérationnel
+- Titre I : Des aéronefs
+- Chapitre Ier : Du statut, de l’immatriculation et de la nationalité
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Chapitre II : Des conditions et des modalités d’immatriculation
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Chapitre III : Des droits et obligations attachés à l’immatriculation
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+- Chapitre IV : Des conditions techniques d’exploitation des aéronefs
+- Section 1 : Des marques, des documents et des restrictions
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- Section 2 : Des autorisations et exemptions
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+- Section 3 : Des contrôles et des consignes
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+- Chapitre V : De la protection de l’environnement
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+- Chapitre VI : De la sécurité du transport aérien des matières dangereuses
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+- Chapitre VII : Des privilèges, des hypothèques, des garanties et de la saisie
+- Section 1 : Des privilèges
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+- Section 2 : Des hypothèques
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+- Section 3 : Des saisies conservatoires et exécutoires des aéronefs civils
+  - [Article 72](art-072.md)
+- Sous-section 1 : De la saisie conservatoire
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+- Sous-section 2 : De la saisie-exécution
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+- Section 4 : Du droit de rétention
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+- Section 5 : De la mise sous séquestre
+  - [Article 93](art-093.md)
+- Section 6 : Des droits afférents à tout dessin ou modèle
+  - [Article 94](art-094.md)
+- Section 7 : Des garanties internes
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+- Titre II : De la navigation aérien
+- Chapitre Ier : Des règles de la navigation aérienne
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+- Chapitre II : De la circulation des aéronefs
+- Section 1 : Des principes et des règles
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+  - [Article 108](art-108.md)
+- Section 2 : Des restrictions
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+  - [Article 112](art-112.md)
+- Section 3 : Des prérogatives administratives
+  - [Article 113](art-113.md)
+- Section 4 : Des prestations de la circulation aérienne
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+- Chapitre III : Des installations, des services de navigation aérienne et des systèmes normalisés
+  - [Article 120](art-120.md)
+- Titre III : Des aérodromes
+- Chapitre Ier : Des dispositions générales
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+- Chapitre II : Des aérodromes ouverts à la circulation aérienne publique
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+- Chapitre III : Des aérodromes non ouverts à la circulation aérienne publique
+  - [Article 134](art-134.md)
+- Chapitre IV : Des servitudes aéronautiques
+  - [Article 135](art-135.md)
+  - [Article 136](art-136.md)
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+- Titre IV : De la sûreté, de la facilitation et de la sécurité
+- Chapitre Ier : De l’organisation de la sûreté et de la facilitation
+- Section 1 : Des entités participant aux mesures de sûreté et de facilitation
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+  - [Article 143](art-143.md)
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+- Section 2 : Des programmes relatifs à la sûreté, à la facilitation et à la qualité de l’aviation civile
+  - [Article 147](art-147.md)
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+- Chapitre 2 : De la sûreté des aérodromes et des installations de navigation aérienne
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+  - [Article 157](art-157.md)
+  - [Article 158](art-158.md)
+  - [Article 159](art-159.md)
+  - [Article 160](art-160.md)
+  - [Article 161](art-161.md)
+  - [Article 162](art-162.md)
+- Chapitre 3 : De la sûreté du transport public
+  - [Article 163](art-163.md)
+  - [Article 164](art-164.md)
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+- Chapitre 4 : Du programme national de sécurité et du système de gestion de la sécurité
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+- Titre V : Du transport aérien public
+- Chapitre 1er : De l’exploitation des droits de trafic
+- Section 1 : Des conditions d’exploitation
+  - [Article 169](art-169.md)
+  - [Article 170](art-170.md)
+  - [Article 171](art-171.md)
+  - [Article 172](art-172.md)
+  - [Article 173](art-173.md)
+  - [Article 174](art-174.md)
+- Section 2 : Des modalités d’exploitation
+  - [Article 175](art-175.md)
+  - [Article 176](art-176.md)
+  - [Article 177](art-177.md)
+  - [Article 178](art-178.md)
+  - [Article 179](art-179.md)
+  - [Article 180](art-180.md)
+  - [Article 181](art-181.md)
+- Chapitre II : Des contrats de transport de personnes, de bagages et de marchandises
+  - [Article 182](art-182.md)
+- Titre VI : De la responsabilité et des assurances
+- Chapitre Ier : De la présomption de responsabilité de l’exploitant et des modalités de réparation des dommages
+  - [Article 183](art-183.md)
+  - [Article 184](art-184.md)
+- Chapitre II : De la responsabilité du fait de l’abordage entre aéronefs
+  - [Article 185](art-185.md)
+  - [Article 186](art-186.md)
+- Chapitre III : Des assurances et des garanties
+  - [Article 187](art-187.md)
+  - [Article 188](art-188.md)
+  - [Article 189](art-189.md)
+  - [Article 190](art-190.md)
+  - [Article 191](art-191.md)
+- Titre VII : Du travail aérien, services aériens privés et écoles
+- Chapitre Ier : Du travail aérien
+  - [Article 192](art-192.md)
+  - [Article 193](art-193.md)
+  - [Article 194](art-194.md)
+  - [Article 195](art-195.md)
+- Chapitre II : Des services aériens privés
+  - [Article 196](art-196.md)
+  - [Article 197](art-197.md)
+  - [Article 198](art-198.md)
+- Chapitre III : Des aéroclubs, des écoles d’aviation et des meetings et spectacles
+  - [Article 199](art-199.md)
+  - [Article 200](art-200.md)
+  - [Article 201](art-201.md)
+- Titre VIII : Du personnel aéronautique
+- Chapitre Ier : Des dispositions communes
+- Section 1: Des spécialités, des titres de qualification et de la formation
+  - [Article 202](art-202.md)
+  - [Article 203](art-203.md)
+  - [Article 204](art-204.md)
+  - [Article 205](art-205.md)
+  - [Article 206](art-206.md)
+  - [Article 207](art-207.md)
+  - [Article 208](art-208.md)
+  - [Article 209](art-209.md)
+  - [Article 210](art-210.md)
+- Section 2 : Des conditions d’exercice
+  - [Article 211](art-211.md)
+  - [Article 212](art-212.md)
+  - [Article 213](art-213.md)
+  - [Article 214](art-214.md)
+  - [Article 215](art-215.md)
+- Chapitre II : Du personnel navigant
+  - [Article 216](art-216.md)
+  - [Article 217](art-217.md)
+  - [Article 218](art-218.md)
+  - [Article 219](art-219.md)
+  - [Article 220](art-220.md)
+  - [Article 221](art-221.md)
+  - [Article 222](art-222.md)
+  - [Article 223](art-223.md)
+  - [Article 224](art-224.md)
+- Chapitre III : Du personnel technique au sol
+  - [Article 225](art-225.md)
+  - [Article 226](art-226.md)
+  - [Article 227](art-227.md)
+  - [Article 228](art-228.md)
+  - [Article 229](art-229.md)
+- Chapitre IV : De la discipline
+  - [Article 230](art-230.md)
+- Chapitre V : De la médecine aéronautique
+  - [Article 231](art-231.md)
+  - [Article 232](art-232.md)
+  - [Article 233](art-233.md)
+- Titre IX : Des accidents et incidents, de l’enquête technique, de la recherche et du sauvetage
+- Chapitre Ier : Des dispositions générales
+  - [Article 234](art-234.md)
+  - [Article 235](art-235.md)
+  - [Article 236](art-236.md)
+  - [Article 237](art-237.md)
+  - [Article 238](art-238.md)
+  - [Article 239](art-239.md)
+  - [Article 240](art-240.md)
+  - [Article 241](art-241.md)
+- Chapitre II : Des recherches et du sauvetage
+  - [Article 242](art-242.md)
+  - [Article 243](art-243.md)
+  - [Article 244](art-244.md)
+- Chapitre III : Des enquêtes techniques
+- Section 1 : du champ d’application et de l’objet
+  - [Article 245](art-245.md)
+  - [Article 246](art-246.md)
+  - [Article 247](art-247.md)
+- Section 2 : Du bureau d’enquêtes, des dispositions et des actes à prendre
+  - [Article 248](art-248.md)
+  - [Article 249](art-249.md)
+  - [Article 250](art-250.md)
+  - [Article 251](art-251.md)
+  - [Article 252](art-252.md)
+  - [Article 253](art-253.md)
+  - [Article 254](art-254.md)
+  - [Article 255](art-255.md)
+  - [Article 256](art-256.md)
+  - [Article 257](art-257.md)
+  - [Article 258](art-258.md)
+  - [Article 259](art-259.md)
+  - [Article 260](art-260.md)
+  - [Article 261](art-261.md)
+- Titre X : Des redevances et taxes
+  - [Article 262](art-262.md)
+  - [Article 263](art-263.md)
+- Livre IV : Du régime de répression
+- Titre I : Des dispositions générales
+  - [Article 264](art-264.md)
+  - [Article 265](art-265.md)
+  - [Article 266](art-266.md)
+  - [Article 267](art-267.md)
+  - [Article 268](art-268.md)
+  - [Article 269](art-269.md)
+  - [Article 270](art-270.md)
+  - [Article 271](art-271.md)
+- Titre II : De la responsabilité pénale des personnes morales et des personnes physiques
+  - [Article 272](art-272.md)
+  - [Article 273](art-273.md)
+- Titre III : Des juridictions compétentes
+  - [Article 274](art-274.md)
+  - [Article 275](art-275.md)
+- Titre IV : Des infractions et des peines
+  - [Article 276](art-276.md)
+  - [Article 277](art-277.md)
+  - [Article 278](art-278.md)
+  - [Article 279](art-279.md)
+  - [Article 280](art-280.md)
+  - [Article 281](art-281.md)
+  - [Article 282](art-282.md)
+  - [Article 283](art-283.md)
+  - [Article 284](art-284.md)
+  - [Article 285](art-285.md)
+  - [Article 286](art-286.md)
+  - [Article 287](art-287.md)
+  - [Article 288](art-288.md)
+  - [Article 289](art-289.md)
+  - [Article 290](art-290.md)
+  - [Article 291](art-291.md)
+  - [Article 292](art-292.md)
+  - [Article 293](art-293.md)
+  - [Article 294](art-294.md)
+  - [Article 295](art-295.md)
+  - [Article 296](art-296.md)
+  - [Article 297](art-297.md)
+- Livre V : Des dispositions diverses et finales
+  - [Article 298](art-298.md)
+  - [Article 299](art-299.md)
+  - [Article 300](art-300.md)
+  - [Article 301](art-301.md)
+  - [Article 302](art-302.md)
+  - [Article 303](art-303.md)
