@@ -1,0 +1,5 @@
+# Journal officiel n°360 TER du 2017-08-03
+
+Source : https://www.journal-officiel.ga/5999-journal-officiel-n360-ter/
+
+- MINISTERE DE L’ECONOMIE NUMERIQUE, DE LA COMMUNICATION, DE LA CULTURE ET DES ARTS — [Décret N° 00232/PR/MENCCA du 03/08/2017 portant attribution d'une licence technologiquement neutre d'établissement et d'exploitation d'un réseau mobile cellulaire terrestre ouvert au public pour la fourniture des services de communications électroniques à AIRTEL GABON S.A.](../../../decrets/2017/08/00232-pr-mencca-portant-attribution-d-une-licence/index.md)
