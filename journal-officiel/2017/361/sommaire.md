@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/6000-journal-officiel-n361/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 000234/PR du 06/08/2017 portant cessation de fonction](../../../decrets/2017/08/000234-pr-portant-cessation-de-fonction/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00186/PR du 09/07/2017 réglementant l'octroi des autorisations d'achat, d'introduction et de port d'armes de poing](../../../decrets/2017/07/00186-pr-reglementant-l-octroi-des-autorisations-d-achat-d/index.md)
