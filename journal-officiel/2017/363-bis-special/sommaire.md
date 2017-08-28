@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/6006-journal-officiel-n363-bis-special/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 008/PR/2017 du 24/08/2017 autorisant l’Etat gabonais à contracter un emprunt](../../../ordonnances/2017/008-pr-2017-autorisant-l-etat-gabonais-a-contracter-un-emprunt/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 009/PR/2017 du 24/08/2017 autorisant l’Etat gabonais à contracter un emprunt](../../../ordonnances/2017/009-pr-2017-autorisant-l-etat-gabonais-a-contracter-un-emprunt/index.md)
