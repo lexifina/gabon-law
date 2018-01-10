@@ -1,0 +1,54 @@
+# Décret N° 00021/PR du 10/01/2018 portant organisation de la Présidence de la République.
+
+- Nature: Décret
+- Numéro: 00021/PR
+- Date du texte: 2018-01-10
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°380 du 2018-01-08
+- Source: https://www.journal-officiel.ga/5201-00021-pr-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : Des missions
+  - [Article 2](art-002.md)
+- Chapitre II : De l’organisation
+  - [Article 3](art-003.md)
+- Section 1 : Du Cabinet et des services rattachés
+- Paragraphe 1 : Du Cabinet
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Paragraphe 2 : Des services rattachés au cabinet
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Section 2 : Du Secrétariat Général
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Paragraphe 1 : Des Services Administratifs
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Paragraphe 2 : Des Départements Techniques
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Paragraphe 3 : Des Services et Organismes Rattachés
+  - [Article 24](art-024.md)
+- Section 3 : De la Maison Militaire et des Services Rattachés
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Chapitre III : Des Dispositions diverses et finales
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
