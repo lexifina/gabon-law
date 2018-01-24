@@ -1,0 +1,67 @@
+# Loi N° 001/2018 du 12/01/2018 portant révision de la Constitution de la République Gabonaise.
+
+- Nature: Loi
+- Numéro: 001/2018
+- Date du texte: 2018-01-12
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°382 du 2018-01-24
+- Source: https://www.journal-officiel.ga/5223-001-2018/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- Titre préliminaire : Des principes et des droits fondamentaux
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+- Paragraphe 24 nouveau : L'Etat favorise l'égal accès des femmes et des hommes aux mandats électoraux ainsi qu'aux responsabilités politiques et professionnelles.
+  - [Article 3](art-003.md)
+  - [Article 4 nouveau](art-004.md)
+  - [Article 6 nouveau](art-006.md)
+- Titre II : Du pouvoir exécutif
+  - [Article 8 nouveau](art-008.md)
+  - [Article 9 nouveau](art-009.md)
+  - [Article 10 nouveau](art-010.md)
+  - [Article 11 nouveau](art-011.md)
+  - [Article 12 nouveau](art-012.md)
+  - [Article 15 nouveau](art-015.md)
+  - [Article 17 nouveau](art-017.md)
+  - [Article 20 nouveau](art-020.md)
+  - [Article 22 nouveau](art-022.md)
+  - [Article 28 nouveau](art-028.md)
+- Titre III : Du pouvoir législatif
+  - [Article 35 nouveau](art-035.md)
+  - [Article 36 nouveau](art-036.md)
+  - [Article 44 nouveau](art-044.md)
+- Titre IV : Des rapports entre le pouvoir exécutif et le pouvoir législatif
+  - [Article 47 nouveau](art-047.md)
+  - [Article 61 nouveau](art-061.md)
+- Titre V : Du pouvoir judiciaire
+  - [Article 67 nouveau](art-067.md)
+  - [Article 70 nouveau](art-070.md)
+  - [Article 73 nouveau](art-073.md)
+  - [Article 75 nouveau](art-075.md)
+  - [Article 76 nouveau](art-076.md)
+  - [Article 78 nouveau](art-078.md)
+  - [Article 79 nouveau](art-079.md)
+  - [Article 80 nouveau](art-080.md)
+  - [Article 81 nouveau](art-081.md)
+- Titre VI : De la Cour Constitutionnelle
+  - [Article 84 nouveau](art-084.md)
+  - [Article 85 nouveau](art-085.md)
+  - [Article 86 nouveau](art-086.md)
+  - [Article 87 nouveau](art-087.md)
+  - [Article 89 nouveau](art-089.md)
+- Titre VIII nouveau : Du Conseil Economique, Social et Environnemental
+  - [Article 103 nouveau](art-103.md)
+  - [Article 104 nouveau](art-104.md)
+  - [Article 105 nouveau](art-105.md)
+  - [Article 106 nouveau](art-106.md)
+  - [Article 107 nouveau](art-107.md)
+  - [Article 108 nouveau](art-108.md)
+  - [Article 109 nouveau](art-109.md)
+  - [Article 110 nouveau](art-110.md)
+  - [Article 111 nouveau](art-111.md)
+- Titre XIII : Des dispositions transitoires et finales
+  - [Article 118 nouveau](art-118.md)
+  - [Article 4](art-004-2.md)
+  - [Article 5 nouveau](art-005.md)
+  - [Article 6](art-006-2.md)
