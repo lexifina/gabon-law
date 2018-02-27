@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/5248-journal-officiel-n386-bis/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 00022/PR/2018 du 27/02/2018 portant suppression de la Haute Autorité de la Sûreté et de la Facilitation de l'Aéroport International Léon Mba.](../../../ordonnances/2018/00022-pr-2018-portant-suppression-de-la-haute-autorite-de-la/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 00024/2018 du 27/02/2018 portant modification de l'article 18 de la loi n°12/96 du 28 février 2000 portant Statut Particulier des fonctionnaires du secteur diplomatie.](../../../ordonnances/2018/00024-2018-portant-modification-de-l-article-18-de-la-loi-n/index.md)
