@@ -1,0 +1,5 @@
+# Journal officiel n°386 BIS du 2018-02-27
+
+Source : https://www.journal-officiel.ga/5248-journal-officiel-n386-bis/
+
+- PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 00022/PR/2018 du 27/02/2018 portant suppression de la Haute Autorité de la Sûreté et de la Facilitation de l'Aéroport International Léon Mba.](../../../ordonnances/2018/00022-pr-2018-portant-suppression-de-la-haute-autorite-de-la/index.md)
