@@ -1,0 +1,85 @@
+# Ordonnance N° 00009/PR/2017 du 23/02/2018 portant organisation et gouvernance des structures sanitaires en République Gabonaise.
+
+- Nature: Ordonnance
+- Numéro: 00009/PR/2017
+- Date du texte: 2018-02-23
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°386 QUATER du 2018-02-28
+- Source: https://www.journal-officiel.ga/5283-00009-pr-2017-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+- Titre I : Des dispositions générales
+- Chapitre Ier : Des missions et des principes
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Chapitre II : Des droits et devoirs
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Titre II : De l'organisation
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Chapitre Ier : Des structures sanitaires publiques
+  - [Article 20](art-020.md)
+- Section 1 : Des structures sanitaires publiques civiles
+- Sous-section 1 : Des structures sanitaires publiques civiles de niveau primaire
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Sous-section 2 : Des structures sanitaires publiques civiles de niveau secondaire
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Sous-section 3 : Des structures sanitaires publiques civiles de niveau tertiaire
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Chapitre II : Des structures sanitaires privées
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Titre III : De la gouvernance des structures sanitaires publiques civiles
+  - [Article 38](art-038.md)
+- Chapitre Ier : Des modalités de création, de regroupement, de scission et de liquidation
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Chapitre II : Des objectifs de la gouvernance
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+- Chapitre III : Des ressources financières et du régime financier
+  - [Article 48](art-048.md)
+- Chapitre IV : Des modalités de délégation de gestion privée et d'établissement de partenariats public-privé
+  - [Article 49](art-049.md)
+- Chapitre V : Des personnels
+  - [Article 50](art-050.md)
+- Titre V : Des dispositions répressives
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+- Titre VI : Des dispositions diverses et finales
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
