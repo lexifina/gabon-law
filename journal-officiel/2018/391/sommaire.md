@@ -1,0 +1,7 @@
+# Journal officiel n°391 du 2018-04-01
+
+Source : https://www.journal-officiel.ga/5443-journal-officiel-n391/
+
+- COUR CONSTITUTIONNELLE — Décision N° 012/CC du 21/03/2018 relative à la requête des membres représentant l'Opposition à la Commission Ad hoc de suivi-évaluation des Actes du Dialogue Politique tendant à voir déclarer inconstitutionnelles les dispositions de l'article 13 de l'ordonnance n°00004/PR/2018 du 26 janvier 2018 modifiant, complétant et supprimant certaines dispositions de la loi n°07/96 du 12 mars 1996 portant dispositions communes à toutes les élections politiques (jurisprudence, dépôt séparé)
+- COUR CONSTITUTIONNELLE — Décision N° 013/CC du 21/03/2018 relative à la requête présentée par l'Union Nationale, tendant à voir déclarer inconstitutionnelles les dispositions des articles 48 et 159b de l'ordonnance n°00004/PR/2018 du 26 janvier 2018 modifiant, complétant et supprimant certaines dispositions de la loi n°07/96 du 12 mars 1996 portant dispositions communes à toutes les élections politiques (jurisprudence, dépôt séparé)
+- MINISTERE DE LA FAMILLE, DE LA PROTECTION SOCIALE ET DE LA SOLIDARITE NATIONALE — [Décret N° 00097/PR/MDSFPSSN du 19/03/2018 modifiant et complétant certaines dispositions du décret n°0226/PR/MPSSN du 23 juin 2014 déterminant les modalités d'attribution des filets de protection économique et des revenus solidaires en République Gabonaise](../../../decrets/2018/03/00097-pr-mdsfpssn-modifiant-et-completant-certaines-dispositions-du/index.md)
