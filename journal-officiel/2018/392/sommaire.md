@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/6034-journal-officiel-n392/
 
 - PRIMATURE — [Arrêté N° 0169/PM du 21/03/2018 portant création, organisation et fonctionnement de la Commission d’examen des demandes de permis de construire](../../../arretes/2018/03/0169-pm-portant-creation-organisation-et-fonctionnement/index.md)
 - PRIMATURE — [Arrêté N° 0167/PM du 20/03/2018 portant création et organisation du Comité ad hoc interministériel chargé de l’examen des textes élaborés dans le cadre du projet Doing Business](../../../arretes/2018/03/0167-pm-portant-creation-et-organisation-du-comite-ad-hoc/index.md)
+- PRIMATURE — [Arrêté N° 0166/PM/MBCP/MFP du 19/03/2018 portant création, attributions, organisation et fonctionnement de la Commission Interministérielle d'élaboration du Système Intégré de Gestion des Ressources Humaines et de la Paie (SIGRHP)](../../../arretes/2018/03/0166-pm-mbcp-mfp-portant-creation-attributions-organisation-et/index.md)
