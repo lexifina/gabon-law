@@ -1,0 +1,25 @@
+# Préambule et visas
+
+LE PRESIDENT DE LA REPUBLIQUE,
+
+CHEF DE L’ETAT ;
+
+Vu la Constitution ;
+
+Vu la loi n°00023/2017 du 8 janvier 2018 autorisant le Président de la République à légiférer par ordonnances pendant l'intersession parlementaire ;
+
+Vu la loi n°07/96 du 12 mars 1996 portant dispositions communes à toutes les élections politiques, ensemble les textes modificatifs subséquents ;
+
+Vu 1a loi organique n°10/96 du 15 avril 1996 relative aux conditions d'éligibilité du Président de 1a République ;
+
+Vu le décret n°0333/PR/MISPID du 28 février 2013 portant attributions et organisation du Ministère de l'Intérieur, de 1a Sécurité Publique, de l'Immigration et de la Décentralisation ;
+
+Vu le décret n°00473/PR du 28 septembre 2016 portant nomination du Premier Ministre, Chef du Gouvernement ;
+
+Vu le décret n°00252/PR du 21 août 2017 portant remaniement du Gouvernement de la République, ensemble les textes modificatifs subséquents ;
+
+Le Conseil d'Etat consulté ;
+
+Le Conseil des Ministres entendu ;
+
+O R D O N N E :
