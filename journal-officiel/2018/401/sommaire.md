@@ -1,0 +1,5 @@
+# Journal officiel n°401 du 2018-06-15
+
+Source : https://www.journal-officiel.ga/5402-journal-officiel-n401/
+
+- MINISTERE DE LA JUSTICE ET DES DROITS HUMAINS, GARDE DE SCEAU — [Décret N° 000158/PR/MJDHGS du 04/06/2018 déterminant les modalités de production des sceaux et des autres symboles de la République.](../../../decrets/2018/06/000158-pr-mjdhgs-determinant-les-modalites-de-production-des/index.md)
