@@ -1,0 +1,5 @@
+# Journal officiel n°403 BIS du 2018-07-05
+
+Source : https://www.journal-officiel.ga/5657-journal-officiel-n403-bis/
+
+- PARLEMENT — [Loi N° 19/80 du 02/06/1980 autorisant l’adhésion à la Convention Internationale sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures adoptée à Bruxelles les 29 novembre 1969](../../../lois/2018/19-80-autorisant-l-adhesion-a-la-convention/index.md)
