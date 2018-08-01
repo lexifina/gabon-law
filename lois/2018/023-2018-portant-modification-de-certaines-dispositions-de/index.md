@@ -1,0 +1,1077 @@
+# Loi N° 023/2018 du 29/07/2018 portant modification de certaines dispositions de la loi n°021/2017 du 26 janvier 2018 déterminant les ressources et les charges de l’Etat pour l’année 2018
+
+- Nature: Loi
+- Numéro: 023/2018
+- Date du texte: 2018-07-29
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°407 BIS du 2018-08-01
+- Source: https://www.journal-officiel.ga/5867-023-2018-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PREMIERE PARTIE : DES CONDITIONS GENERALES DE L’EQUILIBRE BUDGETAIRE ET FINANCIER
+- TITRE Ier : DES DISPOSITIONS RELATIVES AUX RESSOURCES
+- CHAPITRE Ier : DES IMPOTS ET RESSOURCES AUTORISES
+- Section 1 : De l’autorisation de perception des ressources
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Section 2 : Des dispositions fiscales
+  - [Article 4](art-004.md)
+- TITRE I : IMPÔT SUR LES SOCIETES (IS)
+- CHAPITRE I : CHAMP D’APPLICATION DE L’IMPÔT
+- Section 2 : Exonérations
+- CHAPITRE II : BENEFICES IMPOSABLES
+- Section 3 : Charges déductibles
+- Sous-section 1 : Frais généraux
+- Paragraphe 1 : Rémunérations et prestations diverses
+- Sous-section 5 : Amortissements
+- TITRE II : IMPÔT SUR LE REVENU DES PERSONNES PHYSIQUES
+- CHAPITRE II : REVENUS IMPOSABLES
+- Section 1 : Détermination des bénéfices ou des revenus nets des diverses catégories de revenus
+- Sous-section 2 : Traitements, salaires, pensions et rentes viagères
+- Sous-section 3 : Revenus des capitaux mobiliers
+- Paragraphe 1 : Définitions
+- Paragraphe 2 : Exonérations
+- CHAPITRE I : CHAMP D’APPLICATION ET TAUX DES DROITS D’ACCISES
+- LIVRE III : IMPÔTS ET TAXES DIVERS
+- TITRE II : IMPÔTS SUR LA PROPRIETE
+- CHAPITRE I : CONTRIBUTIONS FONCIERES DES PROPRIETES BATIES
+- Section 2 : Exemption permanente
+- CHAPITRE V : TAXE FORFAITAIRE D’HABITATION
+- Section 1 : Champ d’application
+- Section 2 : Personnes imposables
+- Section 4 : Base d’imposition et taux
+  - [Article 382 nouveau](art-382.md)
+- CHAPITRE VIII : DE LA FIXATION DES DROITS
+- Section 2 : Actes soumis aux droits proportionnels
+- Sous-section 7 : Actes soumis au droit proportionnel de 13%
+- CHAPITRE II : DES DISPOSITIONS NON CODIFIEES
+- Section 1 : De la Taxe sur les véhicules de luxe
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Section 2 : De la Taxe sur les immatriculations personnalisées
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- Section 3 : De la Taxe sur les Transferts de Fonds
+  - [Article 19](art-019.md)
+- Section 4 : De la Taxe sur la propreté
+  - [Article 20](art-020.md)
+- Section 5 : De la redevance de surveillance
+  - [Article 21](art-021.md)
+- Section 6 : Des dispositions diverses
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+- CHAPITRE III : DE L’EVALUATION DES RECETTES BUDGETAIRES
+  - [Article 31](art-031.md)
+- Titre 1 : Recettes fiscales
+- Titre 2 : Dons, legs et fonds de concours
+- Titre 3 : Cotisations sociales
+- Titre 4 : Autres recettes
+- TITRE 1 : RECETTES FISCALES
+- TITRE 2 : DONS, LEGS ET FONDS DE CONCOURS
+- TITRE 3 : COTISATIONS SOCIALES
+- TITRE 4 : AUTRES RECETTES
+- CHAPITRE III : DE L’AFFECTATION DES RECETTES
+  - [Article 32](art-032.md)
+- Section 1 : Des dispositions relatives aux collectivités locales
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+- Section 2 : Des dispositions relatives aux organismes internationaux
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+- Section 3 : Des dispositions relatives aux Budgets annexes et aux Comptes spéciaux
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Section 4 : Des attributions de produits et autres affectations de recettes
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+- TITRE II : DES PLAFONDS ET DISPOSITIONS RELATIVES AUX DEPENSES
+  - [Article 44](art-044.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- TITRE III : DE L’EQUILIBRE FINANCIER DES RESSOURCES ET DES CHARGES
+- CHAPITRE Ier : DE L’EQUILIBRE BUDGETAIRE
+  - [Article 45](art-045.md)
+- Titre 1. Recettes fiscales
+- Titre 1. Charges financières de la dette
+- Titre 2. Dons, legs, et fonds de concours
+- Titre 2. Dépenses de personnel
+- Titre 3. Cotisations sociales
+- Titre 3. Dépenses de biens et services
+- Titre 4. Autres recettes
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 3. Cotisations sociales
+- Titre 4. Dépenses de transfert
+- Titre 3. Cotisations sociales
+- Titre 4. Dépenses de transfert
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 1. Recettes fiscales
+- Titre 5. Dépenses d’investissement
+  - [Article 50 nouveau](art-050.md)
+- CHAPITRE II : CESSIONS D’ACTIFS, EMPRUNTS ET TRESORERIE DE L’ETAT
+  - [Article 46](art-046.md)
+  - [Article 52 nouveau](art-052.md)
+  - [Article 53 nouveau](art-053.md)
+  - [Article 54 nouveau](art-054.md)
+- CHAPITRE III : DU PLAFOND DES DETTES FINANCIERES DE L’ETAT
+  - [Article 47](art-047.md)
+- CHAPITRE IV : DES MODALITES RELATIVES A LA RESERVE OBLIGATOIRE ET A L’UTILISATION DES SURPLUS
+  - [Article 48](art-048.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 49](art-049.md)
+  - [Article 50](art-050-2.md)
+- TITRE I : DE LA REPARTITION DES CREDITS DES MISSIONS
+- CHAPITRE Ier : DES Crédits du budget DE L’ETAT par mission
+  - [Article 51](art-051.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d'Investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d'Investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d'Investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d'Investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d'Investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d'investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d'Investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d'investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d'Investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d'investissement
+- Titre 6. Autres dépenses
+  - [Article 52](art-052-2.md)
+  - [Article 53](art-053-2.md)
+  - [Article 54](art-054-2.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+- CHAPITRE II : DES Plafonds des autorisations d’emplois
+  - [Article 59](art-059.md)
+- TITRE II : DES GARANTIES CONSENTIES PAR L’ETAT
+  - [Article 60](art-060.md)
+- TITRE III : DES CONVENTIONS DE PRETS AVEC LES BAILLEURS DE FONDS
+  - [Article 61](art-061.md)
+  - [Article 69 nouveau](art-069.md)
+- TITRE IV : DES PRETS ET AVANCES
+  - [Article 62](art-062.md)
+- TITRE V : DES DISPOSITIONS DIVERSES ET FINALES
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069-2.md)
+  - [Article 70](art-070.md)
