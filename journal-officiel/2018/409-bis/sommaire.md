@@ -1,0 +1,5 @@
+# Journal officiel n°409 BIS du 2018-08-21
+
+Source : https://www.journal-officiel.ga/5679-journal-officiel-n409-bis/
+
+- PRIMATURE — [Arrêté N° 0390/PM/MFPMSPRE du 20/08/2018 portant gel des recrutements, examens et concours, titularisations, avancements et reclassements après stage dans la Fonction Publique](../../../arretes/2018/08/0390-pm-mfpmspre-portant-gel-des-recrutements-examens-et-concours/index.md)
