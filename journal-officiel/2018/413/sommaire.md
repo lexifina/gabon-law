@@ -1,0 +1,5 @@
+# Journal officiel n°413 du 2018-09-16
+
+Source : https://www.journal-officiel.ga/5807-journal-officiel-n413-/
+
+- PRIMATURE — [Arrêté N° n°0397/PM/MPIPP du 10/09/2018 Arrêté n°0397/PM/MPIPP du 10 septembre 2018 portant création, attributions et organisation du Comité de coordination, de rédaction et de validation des travaux relatifs à l'adoption du Code des Investissements](../../../arretes/2018/09/n-0397-pm-mpipp-arrete-n-0397-pm-mpipp-du-10-septembre-2018/index.md)
