@@ -1,0 +1,57 @@
+# Décret N° Décret n°000235 du 04/10/2018 portant réorganisation du Bureau d'Enquêtes sur les Incidents et Accidents d'Aviation
+
+- Nature: Décret
+- Numéro: Décret
+- Autorité: MINISTERE DES TRANSPORTS ET DE LA LOGISTIQUE
+- Publication: Journal officiel n°Journal Officiel 415 bis du 2018-10-05
+- Source: https://www.journal-officiel.ga/6587-decret-n000235/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+- Chapitre Ier : Des dispositions générales
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+- Chapitre II : Des missions
+  - [Article 6](art-006.md)
+- Chapitre III : De l'organisation
+  - [Article 7](art-007.md)
+- Section 1 : De la Direction du Bureau d'Enquêtes
+  - [Article 8](art-008.md)
+- Section 2 : Du Service Opérationnel
+  - [Article 9](art-009.md)
+- Section 3 : Du Service Technique
+  - [Article 10](art-010.md)
+- Section 4 : Du Service Administratif et Financier
+  - [Article 11](art-011.md)
+- Chapitre IV: Du fonctionnement
+- Section 1 : Des conditions de désignation et d'exercice
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Section 2 : Des déclarations d'incidents ou d'accidents
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Section 3 : De la protection des sources d'information
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Section 4 : De la participation aux enquêtes techniques
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Chapitre V : Du financement
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+- Chapitre VI : Des dispositions diverses et finales
+  - [Article 34](art-034.md)
