@@ -1,0 +1,5 @@
+# Journal officiel n°4 TER du 2019-01-31
+
+Source : https://www.journal-officiel.ga/5231-journal-officiel-n4-ter-/
+
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0003/PR/PM du 14/01/2019 fixant la composition du Gouvernement de la République](../../../decrets/2019/01/0003-pr-pm-fixant-la-composition-du-gouvernement-de-la/index.md)
