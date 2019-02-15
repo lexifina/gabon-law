@@ -1,0 +1,5 @@
+# Journal officiel n°6 du 2019-02-15
+
+Source : https://www.journal-officiel.ga/5306-journal-officiel-n6-du-08-au-15-fevrier-2019/
+
+- MINISTERE DES TRANSPORTS ET DE LA LOGISTIQUE — [Arrêté N° 000019/MTL du 10/01/2019 fixant les modalités de délivrance des documents de suivi des cargaisons en transport terrestre et dans les eaux intérieures](../../../arretes/2019/01/000019-mtl-fixant-les-modalites-de-delivrance-des-documents/index.md)
