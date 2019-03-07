@@ -1,0 +1,75 @@
+# Loi N° 044/2018 du 08/02/2019 portant règlement définitif du budget de l’Etat pour la gestion de l’année 2017.
+
+- Nature: Loi
+- Numéro: 044/2018
+- Date du texte: 2019-02-08
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°9 TER du 2019-03-07
+- Source: https://www.journal-officiel.ga/4909-044-2018-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PREMIERE PARTIE : DES RESULTATS DE LA COMPTABILITE BUDGETAIRE ET DE LA COMPTABILITE GENERALE
+  - [Article 2](art-002.md)
+- CHAPITRE PREMIER : DU DETAIL DES OPERATIONS BUDGETAIRES
+  - [Article 3](art-003.md)
+- TITRE 1 : RECETTES FISCALES
+- TITRE 2 : DONS, LEGS ET FONDS DE CONCOURS
+- TITRE 3 : COTISATIONS SOCIALES
+- TITRE 4 : AUTRES RECETTES
+  - [Article 4](art-004.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 5](art-005.md)
+- Titre 3. Cotisations sociales
+- Titre 2. Dépenses de personnel
+- Titre 4. Dépenses de transfert
+- Titre 3. Cotisations sociales
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- CHAPITRE 2 : DU DETAIL DES OPERATIONS DE TRESORERIE ET DE FINANCEMENT
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- CHAPITRE 3 : DE LA PRESENTATION DU BILAN ET DE L’AFFECTATION DU RESULTAT
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- DEUXIEME PARTIE : DE LA MODIFICATION DES CREDITS
+- CHAPITRE PREMIER : DE LA RATIFICATION DES OUVERTURES ET DES MOUVEMENTS DE CREDITS
+  - [Article 15](art-015.md)
+- TITRE 2
+- TITRE 3
+- TITRE 4
+- TITRE 5
+  - [Article 16](art-016.md)
+- TITRE 2
+- TITRE 3
+- TITRE 4
+- TITRE 5
+  - [Article 17](art-017.md)
+- CHAPITRE 2 : DE L’ANNULATION ET DE L’OUVERTURE DE CREDITS
+  - [Article 18](art-018.md)
+- Titre 1. Charges financières de la dette
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 19](art-019.md)
+- Titre 2. Dépenses de personnel
+- Titre 4. Dépenses de transferts
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
