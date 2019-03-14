@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/4916-journal-officiel-n10-bis/
 
 - PARLEMENT — [Loi N° 036/2018 du 08/02/2019 portant réglementation des Zones d'Investissement Spéciales.](../../../lois/2019/036-2018-portant-reglementation-des-zones-d-investissement/index.md)
 - PARLEMENT — [Loi N° 046/2018 du 08/02/2019 autorisant l'Etat Gabonais à contracter un emprunt de trente neuf millions cinq cent quatre vingt huit mille six cent quatre vingt dix huit dollars (39.588.698) USD auprès de la China Construction Bank (CCB)](../../../lois/2019/046-2018-autorisant-l-etat-gabonais-a-contracter-un/index.md)
+- PARLEMENT — [Loi N° 048/2018 du 08/02/2019 portant ratification de l'ordonnance n°00029/PR/2018 du 30 août 2018 portant suppression de l'Office Nationale de Développement Rural.](../../../lois/2019/048-2018-portant-ratification-de-l-ordonnance-n-00029-pr/index.md)
