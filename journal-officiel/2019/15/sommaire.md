@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/5109-journal-officiel-n15/
 
 - PRIMATURE — [Arrêté N° 0111/PM/MFEPC du 12/03/2019 fixant les attributions du Ministre Délégué auprès du Ministre d'Etat, Ministre des Forêts et de l'Environnement, chargé du Plan Climat.](../../../arretes/2019/03/0111-pm-mfepc-fixant-les-attributions-du-ministre-delegue/index.md)
+- PRIMATURE — [Arrêté N° 0112/PM/MEPPDPIPP du 12/03/2019 fixant les attributions du Ministre Délégué auprès du Ministre de l'Economie, de la Prospective et de la Programmation du Développement, chargé de la Promotion des Investissements Publics et Privés.](../../../arretes/2019/03/0112-pm-meppdpipp-fixant-les-attributions-du-ministre-delegue/index.md)
