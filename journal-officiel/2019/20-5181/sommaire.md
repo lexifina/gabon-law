@@ -1,0 +1,5 @@
+# Journal officiel n°20 du 2019-05-31
+
+Source : https://www.journal-officiel.ga/5181-journal-officiel-n-20-du-24-au-31-mai-2019/
+
+- PRIMATURE — [Arrêté N° 0139/PM/MJDHGS/MBCP du 09/05/2019 fixant la répartition du produit résultant de l'activité judiciaire](../../../arretes/2019/05/0139-pm-mjdhgs-mbcp-fixant-la-repartition-du-produit-resultant-de-l/index.md)
