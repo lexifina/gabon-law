@@ -1,0 +1,33 @@
+# Préambule et visas
+
+Le Ministre d'Etat, Ministre du Budget et des Comptes Publics;
+
+Vu la Constitution ;
+
+Vu la loi organique n°20/2014 du 21 mai 2015 relative aux lois de finances et à l'exécution du budget ;
+
+Vu la loi n°3/88 du 31 juillet 1990 fixant les conditions générales d'emploi des agents contractuels de l'Etat, ensemble les textes modificatifs subséquents ;
+
+Vu la loi n°8/91 du 26 septembre 1991 portant Statut Général des Fonctionnaires, ensemble les textes modificatifs subséquents ;
+
+Vu la loi n°1/2005 du 4 février 2005 portant Statut Général de la Fonction Publique, ensemble les textes modificatifs subséquents ;
+
+Vu le décret n°0653/PR/MBCPFPRE du 13 avril 2011 relatif au régime de responsabilité des ordonnateurs et des comptables publics ;
+
+Vu le décret n°0116/PR/MBCP du 15 avril 2014 portant création et organisation de l'Agence Judiciaire de l'Etat ;
+
+Vu le décret n°0280/PR/MBCP du 22 août 2014 portant création et organisation de la Direction Générale de la Comptabilité Publique et du Trésor, ensemble les textes modificatifs subséquents ;
+
+Vu le décret n°0058/PR/MBCP du 16 janvier 2015 portant création et organisation de la Direction Générale du Budget et des Finances Publiques ;
+
+Vu le décret n°0094/PR/MBCP du 8 février 2016 portant Règlement Général sur la Comptabilité Publique ;
+
+Vu le décret n°0001/PR du 12 janvier 2019 portant nomination du Premier Ministre, Chef du Gouvernement ;
+
+Vu le décret n°0003/PR/PM du 14 janvier 2019 fixant la composition du Gouvernement de la République, modifié par le décret n°0007/PR/PM du 30 janvier 2019 ;
+
+Vu le procès-verbal de contrôle de Caisse à la Recette-Perception et Centre des Impôts du Pont Nomba, PC 2113 du 25 octobre 2018 ;
+
+Vu la lettre n°001594/MBCP/DGCPT/CABDG/IS de Monsieur le Directeur Général de la Comptabilité Publique et du Trésor du 8 novembre 2018 ;
+
+A R R E T E :
