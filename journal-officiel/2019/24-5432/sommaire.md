@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/5432-journal-officiel-n24-du-24-au-30-juin-2019/
 
 - MINISTERE DE L'EDUCATION NATIONALE, CHARGE DE LA FORMATION CIVIQUE — [Décret N° 00066PR/MESRSTT du 11/06/2019 portant modification des dispositions de l'article 44 du décret n°450/PR/MENESTFPSCJS du 19 avril 2013 fixant les modalités de préparation, d'organisation et de délivrance du Baccalauréat](../../../decrets/2019/06/00066pr-mesrstt-portant-modification-des-dispositions-de-l/index.md)
+- MINISTERE DE L'EDUCATION NATIONALE, CHARGE DE LA FORMATION CIVIQUE — [Décret N° 00066PR/MESRSTT du 11/06/2019 portant modification des dispositions de l'article 44 du décret n°450/PR/MENESTFPSCJS du 19 avril 2013 fixant les modalités de préparation, d'organisation et de délivrance du Baccalauréat](../../../decrets/2019/06/00066pr-mesrstt-portant-modification-des-dispositions-de-l-5900/index.md)
