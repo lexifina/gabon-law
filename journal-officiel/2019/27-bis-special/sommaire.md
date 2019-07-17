@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/4942-journal-officiel-n27-bis-special-d
 
 - PARLEMENT — [Loi N° 033/2018 du 10/07/2019 portant ratification de l’ordonnance n°00026/PR/2018 du 11 août 2018 fixant l’organisation, la composition, la compétence et le fonctionnement des juridictions de l’ordre administratif](../../../lois/2019/033-2018-portant-ratification-de-l-ordonnance-n-00026-pr/index.md)
 - PARLEMENT — [Loi organique N° 007/2019 du 04/07/2019 fixant la composition, la compétence, les règles de fonctionnement et la procédure applicable devant la Cour de Justice de la République](../../../lois/2019/007-2019-fixant-la-composition-la-competence-les-regles-de/index.md)
+- PARLEMENT — [Loi organique N° 008/2019 du 04/07/2019 Fixant l'organisation, la composition, la compétence et le fonctionnement des juridictions de l'ordre judiciaire](../../../lois/2019/008-2019-fixant-l-organisation-la-composition-la/index.md)
