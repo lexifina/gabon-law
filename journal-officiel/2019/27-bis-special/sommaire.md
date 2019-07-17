@@ -15,3 +15,4 @@ Source : https://www.journal-officiel.ga/4942-journal-officiel-n27-bis-special-d
 - COUR CONSTITUTIONNELLE — Décision N° 320/CC du 02/06/2019 relative au contrôle de constitutionnalité de la loi n°043/2018 portant Code de Procédure Pénale (jurisprudence, dépôt séparé)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00098/PR du 05/07/2019 portant promulgation de la loi n°009/2019 portant organisation de la Justice](../../../decrets/2019/07/00098-pr-portant-promulgation-de-la-loi-n-009-2019-portant/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00099/PR du 05/07/2019 portant promulgation de la loi n°042/2018 portant Code Pénal](../../../decrets/2019/07/00099-pr-portant-promulgation-de-la-loi-n-042-2018-portant/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 000100/PR du 05/07/2019 portant promulgation de la loi n°043/2018 portant Code de Procédure Pénale](../../../decrets/2019/07/000100-pr-portant-promulgation-de-la-loi-n-043-2018-portant/index.md)
