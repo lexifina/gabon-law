@@ -7,3 +7,4 @@ Source : https://www.journal-officiel.ga/4942-journal-officiel-n27-bis-special-d
 - PARLEMENT — [Loi organique N° 008/2019 du 04/07/2019 Fixant l'organisation, la composition, la compétence et le fonctionnement des juridictions de l'ordre judiciaire](../../../lois/2019/008-2019-fixant-l-organisation-la-composition-la/index.md)
 - PARLEMENT — [Loi organique N° 009/2019 du 04/07/2019 Portant organisation de la justice en République Gabonaise](../../../lois/2019/009-2019-portant-organisation-de-la-justice-en-republique/index.md)
 - PARLEMENT — [Loi N° 042/2018 du 04/07/2019 portant Code Pénal](../../../lois/2019/042-2018-portant-code-penal/index.md)
+- PARLEMENT — [Loi N° 043/2018 du 03/07/2019 Portant Code de Procédure Pénale](../../../lois/2019/043-2018-portant-code-de-procedure-penale/index.md)
