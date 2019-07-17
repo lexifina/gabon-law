@@ -1,0 +1,831 @@
+# Loi N° 042/2018 du 04/07/2019 portant Code Pénal
+
+- Nature: Loi
+- Numéro: 042/2018
+- Date du texte: 2019-07-04
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°27 BIS SPéCIAL du 2019-07-17
+- Source: https://www.journal-officiel.ga/5182-042-2018-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- LIVRE PREMIER : DES INFRACTIONS, DES PERSONNES PUNISSABLES ET DES PEINES
+- TITRE I : DISPOSITIONS GENERALES
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- TITRE II : DE LA RESPONSABILITE PENALE
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- TITRE III : DES CAUSES D'IRRESPONSABILITE OU D'ATTENUATION DE LA RESPONSABILITE
+- Chapitre unique : Des causes d’irresponsabilité ou d’atténuation de la responsabilité
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- TITRE IV : DES PEINES
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+- Chapitre Ier : Des peines applicables aux personnes physiques
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- Section 1 : Des peines criminelles
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+- Section 2 : Des peines correctionnelles
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Section 3 : Des peines correctionnelles alternatives à l’emprisonnement
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+- Section 4 : Des peines complémentaires encourues pour certains crimes ou délits
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+- Section 5 : Des peines contraventionnelles
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+- Section 6 : Du contenu et des modalités d'application de certaines peines
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+- Chapitre II : Des peines applicables aux personnes morales
+- Section 1 : Des peines criminelles et correctionnelles
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+- Section 2 : Des peines contraventionnelles
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+- Section 3 : Du contenu et des modalités d'application de certaines peines
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+- Chapitre III : Des peines applicables en cas de concours d'infractions
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+- Chapitre IV : Des peines applicables en cas de réitération d'infractions
+  - [Article 120](art-120.md)
+- Chapitre V : Du prononcé des peines
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+- Chapitre VI : De la période de sûreté
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+- TITRE V : DES MODES DE PERSONNALISATION DES PEINES
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+- TITRE VI : DU SURSIS
+- Chapitre Ier : Du sursis simple
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+  - [Article 136](art-136.md)
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+  - [Article 143](art-143.md)
+- Chapitre II : Du sursis assorti de l'obligation d'accomplir un travail d'intérêt général
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+  - [Article 147](art-147.md)
+- TITRE VII : DE LA DISPENSE DE PEINE
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+- TITRE VIII : DES CIRCONSTANCES POUVANT ENTRAINER L'AGGRAVATION, LA DIMINUTION OU L'EXEMPTION DES PEINES
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+- TITRE IX : DE L'EXTINCTION DES PEINES ET DE L'EFFACEMENT DES CONDAMNATIONS
+  - [Article 157](art-157.md)
+- Chapitre Ier : De la prescription
+  - [Article 158](art-158.md)
+  - [Article 159](art-159.md)
+  - [Article 160](art-160.md)
+  - [Article 161](art-161.md)
+- Chapitre II : De la grâce
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+- Chapitre III : De l'amnistie
+  - [Article 164](art-164.md)
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+- Chapitre IV : De la réhabilitation
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+  - [Article 169](art-169.md)
+  - [Article 170](art-170.md)
+  - [Article 171](art-171.md)
+  - [Article 172](art-172.md)
+  - [Article 173](art-173.md)
+- LIVRE DEUXIEME : DE LA PROTECTION DES INTERETS FONDAMENTAUX DE LA NATION, DE L’ETAT ET DE L’ORDRE PUBLIC
+- TITRE I : DES ATTEINTES AUX INTERETS FONDAMENTAUX DE LA NATION
+- Chapitre Ier : Dispositions communes
+  - [Article 174](art-174.md)
+  - [Article 175](art-175.md)
+  - [Article 176](art-176.md)
+  - [Article 177](art-177.md)
+- Chapitre II : De la trahison
+  - [Article 178](art-178.md)
+- Chapitre III : De l’espionnage
+  - [Article 179](art-179.md)
+- Chapitre IV : De l’atteinte à l’intégrité du territoire national
+  - [Article 180](art-180.md)
+- Chapitre V : De l’intelligence avec les puissances étrangères
+  - [Article 181](art-181.md)
+  - [Article 182](art-182.md)
+- Chapitre VI : Des atteintes à la défense nationale
+  - [Article 183](art-183.md)
+- Chapitre VII : Du sabotage
+  - [Article 184](art-184.md)
+- Chapitre VIII : Des atteintes à la sûreté intérieure
+- Section 1 : De l’attentat et du complot
+  - [Article 185](art-185.md)
+  - [Article 186](art-186.md)
+  - [Article 187](art-187.md)
+  - [Article 188](art-188.md)
+  - [Article 189](art-189.md)
+  - [Article 190](art-190.md)
+- Section 2 : Des mouvements insurrectionnels
+  - [Article 191](art-191.md)
+  - [Article 192](art-192.md)
+  - [Article 193](art-193.md)
+- TITRE II : DU TERRORISME
+- Chapitre Ier : Des actes de terrorisme
+  - [Article 194](art-194.md)
+  - [Article 195](art-195.md)
+  - [Article 196](art-196.md)
+  - [Article 197](art-197.md)
+  - [Article 198](art-198.md)
+  - [Article 199](art-199.md)
+  - [Article 200](art-200.md)
+  - [Article 201](art-201.md)
+  - [Article 202](art-202.md)
+  - [Article 203](art-203.md)
+  - [Article 204](art-204.md)
+- Chapitre II : Des peines complémentaires.
+  - [Article 205](art-205.md)
+  - [Article 206](art-206.md)
+  - [Article 207](art-207.md)
+  - [Article 208](art-208.md)
+  - [Article 209](art-209.md)
+- Chapitre III : Des atténuations
+  - [Article 210](art-210.md)
+  - [Article 211](art-211.md)
+- TITRE III : DES ATTEINTES A L’AUTORITE DE L’ETAT
+- Chapitre Ier : Des atteintes à l’ordre public
+- Section 1 : De la participation à un attroupement armé ou non armé
+  - [Article 212](art-212.md)
+  - [Article 213](art-213.md)
+  - [Article 214](art-214.md)
+  - [Article 215](art-215.md)
+  - [Article 216](art-216.md)
+- Section 2 : Des infractions commises en matière de réunion publique
+  - [Article 217](art-217.md)
+- Section 3 : De l’outrage au drapeau, à l’hymne national, au sceau ou aux armoiries de la République
+  - [Article 218](art-218.md)
+- Section 4 : De l’outrage envers le Président de la République
+  - [Article 219](art-219.md)
+- Section 5 : De l’outrage envers les Chefs d’Etat et de Gouvernements étrangers, les ambassadeurs et autres agents diplomatiques
+  - [Article 220](art-220.md)
+- Section 6 : De la provocation ou de la propagande à la désobéissance aux forces de sécurité et de défense
+  - [Article 221](art-221.md)
+- Section 7 : De la propagande écrite pour troubler l’ordre public et inciter à la révolte
+  - [Article 222](art-222.md)
+- Section 8 : De la participation à la propagande pour inciter à la révolte ou à la désobéissance civile
+  - [Article 223](art-223.md)
+  - [Article 224](art-224.md)
+  - [Article 225](art-225.md)
+  - [Article 226](art-226.md)
+- Section 9 : De la diffusion de fausses nouvelles ou allégations mensongères
+  - [Article 227](art-227.md)
+  - [Article 228](art-228.md)
+- Section 10 : De l’entrave à l’exécution des travaux publics
+  - [Article 229](art-229.md)
+- TITRE IV : DES ATTEINTES A LA CONFIANCE PUBLIQUE ET DES AUTRES ATTEINTES A LA CHOSE PUBLIQUE
+- Chapitre Ier : De la fausse monnaie
+  - [Article 230](art-230.md)
+  - [Article 231](art-231.md)
+  - [Article 232](art-232.md)
+  - [Article 233](art-233.md)
+  - [Article 234](art-234.md)
+- Chapitre II : De la contrefaçon et de la falsification des sceaux de l’Etat, des effets publics, des poinçons, des timbres et marques.
+  - [Article 235](art-235.md)
+  - [Article 236](art-236.md)
+  - [Article 237](art-237.md)
+  - [Article 238](art-238.md)
+  - [Article 239](art-239.md)
+- Chapitre III : Des faux
+  - [Article 240](art-240.md)
+  - [Article 241](art-241.md)
+  - [Article 242](art-242.md)
+  - [Article 243](art-243.md)
+  - [Article 244](art-244.md)
+  - [Article 245](art-245.md)
+  - [Article 246](art-246.md)
+- Chapitre IV : De la rébellion
+  - [Article 247](art-247.md)
+  - [Article 248](art-248.md)
+  - [Article 249](art-249.md)
+  - [Article 250](art-250.md)
+  - [Article 251](art-251.md)
+  - [Article 252](art-252.md)
+  - [Article 253](art-253.md)
+  - [Article 254](art-254.md)
+- Chapitre V : Des outrages envers les dépositaires de l’autorité et de la force publiques
+  - [Article 255](art-255.md)
+  - [Article 256](art-256.md)
+  - [Article 257](art-257.md)
+  - [Article 258](art-258.md)
+  - [Article 259](art-259.md)
+  - [Article 260](art-260.md)
+- Chapitre VI : De l’usurpation de titres ou de fonctions
+  - [Article 261](art-261.md)
+  - [Article 262](art-262.md)
+  - [Article 263](art-263.md)
+  - [Article 264](art-264.md)
+- Chapitre VII : Des entraves à l’action de la justice
+  - [Article 265](art-265.md)
+  - [Article 266](art-266.md)
+  - [Article 267](art-267.md)
+  - [Article 268](art-268.md)
+  - [Article 269](art-269.md)
+  - [Article 270](art-270.md)
+  - [Article 271](art-271.md)
+  - [Article 272](art-272.md)
+  - [Article 273](art-273.md)
+  - [Article 274](art-274.md)
+  - [Article 275](art-275.md)
+  - [Article 276](art-276.md)
+  - [Article 277](art-277.md)
+  - [Article 278](art-278.md)
+  - [Article 279](art-279.md)
+- Chapitre VIII : De l’évasion des détenus
+  - [Article 280](art-280.md)
+  - [Article 281](art-281.md)
+  - [Article 282](art-282.md)
+  - [Article 283](art-283.md)
+  - [Article 284](art-284.md)
+  - [Article 285](art-285.md)
+  - [Article 286](art-286.md)
+  - [Article 287](art-287.md)
+- Chapitre IX : Des atteintes à l’ordre public et de l’association de malfaiteurs
+  - [Article 288](art-288.md)
+  - [Article 289](art-289.md)
+- Chapitre X : Du vagabondage et de la mendicité
+  - [Article 290](art-290.md)
+  - [Article 291](art-291.md)
+  - [Article 292](art-292.md)
+- Chapitre XI : Des bris de scellés, de l’enlèvement des pièces et des infractions commises en matière de dépôts publics
+  - [Article 293](art-293.md)
+  - [Article 294](art-294.md)
+  - [Article 295](art-295.md)
+  - [Article 296](art-296.md)
+- Chapitre XII : Des infractions commises en matière de santé publique
+  - [Article 297](art-297.md)
+  - [Article 298](art-298.md)
+  - [Article 299](art-299.md)
+  - [Article 300](art-300.md)
+  - [Article 301](art-301.md)
+  - [Article 302](art-302.md)
+  - [Article 303](art-303.md)
+  - [Article 304](art-304.md)
+  - [Article 305](art-305.md)
+  - [Article 306](art-306.md)
+- Chapitre XIII : De l’ivresse publique
+  - [Article 307](art-307.md)
+  - [Article 308](art-308.md)
+  - [Article 309](art-309.md)
+  - [Article 310](art-310.md)
+- Chapitre XIV : De la sorcellerie, du charlatanisme et des actes d’anthropophagie
+  - [Article 311](art-311.md)
+  - [Article 312](art-312.md)
+- Chapitre XV : Des outrages aux bonnes mœurs
+  - [Article 313](art-313.md)
+  - [Article 314](art-314.md)
+- Chapitre XVI : De la non-exécution de certaines décisions administratives ou judiciaires
+  - [Article 315](art-315.md)
+  - [Article 316](art-316.md)
+- Chapitre XVII : Des autres délits contre la chose publique
+  - [Article 317](art-317.md)
+  - [Article 318](art-318.md)
+  - [Article 319](art-319.md)
+  - [Article 320](art-320.md)
+  - [Article 321](art-321.md)
+- Chapitre XVIII : Des atteintes à l’exercice des droits civiques
+  - [Article 322](art-322.md)
+  - [Article 323](art-323.md)
+  - [Article 324](art-324.md)
+  - [Article 325](art-325.md)
+  - [Article 326](art-326.md)
+  - [Article 327](art-327.md)
+  - [Article 328](art-328.md)
+- LIVRE TROISIEME : DES ATTEINTES AUX PERSONNES
+- TITRE I : DU CRIME DE GENOCIDE
+  - [Article 329](art-329.md)
+- TITRE II : DES AUTRES CRIMES CONTRE L’HUMANITE
+  - [Article 330](art-330.md)
+- TITRE III : DES CRIMES DE GUERRE
+  - [Article 331](art-331.md)
+  - [Article 332](art-332.md)
+  - [Article 333](art-333.md)
+- TITRE IV : DES SANCTIONS COMMUNES AUX CRIMES DE GENOCIDE, AUX CRIMES CONTRE L’HUMANITE ET AUX CRIMES DE GUERRE
+  - [Article 334](art-334.md)
+  - [Article 335](art-335.md)
+  - [Article 336](art-336.md)
+  - [Article 337](art-337.md)
+  - [Article 338](art-338.md)
+  - [Article 339](art-339.md)
+  - [Article 340](art-340.md)
+  - [Article 341](art-341.md)
+- TITRE V : DE LA TRAITE DES ETRES HUMAINS
+  - [Article 342](art-342.md)
+  - [Article 343](art-343.md)
+  - [Article 344](art-344.md)
+  - [Article 345](art-345.md)
+  - [Article 346](art-346.md)
+  - [Article 347](art-347.md)
+  - [Article 348](art-348.md)
+  - [Article 349](art-349.md)
+- TITRE VI : DES HOMICIDES VOLONTAIRES
+  - [Article 350](art-350.md)
+  - [Article 351](art-351.md)
+  - [Article 352](art-352.md)
+  - [Article 353](art-353.md)
+  - [Article 354](art-354.md)
+  - [Article 355](art-355.md)
+  - [Article 356](art-356.md)
+  - [Article 357](art-357.md)
+  - [Article 358](art-358.md)
+- TITRE VII : DES ACTES DE TORTURE ET DES ACTES DE BARBARIE
+  - [Article 359](art-359.md)
+  - [Article 360](art-360.md)
+  - [Article 361](art-361.md)
+- TITRE VIII : DES COUPS ET BLESSURES VOLONTAIRES, DES VIOLENCES ET DES VOIES DE FAIT
+  - [Article 362](art-362.md)
+  - [Article 363](art-363.md)
+  - [Article 364](art-364.md)
+  - [Article 365](art-365.md)
+  - [Article 366](art-366.md)
+  - [Article 367](art-367.md)
+  - [Article 368](art-368.md)
+  - [Article 369](art-369.md)
+  - [Article 370](art-370.md)
+  - [Article 371](art-371.md)
+- TITRE IX : DES MENACES
+  - [Article 372](art-372.md)
+  - [Article 373](art-373.md)
+  - [Article 374](art-374.md)
+  - [Article 375](art-375.md)
+- TITRE X : DE L’AVORTEMENT
+  - [Article 376](art-376.md)
+  - [Article 377](art-377.md)
+  - [Article 378](art-378.md)
+- TITRE XI : DES HOMICIDES ET BLESSURES INVOLONTAIRES ET DE L’OMISSION DE PORTER SECOURS
+  - [Article 379](art-379.md)
+  - [Article 380](art-380.md)
+  - [Article 381](art-381.md)
+  - [Article 382](art-382.md)
+- TITRE XII : DE LA MISE EN DANGER D’AUTRUI
+- Chapitre Ier : Des risques causés à autrui
+  - [Article 383](art-383.md)
+  - [Article 384](art-384.md)
+- Chapitre II : Du délaissement d'une personne hors d'état de se protéger
+  - [Article 385](art-385.md)
+- Chapitre III : De l'expérimentation sur la personne humaine
+  - [Article 386](art-386.md)
+  - [Article 387](art-387.md)
+- Chapitre IV : De la provocation au suicide
+  - [Article 388](art-388.md)
+  - [Article 389](art-389.md)
+  - [Article 390](art-390.md)
+  - [Article 391](art-391.md)
+- Chapitre V : De l'abus frauduleux de l'état d'ignorance ou de faiblesse
+  - [Article 392](art-392.md)
+  - [Article 393](art-393.md)
+  - [Article 394](art-394.md)
+- TITRE XIII : DES ARRESTATIONS ET SEQUESTRATIONS ARBITRAIRES ET DE LA PIRATERIE
+  - [Article 395](art-395.md)
+  - [Article 396](art-396.md)
+  - [Article 397](art-397.md)
+  - [Article 398](art-398.md)
+  - [Article 399](art-399.md)
+- TITRE XIV : DES AGRESSIONS SEXUELLES ET DES ATTEINTES AUX MŒURS.
+  - [Article 400](art-400.md)
+  - [Article 401](art-401.md)
+  - [Article 402](art-402.md)
+  - [Article 403](art-403.md)
+  - [Article 404](art-404.md)
+  - [Article 405](art-405.md)
+  - [Article 406](art-406.md)
+  - [Article 407](art-407.md)
+  - [Article 408](art-408.md)
+  - [Article 409](art-409.md)
+- TITRE XV : DES INFRACTIONS RELATIVES AU MARIAGE ET A LA FAMILLE
+  - [Article 410](art-410.md)
+  - [Article 411](art-411.md)
+  - [Article 412](art-412.md)
+  - [Article 413](art-413.md)
+  - [Article 414](art-414.md)
+  - [Article 415](art-415.md)
+  - [Article 416](art-416.md)
+  - [Article 417](art-417.md)
+  - [Article 418](art-418.md)
+- TITRE XVI : DES CRIMES ET DELITS ENVERS L’ENFANT
+  - [Article 419](art-419.md)
+  - [Article 420](art-420.md)
+  - [Article 421](art-421.md)
+  - [Article 422](art-422.md)
+  - [Article 423](art-423.md)
+  - [Article 424](art-424.md)
+  - [Article 425](art-425.md)
+  - [Article 426](art-426.md)
+  - [Article 427](art-427.md)
+  - [Article 428](art-428.md)
+  - [Article 429](art-429.md)
+  - [Article 430](art-430.md)
+  - [Article 431](art-431.md)
+  - [Article 432](art-432.md)
+  - [Article 433](art-433.md)
+  - [Article 434](art-434.md)
+  - [Article 435](art-435.md)
+  - [Article 436](art-436.md)
+- TITRE XVII : DE L'INTRUSION DANS UN ETABLISSEMENT D'ENSEIGNEMENT SCOLAIRE
+  - [Article 437](art-437.md)
+  - [Article 438](art-438.md)
+- TITRE XVIII : DE L'INTRODUCTION D'ARMES DANS UN ETABLISSEMENT SCOLAIRE
+  - [Article 439](art-439.md)
+- TITRE XIX : DE LA DENONCIATION CALOMNIEUSE
+  - [Article 440](art-440.md)
+- TITRE XX : DES ATTEINTES A L’HONNEUR ET A LA CONSIDERATION DES PARTICULIERS
+  - [Article 441](art-441.md)
+  - [Article 442](art-442.md)
+  - [Article 443](art-443.md)
+  - [Article 444](art-444.md)
+  - [Article 445](art-445.md)
+  - [Article 446](art-446.md)
+- TITRE XXI : DES ATTEINTES A LA PERSONNALITE
+- Chapitre Ier : Des atteintes à la vie privée
+  - [Article 447](art-447.md)
+  - [Article 448](art-448.md)
+  - [Article 449](art-449.md)
+  - [Article 450](art-450.md)
+  - [Article 451](art-451.md)
+  - [Article 452](art-452.md)
+  - [Article 453](art-453.md)
+  - [Article 454](art-454.md)
+  - [Article 455](art-455.md)
+- Chapitre II : Des atteintes à la représentation de la personne
+  - [Article 456](art-456.md)
+- TITRE XXII : DES VIOLATIONS DU SECRET PROFESSIONNEL
+  - [Article 457](art-457.md)
+  - [Article 458](art-458.md)
+- TITRE XXIII : DES VIOLATIONS ET DES PROFANATIONS DE SEPULTURE
+  - [Article 459](art-459.md)
+- LIVRE QUATRIEME : DE LA PROTECTION DES BIENS
+- TITRE I : DES APPROPRIATIONS FRAUDULEUSES
+- Chapitre Ier : Du vol
+- Section 1 : Des vols simples
+  - [Article 460](art-460.md)
+  - [Article 461](art-461.md)
+  - [Article 462](art-462.md)
+- Section 2 : Des vols aggravés
+  - [Article 463](art-463.md)
+  - [Article 464](art-464.md)
+  - [Article 465](art-465.md)
+  - [Article 466](art-466.md)
+  - [Article 467](art-467.md)
+  - [Article 468](art-468.md)
+- Chapitre II : De l’escroquerie
+  - [Article 469](art-469.md)
+- Chapitre III : Des infractions commises en matière de chèques
+  - [Article 470](art-470.md)
+  - [Article 471](art-471.md)
+  - [Article 472](art-472.md)
+- Chapitre IV : Des abus de confiance et détournements
+  - [Article 473](art-473.md)
+- Chapitre V : Du chantage et des extorsions
+  - [Article 474](art-474.md)
+  - [Article 475](art-475.md)
+- Chapitre VI : De l’abus de blanc-seing
+  - [Article 476](art-476.md)
+- Chapitre VII : Du recel
+  - [Article 477](art-477.md)
+- TITRE II : DES ENTRAVES A LA LIBERTE DU TRAVAIL
+  - [Article 478](art-478.md)
+- TITRE III : DES DESTRUCTIONS ET DES DEGRADATIONS
+  - [Article 479](art-479.md)
+  - [Article 480](art-480.md)
+  - [Article 481](art-481.md)
+  - [Article 482](art-482.md)
+  - [Article 483](art-483.md)
+  - [Article 484](art-484.md)
+  - [Article 485](art-485.md)
+  - [Article 486](art-486.md)
+  - [Article 487](art-487.md)
+  - [Article 488](art-488.md)
+  - [Article 489](art-489.md)
+  - [Article 490](art-490.md)
+  - [Article 491](art-491.md)
+- TITRE IV : DES ATTEINTES AUX SYSTEMES DE TRAITEMENT AUTOMATISE DE DONNEES
+  - [Article 492](art-492.md)
+  - [Article 493](art-493.md)
+  - [Article 494](art-494.md)
+  - [Article 495](art-495.md)
+  - [Article 496](art-496.md)
+  - [Article 497](art-497.md)
+  - [Article 498](art-498.md)
+  - [Article 499](art-499.md)
+  - [Article 500](art-500.md)
+- LIVRE CINQUIEME : DE LA BONNE GOUVERNANCE
+- TITRE I : DES ATTEINTES A LA BONNE GOUVERNANCE PUBLIQUE
+- Chapitre Ier : De la concussion
+  - [Article 501](art-501.md)
+- Chapitre II : De la corruption passive et du trafic d’influence commis par des personnes exerçant une fonction publique
+  - [Article 502](art-502.md)
+- Chapitre III : De la prise illégale d’intérêts
+  - [Article 503](art-503.md)
+  - [Article 504](art-504.md)
+- Chapitre IV : Des atteintes à la liberté d’accès et à l’égalité des candidats dans les marchés publics et les délégations de service public
+  - [Article 505](art-505.md)
+- Chapitre V : De la soustraction ou du détournement de biens par personne exerçant une fonction publique
+  - [Article 506](art-506.md)
+  - [Article 507](art-507.md)
+- Chapitre VI : De la corruption active et du trafic d’influence commis par les particuliers
+  - [Article 508](art-508.md)
+  - [Article 509](art-509.md)
+- Chapitre VII : De la corruption d’agents publics étrangers
+  - [Article 510](art-510.md)
+  - [Article 511](art-511.md)
+  - [Article 512](art-512.md)
+- Chapitre VIII : De l’inexécution des marchés publics
+  - [Article 513](art-513.md)
+- TITRE II : DES ATTEINTES A LA BONNE GOUVERNANCE ECONOMIQUE
+- Chapitre Ier : De l’inobservation des formalités constitutives d’une société
+  - [Article 514](art-514.md)
+- Chapitre II : Des atteintes au droit des sûretés
+  - [Article 515](art-515.md)
+  - [Article 516](art-516.md)
+- Chapitre III : Des atteintes au droit des sociétés commerciales et des groupements d’intérêt économique
+- Section 1 : Des infractions à la constitution des sociétés
+  - [Article 517](art-517.md)
+  - [Article 518](art-518.md)
+  - [Article 519](art-519.md)
+- Section 2 : Des infractions à la gérance, à l’administration et à la direction des sociétés
+  - [Article 520](art-520.md)
+  - [Article 521](art-521.md)
+  - [Article 522](art-522.md)
+- Section 3 : Des infractions aux assemblées générales
+  - [Article 523](art-523.md)
+- Section 4 : Des infractions aux modifications du capital des sociétés anonymes
+- Sous-section 1 : De l’augmentation de capital
+  - [Article 524](art-524.md)
+  - [Article 525](art-525.md)
+  - [Article 526](art-526.md)
+- Sous-section 2 : De la réduction de capital
+  - [Article 527](art-527.md)
+- Section 5 : Des infractions au contrôle des sociétés
+  - [Article 528](art-528.md)
+  - [Article 529](art-529.md)
+  - [Article 530](art-530.md)
+  - [Article 531](art-531.md)
+- Section 6 : Des infractions à la dissolution des sociétés
+  - [Article 532](art-532.md)
+- Section 7 : Des infractions à la liquidation des sociétés
+  - [Article 533](art-533.md)
+  - [Article 534](art-534.md)
+  - [Article 535](art-535.md)
+- Section 8 : Des infractions en cas d’appel public à l’épargne
+  - [Article 536](art-536.md)
+- Chapitre IV : Des atteintes au droit des procédures collectives d’apurement du passif
+- Section 1 : Des banqueroutes et infractions assimilées
+  - [Article 537](art-537.md)
+- Sous-section 1 : Des banqueroutes
+  - [Article 538](art-538.md)
+  - [Article 539](art-539.md)
+- Sous-section 2 : Des infractions assimilées aux banqueroutes
+  - [Article 540](art-540.md)
+  - [Article 541](art-541.md)
+  - [Article 542](art-542.md)
+  - [Article 543](art-543.md)
+- Section 2 : Des autres infractions
+  - [Article 544](art-544.md)
+  - [Article 545](art-545.md)
+  - [Article 546](art-546.md)
+  - [Article 547](art-547.md)
+  - [Article 548](art-548.md)
+  - [Article 549](art-549.md)
+  - [Article 550](art-550.md)
+  - [Article 551](art-551.md)
+- Chapitre V : Des atteintes au droit portant procédures simplifiées de recouvrement et des voies d’exécution
+  - [Article 552](art-552.md)
+  - [Article 553](art-553.md)
+  - [Article 554](art-554.md)
+  - [Article 555](art-555.md)
+  - [Article 556](art-556.md)
+  - [Article 557](art-557.md)
+- Chapitre VI : Des atteintes au droit portant organisation et harmonisation des comptabilités des entreprises
+  - [Article 558](art-558.md)
+- Chapitre VII : Des atteintes au droit des sociétés coopératives
+  - [Article 559](art-559.md)
+- Chapitre VIII : Des entraves à la liberté des enchères
+  - [Article 560](art-560.md)
+- TITRE III : DU BLANCHIMENT DES CAPITAUX
+  - [Article 561](art-561.md)
+  - [Article 562](art-562.md)
+  - [Article 563](art-563.md)
+  - [Article 564](art-564.md)
+  - [Article 565](art-565.md)
+  - [Article 566](art-566.md)
+  - [Article 567](art-567.md)
+  - [Article 568](art-568.md)
+  - [Article 569](art-569.md)
+  - [Article 570](art-570.md)
+- TITRE IV : DE LA SPECULATION ILLICITE
+  - [Article 571](art-571.md)
+- TITRE V : DES FRAUDES COMMERCIALES ET DES FALSIFICATIONS
+  - [Article 572](art-572.md)
+  - [Article 573](art-573.md)
+  - [Article 574](art-574.md)
+  - [Article 575](art-575.md)
+  - [Article 576](art-576.md)
+- TITRE VI : DES INFRACTIONS AU CONTRAT DE PRET
+  - [Article 577](art-577.md)
+  - [Article 578](art-578.md)
+- LIVRE SIXIEME : DE LA REPRESSION DE CERTAINS TRAFICS
+- TITRE I : DU TRAFIC D’IVOIRE
+  - [Article 579](art-579.md)
+  - [Article 580](art-580.md)
+  - [Article 581](art-581.md)
+  - [Article 582](art-582.md)
+  - [Article 583](art-583.md)
+  - [Article 584](art-584.md)
+  - [Article 585](art-585.md)
+  - [Article 586](art-586.md)
+  - [Article 587](art-587.md)
+- TITRE II : DU TRAFIC DES PRODUITS PHARMACEUTIQUES
+  - [Article 588](art-588.md)
+  - [Article 589](art-589.md)
+  - [Article 590](art-590.md)
+  - [Article 591](art-591.md)
+  - [Article 592](art-592.md)
+  - [Article 593](art-593.md)
+  - [Article 594](art-594.md)
+  - [Article 595](art-595.md)
+  - [Article 596](art-596.md)
+- TITRE III : DU TRAFIC DE STUPEFIANTS
+  - [Article 597](art-597.md)
+  - [Article 598](art-598.md)
+  - [Article 599](art-599.md)
+  - [Article 600](art-600.md)
+  - [Article 601](art-601.md)
+  - [Article 602](art-602.md)
+  - [Article 603](art-603.md)
+- TITRE IV : DU TRAFIC DE MATIERES PREMIERES ET AUTRES SUBSTANCES MINERALES
+  - [Article 604](art-604.md)
+  - [Article 605](art-605.md)
+  - [Article 606](art-606.md)
+  - [Article 607](art-607.md)
+  - [Article 608](art-608.md)
+  - [Article 609](art-609.md)
+  - [Article 610](art-610.md)
+  - [Article 611](art-611.md)
+  - [Article 612](art-612.md)
+- TITRE V : DU TRAFIC D’ESPECES VEGETALES
+  - [Article 613](art-613.md)
+  - [Article 614](art-614.md)
+  - [Article 615](art-615.md)
+  - [Article 616](art-616.md)
+  - [Article 617](art-617.md)
+  - [Article 618](art-618.md)
+  - [Article 619](art-619.md)
+  - [Article 620](art-620.md)
+- LIVRE SEPTIEME : DE LA PROTECTION DE L’ENVIRONNEMENT
+- TITRE I : DES INFRACTIONS RELATIVES AU DOMAINE FORESTIER
+  - [Article 621](art-621.md)
+- TITRE II : DES INFRACTIONS RELATIVES AUX AIRES PROTEGEES ET PARCS NATIONAUX
+  - [Article 622](art-622.md)
+- TITRE III : DES INFRACTIONS RELATIVES A LA PROTECTION DE LA FAUNE
+  - [Article 623](art-623.md)
+  - [Article 624](art-624.md)
+  - [Article 625](art-625.md)
+  - [Article 626](art-626.md)
+  - [Article 627](art-627.md)
+  - [Article 628](art-628.md)
+  - [Article 629](art-629.md)
+  - [Article 630](art-630.md)
+  - [Article 631](art-631.md)
+  - [Article 632](art-632.md)
+- TITRE IV : DE L’EXPLOITATION ILLICITE DES RESSOURCES HALIEUTIQUES
+  - [Article 633](art-633.md)
+  - [Article 634](art-634.md)
+  - [Article 635](art-635.md)
+  - [Article 636](art-636.md)
+  - [Article 637](art-637.md)
+  - [Article 638](art-638.md)
+  - [Article 639](art-639.md)
+- TITRE V : DES POLLUTIONS
+  - [Article 640](art-640.md)
+  - [Article 641](art-641.md)
+  - [Article 642](art-642.md)
+  - [Article 643](art-643.md)
+- TITRE VI : DES NUISANCES SONORES
+  - [Article 644](art-644.md)
+  - [Article 645](art-645.md)
+  - [Article 647](art-647.md)
