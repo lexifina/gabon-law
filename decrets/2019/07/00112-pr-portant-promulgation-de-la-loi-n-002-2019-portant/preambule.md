@@ -1,0 +1,7 @@
+# Préambule et visas
+
+E PRESIDENT DE LA REPUBLIQUE, CHEF DE L'ETAT ;
+
+Vu la Constitution, notamment en son article 17, alinéa 1er ;
+
+DECRETE :
