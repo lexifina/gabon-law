@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/5488-journal-officiel-n29-/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00118/PR/MTEFP du 16/07/2019 Portant création, attributions et organisation de l'Inspection Spéciale du Travail chargée du Secteur Minier](../../../decrets/2019/07/00118-pr-mtefp-portant-creation-attributions-et-organisation-de/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0078/PR du 10/06/2019 Portant promulgation de la loi n°041/2018 portant modification de l'article 203 de la première partie du Code Civil](../../../decrets/2019/06/0078-pr-portant-promulgation-de-la-loi-n-041-2018-portant/index.md)
