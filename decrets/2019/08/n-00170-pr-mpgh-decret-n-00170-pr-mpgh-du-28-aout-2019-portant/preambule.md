@@ -1,0 +1,19 @@
+# Préambule et visas
+
+LE PRESIDENT DE LA REPUBLIQUE,
+
+CHEF DE L’ETAT ;
+
+Vu la Constitution ;
+
+Vu la loi n°002/2019 du 16 juillet 2019 portant réglementation du secteur des hydrocarbures en République Gabonaise ;
+
+Vu le décret n°0884/PR/MPERH du 04 novembre 2013 portant organisation du circuit administratif de signature des contrats et conventions dans le secteur des hydrocarbures et des actes administratifs ;
+
+Vu le décret n°0458/PR/MPERH du 19 avril 2013 portant attributions et organisation du Ministère du Pétrole, de l'Energie et des Ressources Hydrauliques ;
+
+Vu le décret n°001/PR du 12 janvier 2019 portant nomination du Premier Ministre, Chef du Gouvernement ;
+
+Vu le décret n°0059/PR/PM du 11 juin 2019 portant réaménagement du Gouvernement de la République ;
+
+D E C R E T E :
