@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/21337-journal-officiel-n33-ter/
 
 - MINISTERE DES AMENAGEMENTS FONCIERS, DE L'URBANISME, DE L'HABITAT ET DU LOGEMENT — [Décret N° 00146/PR/MAFUHL du 14/08/2019 portant réaffectation à la République Gabonaise des terrains urbains sis à Libreville, parcelles n°s 251 et 254 section N, objet des titres fonciers n°s 6940 et 6941](../../../decrets/2019/08/00146-pr-mafuhl-portant-reaffectation-a-la-republique-gabonaise/index.md)
+- MINISTERE DE LA JUSTICE ET DES DROITS HUMAINS, GARDE DES SCEAUX — [Décret N° 00129/PR/MJDHGS du 17/07/2019 portant attribution de la nationalité gabonaise par voie de naturalisation](../../../decrets/2019/07/00129-pr-mjdhgs-portant-attribution-de-la-nationalite-gabonaise/index.md)
