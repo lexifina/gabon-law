@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/5033-journal-officiel-n-44-du-24-au-30-
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00249/PR/PM du 07/11/2019 portant réaménagement du Gouvernement de la République](../../../decrets/2019/11/00249-pr-pm-portant-reamenagement-du-gouvernement-de-la/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00283/PR du 22/10/2019 portant promulgation de la loi n°016/2018 portant ratification de l'ordonnance n°00000019/PR/2018 du 23 février 2018 portant fixation et répartition des sièges de sénateurs](../../../decrets/2019/10/00283-pr-portant-promulgation-de-la-loi-n-016-2018-portant/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00235/PR du 22/10/2019 portant promulgation de la loi n°026/2018 portant règlementation des Communications Electroniques en République Gabonaise](../../../decrets/2019/10/00235-pr-portant-promulgation-de-la-loi-n-026-2018-portant/index.md)
