@@ -1,0 +1,180 @@
+# Loi N° 026/2018 du 17/10/2019 portant réglementation des communications électroniques en République Gabonaise
+
+- Nature: Loi
+- Numéro: 026/2018
+- Date du texte: 2019-10-17
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°44 du 2019-11-30
+- Source: https://www.journal-officiel.ga/5055-026-2018-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des dispositions générales
+- Chapitre Ier : De l'objet et du champ d'application
+  - [Article 2](art-002.md)
+- Chapitre II : Des définitions
+  - [Article 3](art-003.md)
+- Chapitre III : Des principes et des objectifs généraux
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Titre II : Du cadre institutionnel
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Titre III : Du régime juridique des communications électroniques
+- Chapitre Ier : Des réseaux et services de communications électroniques
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Section 1 : Du régime de licence
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Section 2 : De l'autorisation
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Section 3 : De la déclaration
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Section 4 : Des réseaux et services libres
+  - [Article 25](art-025.md)
+- Chapitre II : De l'interconnexion et l'accès au réseau
+- Section 1 : De l'interconnexion
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+- Section 2 : Du partage des infrastructures
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+- Section 3 : De l'itinérance nationale
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- Section 4 : Des équipements de régulation et des opérateurs exerçant une influence significative sur un marché pertinent
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+- Section 5 : De l'accès aux infrastructures alternatives
+  - [Article 50](art-050.md)
+- Chapitre III : Des fréquences radioélectriques
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+- Chapitre IV : De l'identification des abonnés et des terminaux, de la numérotation, de la portabilité, de l'adressage et du nom de domaine
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+- Chapitre V : Du service public des communications électroniques
+  - [Article 64](art-064.md)
+- Section 1 : Du service universel
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+- Section 2 : Des missions d'intérêt général
+  - [Article 71](art-071.md)
+- Section 3 : Du financement du service universel des communications électroniques
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+- Chapitre VI : De l'annuaire
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+- Chapitre VII : Des équipements terminaux
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+- Titre IV : Du droit de passage et des servitudes
+- Chapitre Ier : De l'occupation du domaine public et des servitudes
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+- Chapitre II : Des servitudes de protection des centres radioélectriques d'émission et de réception contre les obstacles
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+- Titre V : Des droits des utilisateurs de réseaux et services de communications électroniques
+- Chapitre Ier : Des droits à l'information des utilisateurs et des clients
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+- Chapitre II : Du respect de la vie privée
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+- Chapitre III : De la qualité et de la permanence des services de communications électroniques
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+- Titre VI : Du règlement des différends et des sanctions
+- Chapitre Ier : Du règlement des différends
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+- Chapitre II : Des sanctions
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+- Chapitre III : Des dispositions répressives
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+- Titre VII : Des dispositions diverses, transitoires et finales
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
