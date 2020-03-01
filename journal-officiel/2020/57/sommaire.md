@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/4696-journal-officiel-n57/
 
 - PRIMATURE — [Arrêté N° 000008/PM du 25/02/2020 instituant le Comité de Pilotage du plan de veille et de riposte contre l'épidémie à coronavirus au Gabon](../../../arretes/2020/02/000008-pm-instituant-le-comite-de-pilotage-du-plan-de/index.md)
+- PRIMATURE — [Arrêté N° 000039/PM du 21/02/2020 portant désignation des représentants de l'Etat Gabonais au sein du Comité Technique Conjoint Gabon-Egypte](../../../arretes/2020/02/000039-pm-portant-designation-des-representants-de-l-etat/index.md)
