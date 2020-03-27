@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/4910-journal-officiel-n60-bis-du-27-mars-2020/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 00001/PR/2020 du 31/01/2020 portant suppression du Commissariat Général à la Refondation](../../../ordonnances/2020/00001-pr-2020-portant-suppression-du-commissariat-general-a-la/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 00002/PR/2020 du 31/01/2020 modifiant et complétant certaines dispositions de la loi n°001/2011 du 25 septembre 2011 relative à la protection des données à caractère personnel](../../../ordonnances/2020/00002-pr-2020-modifiant-et-completant-certaines-dispositions-de/index.md)
