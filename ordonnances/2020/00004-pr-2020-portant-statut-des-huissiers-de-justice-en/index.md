@@ -1,0 +1,155 @@
+# Ordonnance N° 00004/PR/2020 du 31/01/2020 portant Statut des Huissiers de Justice en République Gabonaise
+
+- Nature: Ordonnance
+- Numéro: 00004/PR/2020
+- Date du texte: 2020-01-31
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°60 BIS du 2020-03-27
+- Source: https://www.journal-officiel.ga/4813-00004-pr-2020-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- Chapitre Ier : Des dispositions générales
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Chapitre II : Du statut et des attributions
+- Section 1 : Du statut
+  - [Article 13](art-013.md)
+- Section 2 : Des attributions
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Chapitre III : De l'accès à la profession d'Huissier de Justice
+- Section 1 : Des conditions générales d'aptitude
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Section 2 : De la formation
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Section 3 : De la nomination et de la prestation de serment
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Chapitre IV : Des modalités d'exercice de la profession d'Huissier de Justice
+  - [Article 25](art-025.md)
+- Chapitre V : Des incompatibilités, droits, obligations et comptabilité des Huissiers de justice
+- Section 1 : Des incompatibilités
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+- Section 2 : Des droits des Huissiers de Justice
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+- Section 3 : Des obligations et de la comptabilité des Huissiers de Justice
+- Sous-section 1 : Des obligations
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Sous-section 2 : De la comptabilité
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+- Chapitre VI : De la protection et des garanties de l'Huissier de Justice
+- Section 1 : De la protection de l'Huissier de Justice
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+- Section 2 : Des garanties de l'huissier de justice
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+- Chapitre VII : De l'organisation de la Chambre Nationale des Huissiers de Justice du Gabon
+  - [Article 52](art-052.md)
+- Section 1 : De l'Assemblée générale
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+- Section 2 : Du Bureau national de la Chambre Nationale des Huissiers de Justice
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+- Section 3 : Du Président de la Chambre Nationale des Huissiers de Justice
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+- Chapitre VIII : Des Clercs d'Huissier de Justice
+- Section 1 : Des dispositions générales
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+- Section 2 : Des dispositions particulières
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+- Chapitre IX : Du régime disciplinaire de l'Huissier de Justice
+- Section 1 : De l'organe disciplinaire
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+- Section 2 : De la procédure disciplinaire
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+- Section 3 : Des sanctions disciplinaires
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+- Section 4 : Des voies de recours
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+- Chapitre X : De la cessation des fonctions et de l'honorariat
+- Section 1 : De la cessation des fonctions
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+- Section 2 : De l'honorariat
+  - [Article 107](art-107.md)
+- Chapitre XI : Des dispositions transitoires et finales
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
