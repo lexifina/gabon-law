@@ -9,3 +9,4 @@ Source : https://www.journal-officiel.ga/8072-journal-officiel-n63-du-16-au-23-a
 - MINISTERE DE LA SANTE — [Décret N° 00108/PR/MS du 10/04/2020 instituant un dépistage de masse du COVID-19 en République Gabonaise](../../../decrets/2020/04/00108-pr-ms-instituant-un-depistage-de-masse-du-covid-19-en/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00100/PR/PM du 10/04/2020 portant déclaration de l’état d’urgence en République Gabonaise](../../../decrets/2020/04/00100-pr-pm-portant-declaration-de-l-etat-d-urgence-en/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00111/PR du 10/04/2020 portant déclaration de nécessité publique……](../../../decrets/2020/04/00111-pr-portant-declaration-de-necessite-publique/index.md)
+- MINISTERE DE L’ECONOMIE ET DES FINANCES — [Décret N° 00101/PR/MEF du 10/04/2020 portant création et organisation du Fonds de Solidarité COVID-19…](../../../decrets/2020/04/00101-pr-mef-portant-creation-et-organisation-du-fonds-de/index.md)
