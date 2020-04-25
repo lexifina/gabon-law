@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/5995-journal-officiel-n64-/
 
 - PARLEMENT — [Loi N° 001/2020 du 25/04/2020 Modifiant et complétant certaines dispositions de la loi n°11/90 du 16 novembre 1990 relative a l'état d'urgence](../../../lois/2020/001-2020-modifiant-et-completant-certaines-dispositions-de/index.md)
+- PARLEMENT — [Loi N° 002/2020 du 25/04/2020 Portant prorogation de la durée de l'état d'urgence](../../../lois/2020/002-2020-portant-prorogation-de-la-duree-de-l-etat-d/index.md)
