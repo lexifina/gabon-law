@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/4652-journal-officiel-n65-/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00124/PR du 21/04/2020 Portant promulgation de la lai n°028/2018 portant modification de certaines dispositions de la loi n°13/2016 du 05 septembre 2016 relative à la simplification de la création des sociétés à responsabilité limitée en République Gabonaise](../../../decrets/2020/04/00124-pr-portant-promulgation-de-la-lai-n-028-2018-portant/index.md)
+- MINISTERE DU PETROLE, DU GAZ, DES HYDROCARBURES ET DES MINES — [Décret N° 00114/PR/MPGHM du 21/04/2020 Portant approbation du Contrat d'Exploration et de Partage de Production dénommé « ONEMBE n°G4-261 »](../../../decrets/2020/04/00114-pr-mpghm-portant-approbation-du-contrat-d-exploration-et/index.md)
