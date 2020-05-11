@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/5422-journal-officiel-n66-bis-du-11-mai
 
 - PARLEMENT — [Loi N° 003/2020 du 11/05/2020 fixant les mesures de prévention, de lutte et de riposte contre les catastrophes sanitaires](../../../lois/2020/003-2020-fixant-les-mesures-de-prevention-de-lutte-et-de/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00130/PR/PM du 11/05/2020 mettant fin à l’état d’urgence en République Gabonaise](../../../decrets/2020/05/00130-pr-pm-mettant-fin-a-l-etat-d-urgence-en-republique/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00131/PR du 11/05/2020 portant promulgation de la loi n°003/2020 fixant les mesures de prévention, de lutte et de riposte contre les catastrophes sanitaires](../../../decrets/2020/05/00131-pr-portant-promulgation-de-la-loi-n-003-2020-fixant/index.md)
