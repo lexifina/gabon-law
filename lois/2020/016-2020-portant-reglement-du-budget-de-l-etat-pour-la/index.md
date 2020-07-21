@@ -1,0 +1,263 @@
+# Loi N° 016/2020 du 17/07/2020 portant règlement du budget de l’Etat pour la gestion de l’année 2018
+
+- Nature: Loi
+- Numéro: 016/2020
+- Date du texte: 2020-07-17
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°75 QUATER SPéCIAL du 2020-07-21
+- Source: https://www.journal-officiel.ga/7497-016-2020-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PREMIERE PARTIE : DES RESULTATS DE LA COMPTABILITE BUDGETAIRE ET DE LA COMPTABILITE GENERALE
+  - [Article 2](art-002.md)
+- CHAPITRE PREMIER : DU DETAIL DES OPERATIONS BUDGETAIRES
+  - [Article 3](art-003.md)
+- TITRE 1 : RECETTES FISCALES
+- TITRE 1 : RECETTES FISCALES
+- TITRE 2 : DONS, LEGS ET FONDS DE CONCOURS
+- TITRE 3 : COTISATIONS SOCIALES
+- TITRE 4 : AUTRES RECETTES
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 6](art-006.md)
+- Titre 3. Cotisations sociales
+- Titre 2. Dépenses de personnel
+- Titre 4. Dépenses de transfert
+- Titre 3. Cotisations sociales
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d'investissement
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d'investissement
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d'investissement
+- Titre 1. Recettes fiscales
+- Titre 5. Dépenses d'investissement
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- CHAPITRE 2 : DU DETAIL DES OPERATIONS DE TRESORERIE ET DE FINANCEMENT
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- CHAPITRE 3 : DE LA PRESENTATION DU BILAN ET DE L’AFFECTATION DU RESULTAT
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- DEUXIEME PARTIE : DE LA MODIFICATION DES CREDITS
+- CHAPITRE PREMIER : DE LA RATIFICATION DES MOUVEMENTS DE CREDITS
+  - [Article 16](art-016.md)
+- TITRE 1
+- TITRE 2
+- TITRE 3
+- TITRE 4
+- TITRE 5
+- TITRE 6
+  - [Article 17](art-017.md)
+- TITRE 1
+- TITRE 2
+- TITRE 3
+  - [Article 18](art-018.md)
+- TITRE 2
+- TITRE 3
+- TITRE 4
+- TITRE 5
+- TITRE 6
+- CHAPITRE II : DE L’ANNULATION ET DE L’OUVERTURE DES CREDITS
+  - [Article 19](art-019.md)
+- Titre 1. Charges financières de la dette
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 20](art-020.md)
+- Titre 2. Dépenses de personnel
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 5 : Dépenses d'investissement
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+- Titre 3 : Dépenses de biens et services
+- Titre 5 : Dépenses d'investissement
+  - [Article 23](art-023.md)
