@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/8344-journal-officiel-n82/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 0009/PR/2020 du 14/08/2020 portant création, attributions et organisation de l’Ordre National des Sages-Femmes du Gabon](../../../ordonnances/2020/0009-pr-2020-portant-creation-attributions-et-organisation-de/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° n°0011/PR/2020 du 14/08/2020 portant création et organisation de l’Autorité Nationale de Vérification et d’Audit](../../../ordonnances/2020/n-0011-pr-2020-portant-creation-et-organisation-de-l-autorite/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° n°0012/PR/2020 du 14/08/2020 portant réglementation des jeux de divertissement, d’argent et de hasard en République Gabonaise](../../../ordonnances/2020/n-0012-pr-2020-portant-reglementation-des-jeux-de-divertissement/index.md)
