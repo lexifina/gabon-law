@@ -1,0 +1,14 @@
+# Décret N° n°00479/PR du 01/07/2008 portant attribution de la nationalité gabonaise par voie de naturalisation
+
+- Nature: Décret
+- Numéro: n°00479/PR
+- Date du texte: 2008-07-01
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°82 BIS du 2020-09-09
+- Source: https://www.journal-officiel.ga/8353-n00479-pr/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
