@@ -7,3 +7,4 @@ Source : https://www.journal-officiel.ga/19993-journal-officiel-n82-ter/
 - PARLEMENT — [Loi N° n°007/2020 du 14/08/2020 portant suppression de l'Agence Nationale de Promotion Artistique et Culturelle](../../../lois/2020/n-007-2020-portant-suppression-de-l-agence-nationale-de/index.md)
 - PARLEMENT — [Loi N° n°008/2020 du 14/08/2020 portant suppression de l'Agence Nationale de Gestion et d'Exploitation des Infrastructures Sportives de l'Etat](../../../lois/2020/n-008-2020-portant-suppression-de-l-agence-nationale-de/index.md)
 - PARLEMENT — [Loi N° n°013/2020 du 14/08/2020 portant suppression du Centre National Anti-Pollution](../../../lois/2020/n-013-2020-portant-suppression-du-centre-national-anti/index.md)
+- PARLEMENT — [Loi N° n°014/2020 du 14/08/2020 portant suppression du Fonds Forestier National](../../../lois/2020/n-014-2020-portant-suppression-du-fonds-forestier-national/index.md)
