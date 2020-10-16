@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/11443-journal-officiel-n87-bis/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 000350/PR du 16/09/2020 portant déclaration de nécessité publique l'occupation de l'Hôtel Jeanne YEBE](../../../decrets/2020/09/000350-pr-portant-declaration-de-necessite-publique-l/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 000351/PR du 16/09/2020 portant déclaration de nécessité publique l'occupation de l'Hôtel Héliconia de la Commune de Moanda](../../../decrets/2020/09/000351-pr-portant-declaration-de-necessite-publique-l/index.md)
