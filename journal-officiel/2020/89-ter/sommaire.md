@@ -1,0 +1,5 @@
+# Journal officiel n°89 TER du 2020-11-05
+
+Source : https://www.journal-officiel.ga/19683-journal-officiel-n-89-ter/
+
+- MINISTERE DES TRANSPORTS, DE L’EQUIPEMENT, DES INFRASTRUCTURES ET DE L’HABITAT — [Décret N° 00384/PR/MTEIH du 13/10/2020 portant création, attributions et organisation de la Direction Générale des Infrastructures](../../../decrets/2020/10/00384-pr-mteih-portant-creation-attributions-et-organisation-de/index.md)
