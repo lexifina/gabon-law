@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/12179-journal-officiel-n102-bis/
 
 - PRIMATURE — [Arrêté N° 00062/PM du 03/02/2021 fixant les sanctions applicables en cas de violation des mesures gouvernementales relatives à la lutte contre la propagation de la COVID-19](../../../arretes/2021/02/00062-pm-fixant-les-sanctions-applicables-en-cas-de/index.md)
+- MINISTERE DE L’EMPLOI, DE LA FONCTION PUBLIQUE, DU TRAVAIL ET DE LA FORMATION PROFESSIONNELLE — [Décret N° 0028/PR/MEFPTFP du 29/01/2021 fixant les modalités de répartition journalière de la durée hebdomadaire du travail en République Gabonaise](../../../decrets/2021/01/0028-pr-mefptfp-fixant-les-modalites-de-repartition-journaliere/index.md)
