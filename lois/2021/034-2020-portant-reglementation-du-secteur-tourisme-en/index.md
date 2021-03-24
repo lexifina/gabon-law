@@ -1,0 +1,163 @@
+# Loi N° 034/2020 du 22/03/2021 portant réglementation du secteur Tourisme en République Gabonaise
+
+- Nature: Loi
+- Numéro: 034/2020
+- Date du texte: 2021-03-22
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°108 BIS du 2021-03-24
+- Source: https://www.journal-officiel.ga/13726-034-2020-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : Des dispositions générales
+- Section 1 : De l'objet
+  - [Article 2](art-002.md)
+- Section 2 : Du champ d'application
+  - [Article 3](art-003.md)
+- Section 3 : Des définitions
+  - [Article 4](art-004.md)
+- Section 4 : Des principes, des règles et des garanties
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Chapitre II : Des acteurs de la politique nationale du tourisme
+  - [Article 16](art-016.md)
+- Section 1 : Du Ministère
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Section 2 : Du Conseil National du Tourisme
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Section 3 : De l'opérateur national
+  - [Article 24](art-024.md)
+- Section 4 : De l'organisme en charge de la gestion des parcs nationaux
+  - [Article 25](art-025.md)
+- Section 5 : Des collectivités locales
+  - [Article 26](art-026.md)
+- Section 6 : Des associations et groupements professionnels
+  - [Article 27](art-027.md)
+- Chapitre III : Des conditions d'exercice des activités touristiques
+  - [Article 28](art-028.md)
+- Section 1 : Des titres administratifs
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+- Sous-section 1 : De l'homologation
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+- Sous-section 2 : De la licence d'exploitation
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+- Sous-section 3 : De l'agrément
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+- Sous-section 4 : De l'habilitation
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Section 2 : Du classement
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+- Sous-section 1 : Des conditions de classement
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+- Section 3 : De l'obligation de sécurité et de conformité
+  - [Article 52](art-052.md)
+- Chapitre IV : De l'aménagement, de la concession et de la convention touristique
+- Section 1 : De l'aménagement touristique
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+- Section 2 : De la concession touristique
+  - [Article 55](art-055.md)
+- Section 3 : De la convention d'investissement touristique
+  - [Article 56](art-056.md)
+- Chapitre V : Des droits et obligations des opérateurs et des visiteurs
+- Section 1 : Des droits et obligations des opérateurs
+- Sous-section 1 : Des droits des opérateurs
+  - [Article 57](art-057.md)
+- Sous-section 2 : Des obligations des opérateurs
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+- Section 2 : Des droits et obligations du visiteur
+- Sous-section 1 : Des droits du visiteur
+  - [Article 61](art-061.md)
+- Sous-section 2 : Des obligations du visiteur
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+- Chapitre VI : Des mesures incitatives et du financement de l'activité touristique
+- Section 1 : Des mesures incitatives
+  - [Article 66](art-066.md)
+- Section 2 : Du financement de l'activité touristique
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+- Chapitre VII : De la promotion des PME, de la formation et de la Protection de l'environnement
+- Section 1 : De la promotion des PME
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Section 2 : De la formation
+  - [Article 74](art-074.md)
+- Section 3 : De la protection de l'environnement
+  - [Article 75](art-075.md)
+- Chapitre VIII : Des dispositions répressives
+- Section 1 : De la procédure
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+- Section 2 : Des infractions
+  - [Article 81](art-081.md)
+- Section 3 : Des sanctions
+- Sous-section 1 : Des sanctions administratives
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- Sous-section 2 : Des sanctions pénales
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+- Chapitre IX : Des dispositions transitoires, diverses et finales
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
