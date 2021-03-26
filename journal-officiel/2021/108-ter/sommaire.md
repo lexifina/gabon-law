@@ -1,0 +1,5 @@
+# Journal officiel n°108 TER du 2021-03-26
+
+Source : https://www.journal-officiel.ga/13776-journal-officiel-n108-ter/
+
+- PARLEMENT — [Loi N° 041/2020 du 22/03/2021 Loi n°041/2020 du 22 mars 2021 modifiant certaines dispositions de la loi n°002/2003 du 17 mai 2003 instituant un régime de prévention et de répression de l'Enrichissement Illicite en République Gabonaise](../../../lois/2021/041-2020-loi-n-041-2020-du-22-mars-2021-modifiant/index.md)
