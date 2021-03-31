@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/13939-journal-officiel-n108-quater/
 
 - PARLEMENT — [Loi N° 035/2020 du 30/03/2021 complétant et modifiant certaines dispositions de la loi n°022/2016 du 15 décembre 2016 portant ratification de l'ordonnance n°0010/PR/2016 du 11 février 2016 relative aux activités Industrielles en République Gabonaise](../../../lois/2021/035-2020-completant-et-modifiant-certaines-dispositions-de/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0089/PR du 30/03/2021 portant promulgation de la loi n°035/2020 complétant et modifiant certaines dispositions de la loi n°022/2016 du 15 décembre 2016 portant ratification de l'ordonnance n°010/PR/2016 du 11 février 2016 relative aux activités industrielles en République Gabonaise](../../../decrets/2021/03/0089-pr-portant-promulgation-de-la-loi-n-035-2020/index.md)
