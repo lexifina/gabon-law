@@ -1,0 +1,5 @@
+# Journal officiel n°112 du 2021-04-24
+
+Source : https://www.journal-officiel.ga/14379-journal-officiel-n112/
+
+- MINISTERE DU BUDGET ET DES COMPTES PUBLICS — [Décret N° 0095/PR/MBCP du 15/04/2021 fixant le régime des baux administratifs](../../../decrets/2021/04/0095-pr-mbcp-fixant-le-regime-des-baux-administratifs/index.md)
