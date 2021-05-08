@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/14892-journal-officiel-n114/
 
 - MINISTERE DE L’INTERIEUR — [Décret N° 0118/PR/MI du 06/05/2021 portant réorganisation de la Direction Générale de l'Administration du Territoire](../../../decrets/2021/05/0118-pr-mi-portant-reorganisation-de-la-direction-generale/index.md)
+- MINISTERE DE L'EMPLOI, DE LA FONCTION PUBLIQUE, DU TRAVAIL ET DE LA FORMATION PROFESSIONNELLE — [Décret N° 0119/PR/MEFPTFP du 06/05/2021 2021 portant création et organisation de l'Ecole Multisectorielle de Formation et d'Enseignement Professionnels de MVENGUE](../../../decrets/2021/05/0119-pr-mefptfp-2021-portant-creation-et-organisation-de-l-ecole/index.md)
