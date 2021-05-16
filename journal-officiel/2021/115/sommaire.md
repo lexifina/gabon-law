@@ -1,0 +1,5 @@
+# Journal officiel n°115 du 2021-05-16
+
+Source : https://www.journal-officiel.ga/15283-journal-officiel-n115/
+
+- PRIMATURE — [Arrêté N° 0270/PM/MER du 03/05/2021 2021 portant création, attributions, organisation et fonctionnement du Comité de Coordination de l'Evaluation Nationale des Risques](../../../arretes/2021/05/0270-pm-mer-2021-portant-creation-attributions-organisation/index.md)
