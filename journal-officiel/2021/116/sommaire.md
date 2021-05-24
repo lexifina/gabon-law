@@ -1,0 +1,5 @@
+# Journal officiel n°116 du 2021-05-24
+
+Source : https://www.journal-officiel.ga/15387-journal-officiel-n116/
+
+- MINISTERE DE L’ECONOMIE ET DE LA RELANCE — [Arrêté N° 019.21/MER/MBCP/MT du 27/04/2021 fixant les modalités de perception de la redevance passager](../../../arretes/2021/04/019-21-mer-mbcp-mt-fixant-les-modalites-de-perception-de-la/index.md)
