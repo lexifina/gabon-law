@@ -1,0 +1,58 @@
+# Décret N° 00148/PR/MESRSTTENFC du 07/06/2021 fixant les régimes de bourse d'études en République Gabonaise
+
+- Nature: Décret
+- Numéro: 00148/PR/MESRSTTENFC
+- Date du texte: 2021-06-07
+- Autorité: MINISTERE DE L'ENSEIGNEMENT SUPERIEUR, DE LA RECHERCHE SCIENTIFIQUE, DU TRANSFERT DES TECHNOLOGIES, DE L'EDUCATION NATIONALE, CHARGE DE LA FORMATION CIVIQUE
+- Publication: Journal officiel n°118 BIS du 2021-06-10
+- Source: https://www.journal-officiel.ga/17204-00148-pr-mesrsttenfc-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : Des dispositions générales
+- Section 1 : Du champ d'application
+  - [Article 2](art-002.md)
+- Section 2 : Des définitions
+  - [Article 3](art-003.md)
+- Section 3 : Des principes généraux
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Chapitre II : Des catégories de bourses
+  - [Article 13](art-013.md)
+- Chapitre III : Des conditions d'attribution
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Chapitre IV : Des conditions de renouvellement
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Chapitre V : De la réorientation et du transfert
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Chapitre VI : De la suspension et de la suppression
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Chapitre VII : Du cumul et du complément de bourses
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Chapitre VIII : Des frais de scolarité, de formation, de transport et de versement des bourses des élèves et étudiants boursiers au Gabon et à l'étranger
+- Section 1 : De la prise en charge des frais d'inscription, de scolarité, de formation et de paiement des bourses
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Section 2 : Des frais de transport des étudiants boursiers
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Chapitre IX : Des dispositions diverses, transitoires et finales
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
