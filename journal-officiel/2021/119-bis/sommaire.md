@@ -1,0 +1,5 @@
+# Journal officiel n°119 BIS du 2021-06-18
+
+Source : https://www.journal-officiel.ga/16630-journal-officiel-n119-bis/
+
+- PRIMATURE — [Arrêté N° 0469/PM du 17/06/2021 fixant les sanctions applicables en cas de violation des mesures de prévention et de lutte contre la COVID-19 imposées aux voyageurs internationaux débarquant à l'aéroport international Léon MBA de Libreville fixées par l'arrêté n°0381/PM du 14 juin 2021](../../../arretes/2021/06/0469-pm-fixant-les-sanctions-applicables-en-cas-de/index.md)
