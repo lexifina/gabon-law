@@ -1,0 +1,5 @@
+# Journal officiel n°122 du 2021-07-08
+
+Source : https://www.journal-officiel.ga/17193-journal-officiel-n122/
+
+- PRIMATURE — [Arrêté N° 00067/PM du 08/02/2021 2021 portant création, organisation et fonctionnement de la Task-force consolidation de l'amont forestier](../../../arretes/2021/02/00067-pm-2021-portant-creation-organisation-et/index.md)
