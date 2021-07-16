@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/17341-journal-officiel-n123-/
 
 - PRIMATURE — [Arrêté N° 0517/PM du 12/07/2021 portant création et fonctionnement de la Task-force optimisation et renforcement de la compétitivité du secteur minier](../../../arretes/2021/07/0517-pm-portant-creation-et-fonctionnement-de-la-task/index.md)
+- PRIMATURE — [Arrêté N° 0518/PM du 12/07/2021 portant création, organisation et fonctionnement de la Task-force digitalisation de l’administration gabonaise](../../../arretes/2021/07/0518-pm-portant-creation-organisation-et-fonctionnement/index.md)
