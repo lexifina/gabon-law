@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/17377-journal-officiel-n123-bis/
 
 - PARLEMENT — [Loi N° 002/2021 du 12/07/2021 portant prorogation des mesures de prévention, de lutte et de riposte contre la COVID-19](../../../lois/2021/002-2021-portant-prorogation-des-mesures-de-prevention-de/index.md)
+- PARLEMENT — [Loi N° 003/2021 du 12/07/2021 portant ratification de l'ordonnance n°006/PR/2021 du 26 janvier 2021 portant prorogation des mesures de prévention, de lutte et de riposte contre la COVID-19](../../../lois/2021/003-2021-portant-ratification-de-l-ordonnance-n-006-pr/index.md)
