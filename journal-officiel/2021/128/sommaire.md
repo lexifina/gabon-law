@@ -1,0 +1,5 @@
+# Journal officiel n°128 du 2021-08-24
+
+Source : https://www.journal-officiel.ga/17581-journal-officiel-n128/
+
+- MINISTERE DES EAUX, DES FORETS, DE LA MER, DE L’ENVIRONNEMENT CHARGE DU PLAN CLIMAT ET DU PLAN D’AFFECTATION DES TERRES — [Arrêté N° 041/MEFMEPCPAT/CAB-M du 23/07/2021 portant création, organisation et fonctionnement du système de contrôle de la légalité et de la traçabilité des bois du Gabon](../../../arretes/2021/07/041-mefmepcpat-cab-m-portant-creation-organisation-et-fonctionnement/index.md)
