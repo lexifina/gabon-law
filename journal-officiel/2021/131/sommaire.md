@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/17692-journal-officiel-n131/
 
 - PARLEMENT — [Loi N° 004/2021 du 15/09/2021 portant modification de certaines dispositions de la loi n°15/72 du 29 juillet 1972 portant Code Civil](../../../lois/2021/004-2021-portant-modification-de-certaines-dispositions-de/index.md)
+- PARLEMENT — [Loi N° 009/2021 du 09/09/2021 portant ratification de l'ordonnance n°001/PR/2021 du 26 janvier 2021 portant loi organique sur le Sénat](../../../lois/2021/009-2021-portant-ratification-de-l-ordonnance-n-001-pr/index.md)
