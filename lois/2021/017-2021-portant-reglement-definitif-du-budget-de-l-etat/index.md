@@ -1,0 +1,112 @@
+# Loi N° 017/2021 du 05/09/2021 portant règlement définitif du budget de l’Etat pour la gestion de l’année 2019
+
+- Nature: Loi
+- Numéro: 017/2021
+- Date du texte: 2021-09-05
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°132 BIS du 2021-09-28
+- Source: https://www.journal-officiel.ga/17793-017-2021/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PREMIERE PARTIE : DES RESULTATS DE LA COMPTABILITE BUDGETAIRE ET DE LA COMPTABILITE GENERALE
+- CHAPITRE PREMIER : DES RESULTATS DES OPERATIONS BUDGETAIRES
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- TITRE 1 : RECETTES FISCALES
+- TITRE 2 : DONS, LEGS ET FONDS DE CONCOURS
+- TITRE 3 : COTISATIONS SOCIALES
+- TITRE 4 : AUTRES RECETTES
+- SECTION 1 : DES OPERATIONS DU BUDGET GENERAL
+  - [Article 4](art-004.md)
+- TITRE 1 : RECETTES FISCALES
+- TITRE 2 : DONS, LEGS ET FONDS DE CONCOURS
+- TITRE 3 : COTISATIONS SOCIALES
+- TITRE 4 : AUTRES RECETTES
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- SECTION 2 : DES OPERATIONS DES COMPTES D’AFFECTATION SPECIALE
+  - [Article 10](art-010.md)
+- Titre 3. Cotisations sociales
+- Titre 4. Dépenses de transfert
+- Titre 3. Cotisations sociales
+- Titre 1. Recettes fiscales
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dons, legs, et fonds de concours
+- Titre 5. Dépenses d’investissement
+- Titre 4. Autres recettes
+- Titre 6. Autres dépenses
+- Titre 1. Recettes fiscales
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Autres recettes
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Recettes fiscales
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 2. Dons, legs, et fonds de concours
+- Titre 5. Dépenses d'investissement
+- Titre 1. Recettes fiscales
+- Titre 5. Dépenses d'investissement
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 4. Autres recettes
+- Titre 6. Autres dépenses
+- Titre 4. Autres recettes
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- CHAPITRE II : DES OPERATIONS DE TRESORERIE ET DE FINANCEMENT
+  - [Article 13](art-013.md)
+- SECTION 1 : DES RESSOURCES DE TRESORERIE ET DE FINANCEMENT
+  - [Article 14](art-014.md)
+- SECTION 2 : DES CHARGES DE TRESORERIE ET DE FINANCEMENT
+  - [Article 15](art-015.md)
+- CHAPITRE III : DES RESULTATS DE LA COMPTABILITE GENERALE
+- SECTION 1 : DE LA PRESENTATION DU BILAN
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- SECTION 2 : DE LA PRESENTATION DU COMPTE DE RESULTAT
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- CHAPITRE IV: DU QUITUS
+  - [Article 20](art-020.md)
+- DEUXIEME PARTIE : DE LA MODIFICATION DES CREDITS
+- CHAPITRE PREMIER : DE LA RATIFICATION DES MOUVEMENTS DE CREDITS
+  - [Article 21](art-021.md)
+- Titre
+  - [Article 22](art-022.md)
+- Titre
+- CHAPITRE II : DE L’ANNULATION ET DE L’OUVERTURE DE CREDITS
+  - [Article 23](art-023.md)
+- Titre 1. Charges financières de la dette
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transferts
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 24](art-024.md)
+- Titre 2. Dépenses de personnel
+  - [Article 25](art-025.md)
+- Titre 2 : Dépenses de personnel
+- Titre 3 : Dépenses de biens et services
+- Titre 4 : Dépenses de transfert
+- Titre 5 : Dépenses d'investissement
+- Titre 6 : Autres dépenses
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
