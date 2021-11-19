@@ -1,0 +1,571 @@
+# Loi N° 022/2021 du 19/11/2021 portant Code du Travail en République Gabonaise
+
+- Nature: Loi
+- Numéro: 022/2021
+- Date du texte: 2021-11-19
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°139 du 2021-11-16
+- Source: https://www.journal-officiel.ga/17956-022-2021-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- TITRE I : DES DISPOSITIONS GENERALES
+  - [Article 1er](art-001.md)
+  - [Article 1er-1](art-001-1.md)
+  - [Article 1er-2](art-001-2.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- TITRE II : DU CONTRAT DE TRAVAIL
+- CHAPITRE I : DU CONTRAT INDIVIDUEL DE TRAVAIL
+- Section 1 : Des dispositions communes
+  - [Article 19](art-019.md)
+- Section 2 : De la conclusion et de la durée du contrat de travail
+- Sous-section 1 : De la conclusion du contrat de travail
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Sous-section 2 : De la durée du contrat de travail
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+- Section 3 : De l'exécution du contrat de travail
+- Sous-section 1 : De la période d'essai
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+- Sous-section 2 : De la mobilité du travailleur
+  - [Article 51](art-051.md)
+- Sous-section 3 : De la clause de non-concurrence
+  - [Article 52](art-052.md)
+- Sous-section 4 : Du télétravail
+  - [Article 53](art-053.md)
+- Section 4 : De la suspension du contrat de travail
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+- Section 5 : De la résiliation du contrat de travail
+- Sous-section 1 : Dispositions communes
+  - [Article 57](art-057.md)
+- Sous-section 2 : De la rupture de la période d'essai
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+- Sous-section 3 : De la résiliation du contrat de travail à durée déterminée
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+- Sous-section 4 : De la résiliation du contrat de travail à durée indéterminée
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+- Sous-section 6 : Du préavis
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- Sous-section 6 : Des indemnités de rupture du contrat de travail à durée indéterminée et des dommages-intérêts
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+- Sous-section 7 : De la modification de la situation juridique de l'employeur
+  - [Article 95](art-095.md)
+- Sous-section 8 : Du certificat de travail
+  - [Article 96](art-096.md)
+- Sous-section 9 : Du rapport social
+  - [Article 97](art-097.md)
+- Section 6 : Des pénalités
+  - [Article 98](art-098.md)
+- CHAPITRE II : DE L'APPRENTISSAGE
+- Section 1 : Des dispositions générales
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+- Section 2 : De la forme du contrat d'apprentissage
+  - [Article 103](art-103.md)
+- Section 3 : De la durée du contrat d'apprentissage et de la période d'essai
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+- Section 4 : Des obligations des parties
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+- Section 5 : Du suivi et du contrôle d'apprentissage
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+- Section 6 : Des conditions financières et de sécurité sociale
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+- Section 7 : De la suspension et de la résiliation du contrat d'apprentissage
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+- Section 8 : Des pénalités
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+- CHAPITRE III : DU STAGE ET DE LA FORMATION PROFESSIONNELLE, DU PERFECTIONNEMENT ET DE LA RECONVERSION PROFESSIONNNELLE
+- Section 1 : Du stage
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+- Section 2 : De la formation professionnelle, de la formation continue et de la reconversion professionnelle
+- Sous-section 1 : Des dispositions générales
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+- Sous-section 2 : Des formes contractuelles
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+- Sous-section 3 : Des conditions de forme
+  - [Article 130](art-130.md)
+- Sous-section 4 : De la durée et de la résiliation du contrat de formation
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+- Sous-section 5 : Des conditions financières et de sécurité sociale
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+  - [Article 136](art-136.md)
+- CHAPITRE IV : DE L'EMPLOI DES TRAVAILLEURS ETRANGERS
+  - [Article 137](art-137.md)
+- Section 1 : De l'autorisation d'emploi
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+  - [Article 143](art-143.md)
+- Section 2 : Du régime particulier attaché aux grands chantiers
+  - [Article 144](art-144.md)
+- CHAPITRE V : DU REGLEMENT INTERIEUR
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+  - [Article 147](art-147.md)
+- CHAPITRE VI : DE LA CONVENTION ET DES ACCORDS COLLECTIFS DU TRAVAIL
+- Section 1 : De la convention collective
+- Sous-section 1 : Du tronc commun des conventions collectives
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+- Sous-section 2 : De la nature et de la validité de la convention collective
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+- Sous-section 3 : Des conventions collectives susceptibles d'être étendues et de la procédure d'extension
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+  - [Article 157](art-157.md)
+  - [Article 158](art-158.md)
+  - [Article 159](art-159.md)
+- Section 2 : Des accords collectifs d'établissement
+  - [Article 160](art-160.md)
+  - [Article 161](art-161.md)
+- Section 3 : Des conventions collectives dans les services et établissements publics
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+- Section 4 : De l'exécution de la convention collective
+  - [Article 164](art-164.md)
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+- CHAPITRE VII : DU CAUTIONNEMENT
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+- TITRE III : DES CONDITIONS GENERALES DU TRAVAIL
+- CHAPITRE I : DU SALAIRE
+  - [Article 169](art-169.md)
+- Section 1 : De la détermination du salaire
+  - [Article 170](art-170.md)
+  - [Article 171](art-171.md)
+  - [Article 172](art-172.md)
+  - [Article 173](art-173.md)
+  - [Article 174](art-174.md)
+  - [Article 175](art-175.md)
+  - [Article 176](art-176.md)
+  - [Article 177](art-177.md)
+  - [Article 178](art-178.md)
+- Section 2 : Du salaire minimum interprofessionnel garanti
+  - [Article 179](art-179.md)
+- Section 3 : Du revenu minimum mensuel
+  - [Article 180](art-180.md)
+- Section 4 : Du mode de paiement du salaire
+  - [Article 181](art-181.md)
+  - [Article 182](art-182.md)
+  - [Article 183](art-183.md)
+  - [Article 184](art-184.md)
+- Section 5 : Des privilèges et garanties de la créance de salaire
+  - [Article 185](art-185.md)
+  - [Article 186](art-186.md)
+  - [Article 187](art-187.md)
+- Section 6 : De la prescription de l'action en paiement du salaire
+  - [Article 188](art-188.md)
+  - [Article 189](art-189.md)
+  - [Article 190](art-190.md)
+  - [Article 191](art-191.md)
+- CHAPITRE II : DES ECONOMATS
+  - [Article 192](art-192.md)
+  - [Article 193](art-193.md)
+  - [Article 194](art-194.md)
+- CHAPITRE III : DE LA DUREE DU TRAVAIL
+- Section 1 : Des dispositions générales
+  - [Article 195](art-195.md)
+  - [Article 196](art-196.md)
+  - [Article 197](art-197.md)
+- Section 2 : Des dérogations à la durée légale de travail
+- Sous-section 1 : De la durée du travail à temps partiel
+  - [Article 198](art-198.md)
+- Sous-section 2 : De la durée équivalente à la durée de travail
+  - [Article 199](art-199.md)
+- Sous-section 3 : De la durée de travail sous forme de cycle ou de rotation
+  - [Article 200](art-200.md)
+  - [Article 201](art-201.md)
+- CHAPITRE IV : DU TRAVAIL DE NUIT
+  - [Article 202](art-202.md)
+  - [Article 203](art-203.md)
+  - [Article 204](art-204.md)
+  - [Article 205](art-205.md)
+  - [Article 206](art-206.md)
+- CHAPITRE V : DE LA PROTECTION DE LA FEMME EN ETAT DE MATERNITE
+  - [Article 207](art-207.md)
+- Section 1 : Du congé de maternité
+  - [Article 208](art-208.md)
+- Section 2 : De la protection de la femme pendant son état de grossesse
+  - [Article 209](art-209.md)
+  - [Article 210](art-210.md)
+- Section 3 : Des heures d'allaitement et de congé
+  - [Article 211](art-211.md)
+  - [Article 212](art-212.md)
+  - [Article 213](art-213.md)
+- CHAPITRE VI : DE LA PROTECTION DE L'ENFANT AU TRAVAIL
+  - [Article 214](art-214.md)
+  - [Article 215](art-215.md)
+- CHAPITRE VII : DU TRAVAIL DES PERSONNES VIVANT AVEC UN HANDICAP
+  - [Article 216](art-216.md)
+  - [Article 217](art-217.md)
+  - [Article 218](art-218.md)
+  - [Article 219](art-219.md)
+- CHAPITRE VIII : DU REPOS HEBDOMADAIRE ET DES JOURS FERIES
+  - [Article 220](art-220.md)
+  - [Article 221](art-221.md)
+- CHAPITRE IX : DES CONGES
+  - [Article 222](art-222.md)
+  - [Article 223](art-223.md)
+  - [Article 224](art-224.md)
+  - [Article 225](art-225.md)
+  - [Article 226](art-226.md)
+- CHAPITRE X : DES VOYAGES ET DES TRANSPORTS
+  - [Article 227](art-227.md)
+  - [Article 228](art-228.md)
+  - [Article 229](art-229.md)
+  - [Article 230](art-230.md)
+  - [Article 231](art-231.md)
+  - [Article 232](art-232.md)
+- CHAPITRE XI : DES PENALITES
+  - [Article 233](art-233.md)
+- TITRE IV : DE LA SECURITE ET DE LA SANTE AU TRAVAIL
+- CHAPITRE I : DES DISPOSITIONS GENERALES
+  - [Article 234](art-234.md)
+  - [Article 235](art-235.md)
+- Section 1 : Des obligations de l'employeur
+  - [Article 236](art-236.md)
+  - [Article 237](art-237.md)
+  - [Article 238](art-238.md)
+  - [Article 239](art-239.md)
+  - [Article 240](art-240.md)
+- Section 2 : Des obligations du travailleur
+  - [Article 241](art-241.md)
+  - [Article 242](art-242.md)
+  - [Article 243](art-243.md)
+  - [Article 244](art-244.md)
+- Section 3 : De l'aptitude à l'emploi et de la surveillance médicale
+  - [Article 245](art-245.md)
+  - [Article 246](art-246.md)
+  - [Article 247](art-247.md)
+  - [Article 248](art-248.md)
+- CHAPITRE II : DES CONDITIONS D'HYGIENE ET DE SECURITE
+  - [Article 249](art-249.md)
+  - [Article 250](art-250.md)
+  - [Article 251](art-251.md)
+- CHAPITRE III : DES COMITES DE SECURITE ET DE SANTE AU TRAVAIL
+- Section 1 : Du champ d'application
+  - [Article 252](art-252.md)
+  - [Article 253](art-253.md)
+  - [Article 254](art-254.md)
+- Section 2 : Des missions
+  - [Article 255](art-255.md)
+  - [Article 256](art-256.md)
+- Section 3 : De la composition et du fonctionnement
+  - [Article 257](art-257.md)
+  - [Article 258](art-258.md)
+- CHAPITRE IV : DES MESURES SPECIALES DE SECURITE ET DE SANTE AU TRAVAIL DANS CERTAINES BRANCHES PROFESSIONELLES
+  - [Article 259](art-259.md)
+- CHAPITRE V : DE LA MEDECINE DU TRAVAIL
+  - [Article 260](art-260.md)
+  - [Article 261](art-261.md)
+  - [Article 262](art-262.md)
+  - [Article 263](art-263.md)
+  - [Article 264](art-264.md)
+- CHAPITRE VI : DES MESURES DE CONTROLE ET DES PENALITES
+- Section 1 : Des mesures de contrôle
+  - [Article 265](art-265.md)
+  - [Article 266](art-266.md)
+  - [Article 267](art-267.md)
+- Section 2 : Des pénalités
+  - [Article 268](art-268.md)
+  - [Article 269](art-269.md)
+  - [Article 270](art-270.md)
+- TITRE V : DES ORGANES ET MOYENS D'EXECUTION
+- CHAPITRE I : DES ORGANES ADMINISTRATIFS
+  - [Article 271](art-271.md)
+- Section 1 : De l'inspection du travail
+  - [Article 272](art-272.md)
+  - [Article 273](art-273.md)
+  - [Article 274](art-274.md)
+  - [Article 275](art-275.md)
+  - [Article 276](art-276.md)
+  - [Article 277](art-277.md)
+  - [Article 278](art-278.md)
+  - [Article 279](art-279.md)
+  - [Article 280](art-280.md)
+  - [Article 281](art-281.md)
+  - [Article 282](art-282.md)
+  - [Article 283](art-283.md)
+  - [Article 284](art-284.md)
+  - [Article 285](art-285.md)
+  - [Article 286](art-286.md)
+  - [Article 287](art-287.md)
+  - [Article 288](art-288.md)
+- CHAPITRE II : DES ORGANES CONSULTATIFS
+  - [Article 289](art-289.md)
+- Section 1 : Du comité technique consultatif pour la sécurité et la santé au travail
+  - [Article 290](art-290.md)
+- Section 2 : De la commission consultative du travail
+  - [Article 291](art-291.md)
+  - [Article 292](art-292.md)
+- Section 3 : De la commission nationale d'étude des salaires
+  - [Article 293](art-293.md)
+  - [Article 294](art-294.md)
+- CHAPITRE III : DES MOYENS DE CONTROLE
+  - [Article 295](art-295.md)
+- CHAPITRE IV : DES SERVICES DE PLACEMENT
+  - [Article 296](art-296.md)
+  - [Article 297](art-297.md)
+  - [Article 298](art-298.md)
+  - [Article 299](art-299.md)
+  - [Article 300](art-300.md)
+  - [Article 301](art-301.md)
+- TITRE VI : DES ORGANISMES PROFESSIONNELS
+- CHAPITRE I : DES SYNDICATS PROFESSIONNELS
+- Section 1 : De l'objet des syndicats professionnels et de leur constitution
+  - [Article 302](art-302.md)
+  - [Article 303](art-303.md)
+  - [Article 304](art-304.md)
+  - [Article 305](art-305.md)
+  - [Article 306](art-306.md)
+  - [Article 307](art-307.md)
+  - [Article 308](art-308.md)
+- Section 2 : De la capacité civile des syndicats professionnels
+  - [Article 309](art-309.md)
+  - [Article 310](art-310.md)
+  - [Article 311](art-311.md)
+  - [Article 312](art-312.md)
+  - [Article 313](art-313.md)
+  - [Article 314](art-314.md)
+  - [Article 315](art-315.md)
+- Section 3 : De la représentativité
+  - [Article 316](art-316.md)
+  - [Article 317](art-317.md)
+- Section 4 : Des marques syndicales
+  - [Article 318](art-318.md)
+- Section 5 : Des caisses spéciales de secours mutuels et de retraites
+  - [Article 319](art-319.md)
+  - [Article 320](art-320.md)
+  - [Article 321](art-321.md)
+- Section 6 : Des fédérations et confédérations syndicales
+  - [Article 322](art-322.md)
+  - [Article 323](art-323.md)
+  - [Article 324](art-324.md)
+- Section 7 : Des pénalités
+  - [Article 325](art-325.md)
+- CHAPITRE II : DES DELEGUES DU PERSONNEL, DES DELEGUES SYNDICAUX ET DES COMITES PERMANENTS DE CONCERTATION ECONOMIQUE ET SOCIAL
+- Section 1 : Des délégués du personnel
+  - [Article 326](art-326.md)
+- Sous-section 1 : De l'élection des délégués du personnel
+  - [Article 327](art-327.md)
+  - [Article 328](art-328.md)
+  - [Article 329](art-329.md)
+- Sous-section 2 : Du statut des délégués du personnel
+  - [Article 330](art-330.md)
+- Sous-section 3 : Des attributions des délégués du personnel
+  - [Article 331](art-331.md)
+  - [Article 332](art-332.md)
+  - [Article 333](art-333.md)
+- Section 2 : Des délégués syndicaux
+- Sous-section 1 : De la désignation des délégués syndicaux
+  - [Article 334](art-334.md)
+  - [Article 335](art-335.md)
+  - [Article 336](art-336.md)
+- Sous-section 2 : Des attributions des délégués syndicaux
+  - [Article 337](art-337.md)
+- Sous-section 3 : Du statut des délégués syndicaux
+  - [Article 338](art-338.md)
+  - [Article 339](art-339.md)
+- Section 3 : Des comités permanents de concertation économique et sociale
+- Sous-section 1 : De la désignation des membres du comité permanent de concertation économique et sociale
+  - [Article 340](art-340.md)
+- Sous-section 2 : Des attributions du comité permanent de concertation économique et sociale
+  - [Article 341](art-341.md)
+  - [Article 342](art-342.md)
+  - [Article 343](art-343.md)
+  - [Article 344](art-344.md)
+  - [Article 345](art-345.md)
+  - [Article 346](art-346.md)
+  - [Article 347](art-347.md)
+  - [Article 348](art-348.md)
+- Sous-section 3 : Du statut des membres du comité permanent de concertation économique et sociale
+  - [Article 349](art-349.md)
+- Section 4 : Des pénalités
+  - [Article 350](art-350.md)
+- TITRE VII : DES DIFFERENDS DU TRAVAIL
+  - [Article 351](art-351.md)
+- CHAPITRE I : DU DIFFEREND INDIVIDUEL
+- Section 1 : De la procédure de conciliation
+  - [Article 352](art-352.md)
+  - [Article 353](art-353.md)
+- Section 2 : Du règlement amiable et du règlement transactionnel
+  - [Article 354](art-354.md)
+- Section 3 : De la composition et des attributions des tribunaux du travail
+  - [Article 355](art-355.md)
+  - [Article 356](art-356.md)
+  - [Article 357](art-357.md)
+  - [Article 358](art-358.md)
+  - [Article 359](art-359.md)
+  - [Article 360](art-360.md)
+  - [Article 361](art-361.md)
+- Section 4 : De la procédure devant le tribunal du travail
+  - [Article 362](art-362.md)
+  - [Article 363](art-363.md)
+  - [Article 364](art-364.md)
+  - [Article 365](art-365.md)
+  - [Article 366](art-366.md)
+  - [Article 367](art-367.md)
+  - [Article 368](art-368.md)
+  - [Article 369](art-369.md)
+  - [Article 370](art-370.md)
+  - [Article 371](art-371.md)
+  - [Article 372](art-372.md)
+- Section 5 : Des voies de recours
+  - [Article 373](art-373.md)
+  - [Article 374](art-374.md)
+  - [Article 375](art-375.md)
+  - [Article 376](art-376.md)
+  - [Article 377](art-377.md)
+- CHAPITRE II : DES CONFLITS COLLECTIFS DU TRAVAIL
+  - [Article 378](art-378.md)
+- Section 1 : De la grève et du lock-out
+- Sous-section 1 : De la grève
+  - [Article 379](art-379.md)
+  - [Article 380](art-380.md)
+  - [Article 381](art-381.md)
+  - [Article 382](art-382.md)
+  - [Article 383](art-383.md)
+  - [Article 384](art-384.md)
+  - [Article 385](art-385.md)
+  - [Article 386](art-386.md)
+- Sous-section 2 : Du lock-out
+  - [Article 387](art-387.md)
+- Section 2 : Des dispositions particulières concernant la grève dans les services publics
+  - [Article 388](art-388.md)
+  - [Article 389](art-389.md)
+  - [Article 390](art-390.md)
+- Section 3 : De la procédure de règlement des différends collectifs
+- Sous-section 1 : Des dispositions générales
+  - [Article 391](art-391.md)
+  - [Article 392](art-392.md)
+- Sous-section 2 : De la conciliation
+  - [Article 393](art-393.md)
+  - [Article 394](art-394.md)
+- Sous-section 3 : De la médiation
+  - [Article 395](art-395.md)
+  - [Article 396](art-396.md)
+  - [Article 397](art-397.md)
+  - [Article 398](art-398.md)
+  - [Article 399](art-399.md)
+  - [Article 400](art-400.md)
+  - [Article 401](art-401.md)
+- Sous-section 4 : De l'arbitrage
+  - [Article 402](art-402.md)
+  - [Article 403](art-403.md)
+  - [Article 404](art-404.md)
+  - [Article 405](art-405.md)
+  - [Article 406](art-406.md)
+  - [Article 407](art-407.md)
+  - [Article 408](art-408.md)
+  - [Article 409](art-409.md)
+- Section 4 : Des pénalités
+  - [Article 410](art-410.md)
+  - [Article 411](art-411.md)
+  - [Article 412](art-412.md)
+  - [Article 413](art-413.md)
