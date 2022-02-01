@@ -1,0 +1,5 @@
+# Journal officiel n°149 du 2022-02-01
+
+Source : https://www.journal-officiel.ga/18274-journal-officiel-n149/
+
+- MINISTERE DE L'ECONOMIE ET DE LA RELANCE — [Arrêté N° 047.21/MER/CABM du 02/08/2021 portant ouverture d'une agence de l'EPARGNE & DEVELOPPEMENT DU GABON à TCHIBANGA](../../../arretes/2021/08/047-21-mer-cabm-portant-ouverture-d-une-agence-de-l-epargne/index.md)
