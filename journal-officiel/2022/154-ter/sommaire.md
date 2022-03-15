@@ -1,0 +1,5 @@
+# Journal officiel n°154 TER du 2022-03-15
+
+Source : https://www.journal-officiel.ga/18454-journal-officiel-n154-ter/
+
+- MINISTERE DE L'INTERIEUR — [Décret N° 0088/PR/MI du 11/03/2022 portant suppression des mesures de confinement relatives à la Pandémie du COVID-19](../../../decrets/2022/03/0088-pr-mi-portant-suppression-des-mesures-de-confinement/index.md)
