@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/18454-journal-officiel-n154-ter/
 
 - MINISTERE DE L'INTERIEUR — [Décret N° 0088/PR/MI du 11/03/2022 portant suppression des mesures de confinement relatives à la Pandémie du COVID-19](../../../decrets/2022/03/0088-pr-mi-portant-suppression-des-mesures-de-confinement/index.md)
+- MINISTERE DE L'INTERIEUR — [Décret N° 0089/PR/MI du 11/03/2022 portant levée du couvre feu sur l'étendue du territoire national](../../../decrets/2022/03/0089-pr-mi-portant-levee-du-couvre-feu-sur-l-etendue-du/index.md)
