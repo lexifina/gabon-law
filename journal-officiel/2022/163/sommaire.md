@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/18758-journal-officiel-n163/
 
 - PARLEMENT — [Loi N° 004/2022 du 27/04/2022 portant orientation du système d'information de santé en République Gabonaise](../../../lois/2022/004-2022-portant-orientation-du-systeme-d-information-de/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0105/PR du 27/04/2022 portant promulgation de la loi n°004/2022 portant orientation du système d'information de santé en République Gabonaise](../../../decrets/2022/04/0105-pr-portant-promulgation-de-la-loi-n-004-2022-portant/index.md)
+- MINISTERE DE LA DEFENSE NATIONALE — [Décret N° 109/PR/MDN du 27/04/2022 portant création de l'emblème de l'Ecole Nationale de Formation des Officiers de Mandilou](../../../decrets/2022/04/109-pr-mdn-portant-creation-de-l-embleme-de-l-ecole/index.md)
