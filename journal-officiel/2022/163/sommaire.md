@@ -1,0 +1,5 @@
+# Journal officiel n°163 du 2022-05-16
+
+Source : https://www.journal-officiel.ga/18758-journal-officiel-n163/
+
+- PARLEMENT — [Loi N° 004/2022 du 27/04/2022 portant orientation du système d'information de santé en République Gabonaise](../../../lois/2022/004-2022-portant-orientation-du-systeme-d-information-de/index.md)
