@@ -1,0 +1,5 @@
+# Journal officiel n°165 du 2022-06-01
+
+Source : https://www.journal-officiel.ga/18801-journal-officiel-n165/
+
+- MINISTERE DE L'INDUSTRIE — [Décret N° 0120/PR/MI du 12/05/2022 portant attributions et organisation du Ministère de l'Industrie](../../../decrets/2022/05/0120-pr-mi-portant-attributions-et-organisation-du-ministere/index.md)
