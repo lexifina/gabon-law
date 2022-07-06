@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/18896-journal-officiel-n169-bis/
 
 - PRIMATURE — [Décret N° 0159/PR/PM du 30/06/2022 portant abrogation du décret n°00428/PR/PM du 24 décembre 2020 fixant les modalités d'évaluation et d'attribution de l'intéressement spécifique servi aux agents des administrations des Douanes, des Impôts, du Trésor et des Hydrocarbures](../../../decrets/2022/06/0159-pr-pm-portant-abrogation-du-decret-n-00428-pr-pm-du-24/index.md)
+- PRIMATURE — [Décret N° 0160/PR/PM du 30/06/2022 modifiant et supprimant certaines dispositions du décret n°429/PR/PM du 24 décembre 2020 instituant une Prime à la Performance Budgétaire](../../../decrets/2022/06/0160-pr-pm-modifiant-et-supprimant-certaines-dispositions-du/index.md)
