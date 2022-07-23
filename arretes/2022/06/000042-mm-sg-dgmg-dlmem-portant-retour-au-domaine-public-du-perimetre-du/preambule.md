@@ -1,0 +1,19 @@
+# Préambule et visas
+
+Le Ministre des Mines ;
+
+Vu la Constitution ;
+
+Vu la loi n°037/2018 du 11 juin 2019 portant réglementation du secteur minier en République Gabonaise ;
+
+Vu le décret n°022/PR/MPGHM du 02 mars 2020 portant création, attributions et organisation de la Direction Générale des Mines et de la Géologie ;
+
+Vu le décret n°000227/PR du 16 juillet 2020 portant nomination du Premier Ministre, Chef du Gouvernement ;
+
+Vu le décret n°000228/PR/PM du 17 juillet 2020 fixant la composition du Gouvernement de la République, ensemble les textes modificatifs subséquents ;
+
+Vu l'arrêté n°000067/MPGM/SG/DCMC/DLMEM du 18 décembre 2020 portant attribution du permis d'exploitation minière à petite échelle numéro G6-959 dénommé « Or Batouala » au bénéfice de la société FOKUS SARL ;
+
+Sur rapport du Directeur Général des Mines et de la Géologie ;
+
+A R R E T E :
