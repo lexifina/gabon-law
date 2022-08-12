@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/19103-journal-officiel-n174-bis/
 
 - PARLEMENT — [Loi organique N° 017/2022 du 08/08/2022 portant ratification de l’ordonnance n°011/PR/2021 du 06 septembre 2021 portant loi organique fixant les attributions, l’organisation, la composition et le fonctionnement du Conseil Supérieur de la Magistrature](../../../lois/2022/017-2022-portant-ratification-de-l-ordonnance-n-011-pr/index.md)
+- PARLEMENT — [Loi N° 020/2022 du 08/08/2022 autorisant l’Etat Gabonais à contracter un emprunt d’un montant de cent douze millions cinq cent mille (112 500 000) euros, soit soixante-treize milliards sept cent quatre-vingt-quinze millions cent soixante-deux mille cinq cents (73 795 162 500) FCFA auprès de l’Agence Française de Développement (AFD)](../../../lois/2022/020-2022-autorisant-l-etat-gabonais-a-contracter-un/index.md)
