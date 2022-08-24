@@ -1,0 +1,6 @@
+# Journal officiel n°176 du 2022-08-24
+
+Source : https://www.journal-officiel.ga/19039-journal-officiel-n176/
+
+- COUR CONSTITUTIONNELLE — Décision N° 038/CC du 11/08/2022 relative à la requête présentée par le Premier Ministre tendant au report de l'élection partielle des députés à l'Assemblée Nationale au deuxième siège du département de la zadié, province de l'Ogooué-Ivindo et au premier siège du département de l'Ogoulou, province de la Ngounié (jurisprudence, dépôt séparé)
+- Ministère de l’Intérieur — [Décret N° 0182/PR/MI du 05/08/2022 portant attributions, organisation et fonctionnement du Conseil Supérieur des Forces de Police Nationale](../../../decrets/2022/08/0182-pr-mi-portant-attributions-organisation-et/index.md)
