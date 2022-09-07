@@ -1,0 +1,5 @@
+# Journal officiel n°177 du 2022-09-07
+
+Source : https://www.journal-officiel.ga/19115-journal-officiel-n177-du-1er-au-7-septembre-2022/
+
+- MINISTERE DU PETROLE ET DU GAZ — [Décret N° 0211/PR/MPG du 08/08/2022 portant approbation des statuts de la Société Nationale des Hydrocarbures du Gabon](../../../decrets/2022/08/0211-pr-mpg-portant-approbation-des-statuts-de-la-societe/index.md)
