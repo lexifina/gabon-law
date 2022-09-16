@@ -3,3 +3,5 @@
 Source : https://www.journal-officiel.ga/19144-journal-officiel-n179/
 
 - MINISTERE DE LA JEUNESSE ET DES SPORTS — [Décret N° 0239/PR/MJS du 06/09/2022 fixant les modalités de constitution d'une société à objet Sportif](../../../decrets/2022/09/0239-pr-mjs-fixant-les-modalites-de-constitution-d-une/index.md)
+- MINISTERE DE LA FORMATION PROFESSIONNELLE —  N° 0240/PR/MFP du 06/09/2022 portant attributions et organisation du Ministère de la Formation Professionnelle (non repris)
+- MINISTERE DE L'ECONOMIE ET DE LA RELANCE — [Décret N° 0241/PR/MER du 06/09/2022 portant organisation d'un recensement général de la population et des logements en République Gabonaise en 2023](../../../decrets/2022/09/0241-pr-mer-portant-organisation-d-un-recensement-general-de/index.md)
