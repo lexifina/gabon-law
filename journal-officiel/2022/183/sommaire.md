@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/19248-journal-officiel-n183/
 
 - PARLEMENT — [Loi N° 021/2022 du 29/09/2022 relative à la Santé Sexuelle et de la Reproduction en République Gabonaise](../../../lois/2022/021-2022-relative-a-la-sante-sexuelle-et-de-la/index.md)
+- PARLEMENT — [Loi N° 013/2022 du 29/09/2022 autorisant la ratification de l'Accord entre le Gouvernement de la République Gabonaise et le Gouvernement des Emirats Arabes Unis sur la non double imposition et la prévention de l'évasion fiscale en matière d'impôts sur le revenu, signé le 1er mars 2019 à Abou Dhabi](../../../lois/2022/013-2022-autorisant-la-ratification-de-l-accord-entre-le/index.md)
