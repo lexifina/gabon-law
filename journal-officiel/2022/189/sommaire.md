@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/19378-journal-officiel-n189/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00291/PR/MEFMEPCPAT/MER du 17/11/2022 portant désignation de l'organisme chargé de la commercialisation des crédits carbone de la République Gabonaise](../../../decrets/2022/11/00291-pr-mefmepcpat-mer-portant-designation-de-l-organisme-charge-de-la/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00274/PR/PM du 12/10/2022 portant réaménagement du Gouvernement de la République](../../../decrets/2022/10/00274-pr-pm-portant-reamenagement-du-gouvernement-de-la/index.md)
