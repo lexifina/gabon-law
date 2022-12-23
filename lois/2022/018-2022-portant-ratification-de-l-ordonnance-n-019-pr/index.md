@@ -1,0 +1,85 @@
+# Loi N° 018/2022 du 22/12/2022 portant ratification de l'ordonnance n°019/PR/2021 du 13 septembre 2021 relative aux changements climatiques
+
+- Nature: Loi
+- Numéro: 018/2022
+- Date du texte: 2022-12-22
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°191 TER du 2022-12-23
+- Source: https://www.journal-officiel.ga/19432-018-2022-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Titre I : Des dispositions générales
+- Chapitre Ier : Du champ d'application
+  - [Article 2](art-002-2.md)
+- Chapitre II : Des définitions
+  - [Article 3](art-003-2.md)
+- Titre II : Des objectifs et des principes fondamentaux
+- Chapitre Ier : Des objectifs
+  - [Article 4](art-004.md)
+- Chapitre I I: Des principes fondamentaux
+  - [Article 5](art-005.md)
+- Titre III : Du cadre institutionnel
+  - [Article 6](art-006.md)
+  - [Article 7 nouveau](art-007.md)
+- Titre IV : Des outils et mécanismes d'atténuation et d'adaptation aux changements climatiques
+  - [Article 8 nouveau](art-008.md)
+- Chapitre Ier : Des outils et mécanismes d'adaptation aux changements climatiques
+  - [Article 9 nouveau](art-009.md)
+  - [Article 10 nouveau](art-010.md)
+  - [Article 11 nouveau](art-011.md)
+  - [Article 12 nouveau](art-012.md)
+- Chapitre II : Des outils et mécanismes d'atténuation aux changements climatiques
+  - [Article 13 nouveau](art-013.md)
+  - [Article 14 nouveau](art-014.md)
+  - [Article 15 nouveau](art-015.md)
+  - [Article 16 nouveau](art-016.md)
+- Section 1 : Du système national intégré d'informations d'émission des GES
+  - [Article 17 nouveau](art-017.md)
+  - [Article 18 nouveau](art-018.md)
+- Paragraphe unique : Du diagnostic des émissions
+  - [Article 19 nouveau](art-019.md)
+  - [Article 20 nouveau](art-020.md)
+  - [Article 21 nouveau](art-021.md)
+  - [Article 22 nouveau](art-022.md)
+  - [Article 23 nouveau](art-023.md)
+  - [Article 24 nouveau](art-024.md)
+- Section 2 : Du système national des quotas d'émission et de compensation des GES
+  - [Article 25 nouveau](art-025.md)
+  - [Article 26 nouveau](art-026.md)
+  - [Article 27 nouveau](art-027.md)
+- Titre V : Du financement
+  - [Article 28 nouveau](art-028.md)
+  - [Article 29 nouveau](art-029.md)
+  - [Article 30 nouveau](art-030.md)
+  - [Article 31 nouveau](art-031.md)
+- Titre VI : Des inspections, des contrôles, des infractions et des sanctions
+- Chapitre Ier : Des inspections et des contrôles
+  - [Article 32 nouveau](art-032.md)
+  - [Article 33 nouveau](art-033.md)
+  - [Article 34 nouveau](art-034.md)
+  - [Article 35 nouveau](art-035.md)
+  - [Article 36 nouveau](art-036.md)
+- Chapitre II : Des infractions
+  - [Article 37 nouveau](art-037.md)
+- Chapitre III : Des sanctions
+- Section 1 : Des sanctions administratives
+  - [Article 38 nouveau](art-038.md)
+  - [Article 39 nouveau](art-039.md)
+  - [Article 40 nouveau](art-040.md)
+  - [Article 41 nouveau](art-041.md)
+- Section 2 : Des sanctions pénales
+  - [Article 42 nouveau](art-042.md)
+  - [Article 43 nouveau](art-043.md)
+- Titre VII : Des dispositions transitoires, diverses et finales
+  - [Article 44 nouveau](art-044.md)
+  - [Article 45 nouveau](art-045.md)
+  - [Article 46 nouveau](art-046.md)
+  - [Article 48 nouveau](art-048.md)
+  - [Article 49 nouveau](art-049.md)
+  - [Article 50 nouveau](art-050.md)
+  - [Article 51 nouveau](art-051.md)
+  - [Article 4](art-004-2.md)
