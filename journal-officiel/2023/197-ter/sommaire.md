@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/19638-journal-officiel-n197-ter/
 
 - MINISTERE DE L'INTERIEUR — [Arrêté N° 0007/MI du 03/02/2023 portant lancement de l'appel à candidature pour le poste de Président du Bureau du Centre Gabonais des Elections](../../../arretes/2023/02/0007-mi-portant-lancement-de-l-appel-a-candidature-pour/index.md)
+- MINISTERE DE L’INTERIEUR — [Arrêté N° 0008/MI du 03/02/2023 fixant les conditions et les modalités de dépôt des dossiers de candidature au poste de Président du Bureau du Centre Gabonais des Elections](../../../arretes/2023/02/0008-mi-fixant-les-conditions-et-les-modalites-de-depot/index.md)
