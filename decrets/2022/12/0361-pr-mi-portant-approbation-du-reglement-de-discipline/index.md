@@ -1,0 +1,270 @@
+# Décret N° 0361/PR/MI du 30/12/2022 portant approbation du Règlement de Discipline Générale des Personnels des Forces de Police Nationale
+
+- Nature: Décret
+- Numéro: 0361/PR/MI
+- Date du texte: 2022-12-30
+- Autorité: MINISTERE DE L’INTERIEUR
+- Publication: Journal officiel n°198 QUATER du 2023-02-15
+- Source: https://www.journal-officiel.ga/19656-0361-pr-mi/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Titre I : Des dispositions générales
+- Titre II : De la hiérarchie du corps
+- Chapitre Ier : De la hiérarchie générale des grades
+- Chapitre II : De la hiérarchie générale des fonctions et des emplois
+- Chapitre III : Des appellations et des abréviations des grades
+- Chapitre IV : De l'exercice de l'autorité hiérarchique
+- Section 1 : Du Commandement et de la subordination
+- Section 2 : Du commandement des unités et services
+- Section 3 : De la continuité du service public
+- Section 4 : Du commandement opérationnel
+- Titre III : Des obligations et de la formation des policiers
+- Chapitre Ier : Des devoirs et des responsabilités
+- Chapitre II : De la formation
+- Titre IV : Des règles de service
+- Chapitre Ier : De la déontologie policière
+- Section 1 : De la discipline au service
+- Section 2 : De la liberté d'expression et de la liberté d'association
+- Chapitre II : De l'uniforme, de la tenue civile, du port des décorations et du port d'armes
+- Section 1 : Du port de l'uniforme
+- Section 2 : Du port de la tenue civile
+- Section 3 : Du port des décorations
+- Section 4 : De la dotation, de la détention et du port d'armes
+- Section 5 : De l'acquisition, de la détention et de l'usage des matériels
+- Chapitre III : Des règles de salut et de courtoisie
+- Section 1 : Des règles du salut
+- Section 2 : De la visite des supérieurs hiérarchiques dans les locaux de service
+- Section 3 : Des éléments du savoir-vivre
+- Chapitre IV : Du Cérémonial militaire
+- Section 1 : Du but et de l'esprit du cérémonial militaire
+- Section 2 : Des règles du cérémonial
+- Section 3 : Des prises d'armes
+- Section 4 : Des honneurs militaires
+- Section 5 : De la présentation des recrues au drapeau
+- Section 6 : De la sortie de promotion
+- Section 7 : De la prise de commandement
+- Section 8 : Des remises de décorations
+- Chapitre V : De l'organisation du travail
+- Section 1 : Des autorisations d'absence
+- Section 2 : De la correspondance administrative
+- Chapitre VI : Du mariage du policier
+- Section 1 : Du mariage des officiers et sous-officiers
+- Section 2 : Du mariage avec un étranger
+- Titre V : Du régime des récompenses
+- Chapitre Ier : De la détermination des récompenses
+- Chapitre II : Du tableau des récompenses
+- Titre VI : Des fautes et des sanctions disciplinaires
+- Chapitre Ier : Du régime des fautes
+- Chapitre II : Du régime des sanctions
+- Chapitre III : De la procédure disciplinaire
+- Section 1 : Du principe de la procédure
+- Section 2 : De l'information du policier et du droit à la défense
+- Section 3 : De la saisine des conseils
+- Section 4 : Des voies de recours
+- Titre VII : Des dispositions finales
+- Titre I : Des dispositions générales
+  - [Article 1er](art-001-2.md)
+  - [Article 2](art-002-2.md)
+- Titre II : De la hiérarchie du corps
+- Chapitre Ier : De la hiérarchie générale des grades
+  - [Article 3](art-003-2.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+- Chapitre II : De la hiérarchie générale des fonctions et des emplois
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Chapitre III : Des appellations et des abréviations des grades
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Chapitre IV : De l'exercice de l'autorité hiérarchique
+- Section 1 : Du Commandement et de la subordination
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Section 2 : Du commandement des unités et services
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Section 3 : De la continuité du service public
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Section 4 : Du commandement opérationnel
+  - [Article 25](art-025.md)
+- Titre III : Des obligations et de la formation des policiers
+- Chapitre Ier : Des devoirs et des responsabilités
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+- Chapitre II : De la formation
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Titre IV : Des règles de service
+- Chapitre Ier : De la déontologie policière
+- Section 1 : De la discipline au service
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+- Section 2 : De la liberté d'expression et de la liberté d'association
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Chapitre II : De l'uniforme, de la tenue civile, du port des décorations et du port d'armes
+  - [Article 47](art-047.md)
+- Section 1 : Du port de l'uniforme
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+- Section 2 : Du port de la tenue civile
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+- Section 3 : Du port des décorations
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+- Section 4 : De la dotation, de la détention et du port d'armes
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+- Section 5 : De l'acquisition, de la détention et de l'usage des matériels
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+- Chapitre III : Des règles de salut et de courtoisie
+  - [Article 68](art-068.md)
+- Section 1 : Des règles du salut
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+- Section 2 : De la visite des supérieurs hiérarchiques dans les locaux de service
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+- Section 3 : Des éléments du savoir-vivre
+  - [Article 73](art-073.md)
+- Chapitre IV : Du Cérémonial militaire
+- Section 1 : Du but et de l'esprit du cérémonial militaire
+  - [Article 74](art-074.md)
+- Section 2 : Des règles du cérémonial
+  - [Article 75](art-075.md)
+- Section 3 : Des prises d'armes
+  - [Article 76](art-076.md)
+- Section 4 : Des honneurs militaires
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+- Section 5 : De la présentation des recrues au drapeau
+  - [Article 81](art-081.md)
+- Section 6 : De la sortie de promotion
+  - [Article 82](art-082.md)
+- Section 7 : De la prise de commandement
+  - [Article 83](art-083.md)
+- Section 8 : Des remises de décorations
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+- Chapitre V : De l'organisation du travail
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+- Section 1 : Des autorisations d'absence
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+- Section 2 : De la correspondance administrative
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+- Chapitre VI : Du mariage du policier
+- Section 1 : Du mariage des officiers et sous-officiers
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+- Section 2 : Du mariage avec un étranger
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+- Titre V : Du régime des récompenses
+- Chapitre Ier : De la détermination des récompenses
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+- Chapitre II : Du tableau des récompenses
+  - [Article 116](art-116.md)
+- Titre VI : Des fautes et des sanctions disciplinaires
+  - [Article 117](art-117.md)
+- Chapitre Ier : Du régime des fautes
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+- Chapitre II : Du régime des sanctions
+  - [Article 120](art-120.md)
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+- Chapitre III : De la procédure disciplinaire
+- Section 1 : Du principe de la procédure
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+- Section 2 : De l'information du policier et du droit à la défense
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+- Section 3 : De la saisine des conseils
+  - [Article 136](art-136.md)
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+  - [Article 143](art-143.md)
+- Section 4 : Des voies de recours
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+- Titre VII : Des dispositions finales
+  - [Article 147](art-147.md)
+  - [Article 148](art-148.md)
