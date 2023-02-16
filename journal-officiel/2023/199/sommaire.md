@@ -1,0 +1,5 @@
+# Journal officiel n°199 du 2023-02-16
+
+Source : https://www.journal-officiel.ga/19702-journal-officiel-n199-/
+
+- PRIMATURE — [Arrêté N° 0057/PM du 15/02/2023 instituant le Concours de l'Arrondissement le plus propre, vert et résilient du Gabon et fixant sa date d'ouverture](../../../arretes/2023/02/0057-pm-instituant-le-concours-de-l-arrondissement-le/index.md)
