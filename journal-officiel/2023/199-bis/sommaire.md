@@ -1,0 +1,5 @@
+# Journal officiel n°199 BIS du 2023-02-20
+
+Source : https://www.journal-officiel.ga/19712-journal-officiel-n199-bis/
+
+- COMMISSION NATIONALE POUR LA PROTECTION DES DONNEES A CARACTERE PERSONNEL — [Délibération N° 139/CNPDCP du 12/10/2022 portant déclaration de la Société GESPARC relative à l’exploitation du système de la vidéosurveillance](../../../autres/2022/deliberation-139-cnpdcp-portant-declaration-de-la-societe-gesparc/index.md)
