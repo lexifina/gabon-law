@@ -1,0 +1,78 @@
+# Décret N° 0018/PR/MPIPPPAEA du 07/03/2023 portant réorganisation de la Zone Economiquc à Régime Privilégié de NKOK
+
+- Nature: Décret
+- Numéro: 0018/PR/MPIPPPAEA
+- Date du texte: 2023-03-07
+- Autorité: MINISTERE DE LA PROMOTION DES INVESTISSEMENTS, DES PARTENARIATS PUBLIC-PRIVE, CHARGE DE L’AMELIORATION DE L’ENVIRONNEMENT DES AFFAIRES
+- Publication: Journal officiel n°203 du 2023-03-16
+- Source: https://www.journal-officiel.ga/19754-0018-pr-mpipppaea-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+- Chapitre Ier : De la nature juridique
+  - [Article 3](art-003.md)
+- Chapitre II : Des zones d'activités
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+- Chapitre III : Du cadre institutionnel
+  - [Article 6](art-006.md)
+- Section 1 : De l'Organe d'Aménagement et de Gestion
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Section 2 : De l'Autorité Administrative
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Sous-section 1: Des services d'appui
+  - [Article 18](art-018.md)
+- Sous-section 2 : Du guichet unique
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Sous-section 3 : De l'Agence Comptable
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Sous-section 4 : Des personnels
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Section 3 : Du Comité de Suivi
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Chapitre IV : De l'admission dans la zone, du changement de régime et du retrait de l'agrément
+- Section 1 : De l'admission
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+- Section 2 : Du changement de régime
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+- Section 3 : Du retrait de l'agrément
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- Chapitre V : Des régimes applicables dans la ZIS
+- Section 1 : Du régime des changes
+  - [Article 39](art-039.md)
+- Section 2 : Du régime commercial
+  - [Article 40](art-040.md)
+- Section 3 : Du régime fiscal et douanier
+  - [Article 41](art-041.md)
+- Section 4 : Du régime social
+  - [Article 42](art-042.md)
+- Chapitre VI : Des exigences attachées aux investisseurs
+  - [Article 43](art-043.md)
+- Chapitre VII : Des dispositions transitoires diverses et finales
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
