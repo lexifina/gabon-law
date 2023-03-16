@@ -1,0 +1,5 @@
+# Journal officiel n°203 du 2023-03-16
+
+Source : https://www.journal-officiel.ga/19813-journal-officiel-n203/
+
+- MINISTERE DE L’ENSEIGNEMENT SUPERIEUR DE LA RECHERCHE SCIENTIFIQUE ET DU TRANSFERT DE TECHNOLOGIES — [Décret N° 0011/PR/MESRSTT du 07/03/2023 fixant les obligations de services des enseignants-chercheurs et des chercheurs et déterminant les conditions de rémunération des heures supplémentaires et des vacations dans les établissements d'enseignement supérieur en République Gabonaise](../../../decrets/2023/03/0011-pr-mesrstt-fixant-les-obligations-de-services-des/index.md)
