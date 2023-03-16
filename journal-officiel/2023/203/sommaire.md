@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/19813-journal-officiel-n203/
 
 - MINISTERE DE L’ENSEIGNEMENT SUPERIEUR DE LA RECHERCHE SCIENTIFIQUE ET DU TRANSFERT DE TECHNOLOGIES — [Décret N° 0011/PR/MESRSTT du 07/03/2023 fixant les obligations de services des enseignants-chercheurs et des chercheurs et déterminant les conditions de rémunération des heures supplémentaires et des vacations dans les établissements d'enseignement supérieur en République Gabonaise](../../../decrets/2023/03/0011-pr-mesrstt-fixant-les-obligations-de-services-des/index.md)
+- MINISTERE DE L’INTERIEUR — [Décret N° 0014/PR/MI du 07/03/2023 portant prorogation de la validité de la Carte Nationale d'Identité](../../../decrets/2023/03/0014-pr-mi-portant-prorogation-de-la-validite-de-la-carte/index.md)
