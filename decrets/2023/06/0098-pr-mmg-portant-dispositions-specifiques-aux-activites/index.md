@@ -1,0 +1,88 @@
+# Décret N° 0098/PR/MMG du 03/06/2023 portant dispositions spécifiques aux activités minières aurifères
+
+- Nature: Décret
+- Numéro: 0098/PR/MMG
+- Date du texte: 2023-06-03
+- Autorité: MINISTERE DES MINES ET DE LA GEOLOGIE
+- Publication: Journal officiel n°215 BIS du 2023-06-15
+- Source: https://www.journal-officiel.ga/19984-0098-pr-mmg/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : Des dispositions générales
+- Section 1 : Des définitions
+  - [Article 2](art-002.md)
+- Section 2 : Des principes
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- Chapitre II : De la recherche et de l'exploitation des gites alluvionnaires et colluvionnaires
+- Section 1 : De la superficie des permis et autorisations miniers
+  - [Article 15](art-015.md)
+- Section 2 : De l'aide-artisan minier
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Section 3 : Des coopératives minières artisanales
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Section 4 : De la redevance minière proportionnelle
+  - [Article 26](art-026.md)
+- Chapitre III : De la collecte, de la détention, de la transformation,
+  - [Article 27](art-027.md)
+- Section 1 : De la collecte et de la commercialisation
+  - [Article 28](art-028.md)
+- Section 2 : De la détention et de la transformation
+  - [Article 29](art-029.md)
+- Section 3 : De l'exportation et de l'importation
+  - [Article 30](art-030.md)
+- Chapitre IV : De la traçabilité des activités minières aurifères
+  - [Article 31](art-031.md)
+- Section 1 : De la carte d'identification
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Section 2 : Des registres
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Section 3 : De la chaine de commercialisation
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+- Chapitre V : Des mesures spéciales aux activités aurifères
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+- Chapitre VI : Du contrôle et du suivi
+  - [Article 46](art-046.md)
+- Chapitre VII : Des sanctions
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+- Chapitre VIII : Des dispositions transitoires, diverses et finales
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
