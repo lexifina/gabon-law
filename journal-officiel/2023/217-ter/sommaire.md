@@ -1,0 +1,5 @@
+# Journal officiel n°217 TER du 2023-07-04
+
+Source : https://www.journal-officiel.ga/20014-journal-officiel-n217-ter/
+
+- PARLEMENT — [Loi N° 019/2023 du 04/07/2023 portant modification de certaines dispositions de la loi organique n°029/2021 du 31 janvier 2022 relative à l’élection du Président de la République](../../../lois/2023/019-2023-portant-modification-de-certaines-dispositions-de/index.md)
