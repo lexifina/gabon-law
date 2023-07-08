@@ -1,0 +1,33 @@
+# Préambule et visas
+
+Le Ministre des Transports,
+
+Vu la Constitution ;
+
+Vu la Convention relative à l'Aviation Civile Internationale signée à Chicago le 07 décembre 1944, ensemble l'acte d'adhésion y relatif signé à Libreville le 18 janvier 1962 ;
+
+Vu le Traité de la Communauté Economique et Monétaire de l'Afrique Centrale, révisé à Yaoundé, au Cameroun, le 25 juin 2008, ensemble les actes additionnels subséquents ;
+
+Vu le Code de l'Aviation Civile des Etats membres de la Communauté Economique et Monétaire
+
+de l'Afrique Centrale (CEMAC) adopté par le Règlement n°07/12-UEAC-066-CM-23 du 22 juillet 2012 ;
+
+Vu l'ordonnance n°14/86 du 03 octobre 1986, portant création des redevances d'usage des installations aéroportuaires ;
+
+Vu la loi n°005/2008 du 11 juillet 2008 portant création, organisation et fonctionnement de l'Agence Nationale de l'Aviation Civile, en abrégé ANAC, ensemble les textes modificatifs subséquents ;
+
+Vu la loi n°023/2016 du 29 décembre 2016 portant Code de l'Aviation Civile ;
+
+Vu la loi n°038/2018 du 28 décembre 2018 portant création, attributions et organisation de l'Office National de la Sûreté et de la Facilitation des Aéroports en République Gabonaise ;
+
+Vu le décret n°0001/PR du 09 janvier 2023 portant nomination du Premier Ministre, Chef du Gouvernement ;
+
+Vu le décret n°0003/PR/PM du 9 janvier 2023 fixant la composition du Gouvernement de la République, modifié par le décret n°0046/PR/PM du 26 avril 2023 portant réaménagement du Gouvernement de la République ;
+
+Vu le Programme National de Sûreté de l'Aviation Civile adopté par le décret 00153/PR/MTL du 10 mai 2017 ;
+
+Vu la Convention de concession relative à l'aménagement, l'entretien, et l'exploitation de l'aéroport international de Libreville ;
+
+Considérant les nécessités de service ;
+
+A R R E T E :
