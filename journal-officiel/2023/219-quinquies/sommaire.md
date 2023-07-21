@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/20135-journal-officiel-n219-quinquies/
 
 - MINISTERE DU PETROLE ET DU GAZ — [Arrêté N° 000004/MPG du 21/07/2023 portant institution et délivrance de l’autorisation exclusive d’exploration valable pour les hydrocarbures liquides et gazeux dénommée « Onembe n°G4-261 »](../../../arretes/2023/07/000004-mpg-portant-institution-et-delivrance-de-l/index.md)
+- MINISTERE DU PETROLE ET DU GAZ — [Arrêté N° 000005/MPG du 21/07/2023 portant institution et délivrance de l’autorisation exclusive d’exploration valable pour les hydrocarbures liquides et gazeux dénommée « Evaro n°G4-262 »](../../../arretes/2023/07/000005-mpg-portant-institution-et-delivrance-de-l/index.md)
