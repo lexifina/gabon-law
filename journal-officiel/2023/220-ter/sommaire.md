@@ -1,0 +1,6 @@
+# Journal officiel n°220 TER du 2023-07-27
+
+Source : https://www.journal-officiel.ga/20161-journal-officiel-n220-ter/
+
+- PARLEMENT — [Loi N° 012/2023 du 18/08/2023 portant réglementation du secteur Électricité](../../../lois/2023/012-2023-portant-reglementation-du-secteur-electricite/index.md)
+- PARLEMENT — [Loi N° 011/2023 du 19/07/2023 portant réglementation du secteur Eau](../../../lois/2023/011-2023-portant-reglementation-du-secteur-eau/index.md)
