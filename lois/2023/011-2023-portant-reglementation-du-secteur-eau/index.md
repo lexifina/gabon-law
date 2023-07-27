@@ -1,0 +1,251 @@
+# Loi N° 011/2023 du 19/07/2023 portant réglementation du secteur Eau
+
+- Nature: Loi
+- Numéro: 011/2023
+- Date du texte: 2023-07-19
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°220 TER du 2023-07-27
+- Source: https://www.journal-officiel.ga/20162-011-2023-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- TITRE I : DES DISPOSITIONS GENERALES
+- Chapitre Ier : De l'objet
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Chapitre II : Des définitions
+  - [Article 11](art-011.md)
+- TITRE II : DU CADRE INSTITUTIONNEL, DE LA GOUVERNANCE ET DU REGLEMENT DES SERVICES
+- Chapitre Ier : De la composition du cadre institutionnel
+  - [Article 12](art-012.md)
+- Section 1 : Du Ministère
+  - [Article 13](art-013.md)
+- Section 2 : De l'organe de régulation
+  - [Article 14](art-014.md)
+- Section 3 : Des collectivités locales
+  - [Article 15](art-015.md)
+- Section 4 : Des organismes sous tutelle
+  - [Article 16](art-016.md)
+- Section 5 : Des autres acteurs
+  - [Article 17](art-017.md)
+- Chapitre II : De la gouvernance
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Chapitre III : Du règlement des services
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- TITRE III : DE LA DOMANIALITE PUBLIQUE DE L'EAU
+- Chapitre Ier : De la composition et de l'exploitation du domaine public de l'eau
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Chapitre II : De l'affectation du domaine public de l'eau
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- TITRE IV: DE LA GESTION DES RESSOURCES EN EAU
+- Chapitre Ier : Des unités de gestion
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Chapitre II : Des eaux transfrontalières
+  - [Article 42](art-042.md)
+- Chapitre III : De la protection des ressources en eau
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Chapitre IV: de l'assainissement des eaux usées
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+- Section 1 : Des effluents d'origine domestique
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+- Section 2 : Des effluents d'origine pluviale
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+- Section 3 : Des effluents d'origine industrielle, hospitalière et des pompes funèbres
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+- Section 4 : Du traitement de boues de vidange
+  - [Article 62](art-062.md)
+- TITRE V : DU SERVICE PUBLIC DE L'EAU
+- Chapitre Ier : Des dispositions générales
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Chapitre II : Des conventions
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+- Chapitre III : Des activités relatives au service public de l'Eau
+  - [Article 76](art-076.md)
+- Section 1 : De la production et du transport
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+- Section II : De la distribution
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- Section 3 : De la commercialisation
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+- Section 4 : De l'épuration des eaux usées
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+- Chapitre IV : Des régimes des activités du secteur de l’Eau
+  - [Article 91](art-091.md)
+- Section 1 : Du régime de la convention
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+- Section 2 : Du régime de l'autorisation
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+- Section 3 : Du régime de la déclaration
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+- Section 4 : Du régime de liberté
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+- Section 5 : Du régime de l'agrément
+  - [Article 103](art-103.md)
+- Section 6 : Du régime de l'accord d'investissement direct
+  - [Article 104](art-104.md)
+- Section 7 : Des dispositions relatives aux titulaires de conventions d'agréments, d'autorisations et de déclarations
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+- Chapitre V : Des installations et matériels hydrauliques
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+- Chapitre VI : De la tarification du service public de l'eau
+- Section 1 : Des règles tarifaires
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+- Section 2 : Du Fonds d'Appui du Secteur de l'Eau
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+  - [Article 121](art-121.md)
+- TITRE VI : DES EAUX CONDITIONNEES ET DES AUTRES UTILISATIONS DE L'EAU
+- Chapitre Ier : Des eaux conditionnées
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+- Chapitre II : Des autres utilisations de l'eau
+- Section 1 : Des utilisations de l'eau pour l'agriculture, l'élevage, la pêche et l'aquaculture
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+- Section 2 : De l'utilisation pour l'industrie
+  - [Article 130](art-130.md)
+- Section 3 : De l'utilisation pour l'hydroélectricité
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+- TITRE VII : DE LA QUALITE, DE L'HYGIENE, DE LA SANTE, DE LA SECURITE, DE LA PROTECTION DE L'ENVIRONNEMENT, DE LA RESPONSABILITE CIVILE INDUSTRIELLE ET DE LA RESPONSABILITE SOCIETALE DES ENTREPRISES
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+- TITRE VIII : DE LA FORMATION, DE L'EMPLOI DES NATIONAUX ET DES PROGRAMMES D'EXPERTISE TECHNIQUE
+  - [Article 136](art-136.md)
+- TITRE IX : DE LA PROTECTION DES CONSOMMATEURS
+  - [Article 137](art-137.md)
+- TITRE X : DU REGIME FISCAL, DOUANIER ET DES AUTRES DISPOSITIONS FINANCIERES
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+- TITRE XI : DU CONTROLE, DES MANQUEMENTS, DES SANCTIONS ET DU REGLEMENT DES DIFFERENDS
+- Chapitre Ier : Du contrôle
+  - [Article 143](art-143.md)
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+  - [Article 147](art-147.md)
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+- Chapitre II : De la lutte contre la pollution des eaux
+  - [Article 151](art-151.md)
+- Chapitre III : Des infractions et des sanctions
+- Section 1 : Des infractions et des sanctions administratives
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+- Section 2 : Des infractions et des sanctions pénales
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+  - [Article 157](art-157.md)
+  - [Article 158](art-158.md)
+  - [Article 159](art-159.md)
+  - [Article 160](art-160.md)
+  - [Article 161](art-161.md)
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+  - [Article 164](art-164.md)
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+- Chapitre IV : Du règlement des différends
+  - [Article 169](art-169.md)
+- TITRE XII : DES DISPOSITIONS TRANSITOIRES, DIVERSES ET FINALES
+- Chapitre Ier : Des dispositions transitoires
+  - [Article 170](art-170.md)
+  - [Article 171](art-171.md)
+- Chapitre II : Des dispositions diverses et finales
+  - [Article 172](art-172.md)
+  - [Article 173](art-173.md)
+  - [Article 174](art-174.md)
+  - [Article 175](art-175.md)
+  - [Article 176](art-176.md)
