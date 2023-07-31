@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/20186-journal-officiel-n220-sexies/
 
 - MINISTERE DU COMMERCE, DES PETITES ET MOYENNES ENTREPRISES, CHARGE DE L'ENTREPRENEURIAT NATIONAL ET DE L'ECONOMIE SOCIALE — [Arrêté N° 000706/MCPMEENES du 27/07/2023 accordant une dispense à la succursale DENYS conformément à l'article 120 de l'Acte Uniforme OHADA relatif au droit des sociétés commerciales et du groupement d'intérêt économique](../../../arretes/2023/07/000706-mcpmeenes-accordant-une-dispense-a-la-succursale-denys/index.md)
 - PARLEMENT — [Loi N° 009/2023 du 24/07/2023 fixant le régime applicable aux contrats d'agrégation](../../../lois/2023/009-2023-fixant-le-regime-applicable-aux-contrats-d/index.md)
+- PARLEMENT — [Loi N° 13/2023 du 24/07/2023 relative au Domaine Routier National](../../../lois/2023/13-2023-relative-au-domaine-routier-national/index.md)
