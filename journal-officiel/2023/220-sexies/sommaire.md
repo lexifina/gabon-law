@@ -1,0 +1,5 @@
+# Journal officiel n°220 SEXIES du 2023-07-31
+
+Source : https://www.journal-officiel.ga/20186-journal-officiel-n220-sexies/
+
+- MINISTERE DU COMMERCE, DES PETITES ET MOYENNES ENTREPRISES, CHARGE DE L'ENTREPRENEURIAT NATIONAL ET DE L'ECONOMIE SOCIALE — [Arrêté N° 000706/MCPMEENES du 27/07/2023 accordant une dispense à la succursale DENYS conformément à l'article 120 de l'Acte Uniforme OHADA relatif au droit des sociétés commerciales et du groupement d'intérêt économique](../../../arretes/2023/07/000706-mcpmeenes-accordant-une-dispense-a-la-succursale-denys/index.md)
