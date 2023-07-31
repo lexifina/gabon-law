@@ -1,0 +1,74 @@
+# Loi N° 13/2023 du 24/07/2023 relative au Domaine Routier National
+
+- Nature: Loi
+- Numéro: 13/2023
+- Date du texte: 2023-07-24
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°220 SEXIES du 2023-07-31
+- Source: https://www.journal-officiel.ga/20188-13-2023-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- TITRE I : DES DISPOSITIONS GENERALES
+- Chapitre Ier : Des définitions
+  - [Article 2](art-002.md)
+- Chapitre II : De la classification des voies publiques
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Chapitre III : De la délimitation des voies publiques
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- TITRE II : DE L'ADMINISTRATION DU DOMAINE ROUTIER NATIONAL
+- Chapitre Ier : Des personnes compétentes pour administrer
+  - [Article 16](art-016.md)
+- Chapitre II : Des principes généraux régissant l'utilisation des voies publiques
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Chapitre III : Des règles particulières d'utilisation et de protection des voies publiques
+- Section 1 : De l'utilisation des voies publiques par les véhicules
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Section 2 : De l'occupation privative temporaire du domaine public routier
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Section 3 : De la protection des voies publiques
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+- Chapitre IV : Du classement et du déclassement des routes
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+- TITRE III : DES DISPOSITIONS PENALES
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+- TITRE IV : DES DISPOSITIONS FINALES
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
