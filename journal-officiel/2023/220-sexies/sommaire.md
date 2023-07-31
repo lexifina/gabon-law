@@ -7,3 +7,4 @@ Source : https://www.journal-officiel.ga/20186-journal-officiel-n220-sexies/
 - PARLEMENT — [Loi N° 13/2023 du 24/07/2023 relative au Domaine Routier National](../../../lois/2023/13-2023-relative-au-domaine-routier-national/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0192/PR du 24/07/2023 portant promulgation de la loi n°009/2023 fixant le régime applicable aux contrats d'agrégation](../../../decrets/2023/07/0192-pr-portant-promulgation-de-la-loi-n-009-2023-fixant/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0193/PR du 24/07/2023 portant promulgation de la loi n°013/2023 relative au Domaine Routier National](../../../decrets/2023/07/0193-pr-portant-promulgation-de-la-loi-n-013-2023/index.md)
+- Ministère de la Santé et des Affaires Sociales — [Décret N° 0194/PR/MSAS du 24/07/2023 relatif à l'évacuation sanitaire locale en République Gabonaise](../../../decrets/2023/07/0194-pr-msas-relatif-a-l-evacuation-sanitaire-locale-en/index.md)
