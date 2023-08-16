@@ -1,0 +1,59 @@
+# Loi N° 016/2023 du 08/08/2023 portant statut de l'artiste et de l'acteur culturel en République Gabonaise
+
+- Nature: Loi
+- Numéro: 016/2023
+- Date du texte: 2023-08-08
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°223 BIS du 2023-08-16
+- Source: https://www.journal-officiel.ga/20230-016-2023-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des dispositions générales
+- Chapitre Ier : Des principes
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Chapitre II: Des définitions
+  - [Article 4](art-004.md)
+- Chapitre III : Des domaines artistiques et des catégories d'artistes
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Chapitre IV: Du registre national de l'artiste et de l'acteur culturel
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Titre II : De l'activité artistique
+- Chapitre Ier : De l'accès à l'activité artistique
+  - [Article 11](art-011.md)
+- Chapitre II : De l'acteur culturel, de l'agent artistique et du diffuseur
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Titre III : De l'engagement contractuel et des dispositions sociales
+- Chapitre Ier : De la nature de l'engagement et desrevenus
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- Chapitre II : De la protection sociale de l'artiste et de l'acteur culturel
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Titre IV: Des dispositions fiscales
+- Chapitre Ier : Des dispositions fiscales
+  - [Article 24](art-024.md)
+- Titre V : Des droits et obligations de l'artiste et de l'acteur culturel
+- Chapitre Ier : Des droits de l'artiste et de l'acteur culturel
+  - [Article 25](art-025.md)
+- Chapitre II : Des sanctions disciplinaires et pénales
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Titre VII : Des dispositions finales
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
