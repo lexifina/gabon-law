@@ -1,0 +1,227 @@
+# Loi N° 012/2023 du 18/08/2023 portant réglementation du secteur Électricité
+
+- Nature: Loi
+- Numéro: 012/2023
+- Date du texte: 2023-08-18
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°220 TER du 2023-07-27
+- Source: https://www.journal-officiel.ga/20163-012-2023-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- TITRE I : DES DISPOSITIONS GENERALES
+- Chapitre Ier : De l'objet
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Chapitre II : Des définitions
+  - [Article 4](art-004.md)
+- TITRE II : DU CADRE INSTITUTIONNEL, DE LA GOUVERNANCE ET DU REGLEMENT DES SERVICES
+- Chapitre Ier : De la composition du cadre institutionnel
+  - [Article 5](art-005.md)
+- Section 1 : Du Ministère
+  - [Article 6](art-006.md)
+- Section 2 : De l'organe de régulation
+  - [Article 7](art-007.md)
+- Section 3 : Des collectivités locales
+  - [Article 8](art-008.md)
+- Section 4 : Des organismes sous tutelle
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Section 5 : Des autres acteurs
+  - [Article 11](art-011.md)
+- Chapitre II : De la gouvernance
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- Chapitre III : Du règlement des services
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- TITRE III : DU SERVICE PUBLIC DE L'ENERGIE ELECTRIQUE
+- Chapitre Ier : De la définition et de la gestion du service public de l'Electricité
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Chapitre II : De la délimitation et de l'exploitation du domaine public
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+- Chapitre III : Des conventions
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+- TITRE IV : DES ACTIVITES LIEES AU SECTEUR DE L'ELECTRICITE
+  - [Article 35](art-035.md)
+- Chapitre Ier : Dispositions communes
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Chapitre II : De la production
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- Chapitre III : Du transport
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+- Section 1 : De l'exploitation des équipements
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+- Section 2 : Du dispatching
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+- Section 3 : De l'importation
+  - [Article 52](art-052.md)
+- Section 4 : De l'exportation
+  - [Article 53](art-053.md)
+- Section 5 : Du transit
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+- Chapitre IV: De la distribution
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+- Chapitre V : De la commercialisation
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+- Chapitre VI : Des régimes des activités
+  - [Article 62](art-062.md)
+- Section 1 : Du régime de la convention
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+- Section 2 : Du régime de l'autorisation
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+- Section 3 : Du régime de la déclaration
+  - [Article 71](art-071.md)
+- Section 4 : Du régime de la liberté
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Section 5 : Du régime de l'agrément
+  - [Article 74](art-074.md)
+- Section 6 : De l'accord d'investissement direct
+  - [Article 75](art-075.md)
+- Chapitre VII : Des dispositions applicables aux titulaires des conventions, agréments, accords d'investissement, d'autorisation et de déclaration
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+- TITRE V : DES CONDITIONS D'EXERCICE DES ACTIVITES DU SECTEUR DE L'ELECTRICITE
+- Chapitre Ier : Des règles communes aux autorisations et aux conventions
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+- Chapitre II : Des règles spécifiques aux autorisations
+  - [Article 86](art-086.md)
+- Chapitre III : Des règles spécifiques aux conventions
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+- TITRE VI : DE L'ELECTRIFICATION RURALE, PERIURBAINE, ET DES ENERGIES RENOUVELABLES
+- Chapitre Ier : Electrification rurale et périurbaine
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+- Chapitre II : Des énergies nouvelles et renouvelables
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+- TITRE VII : DE LA MAITRISE DE L'ENERGIE ELECTRIQUE ET DES INSTALLATIONS ELECTRIQUES INTERIEURES
+- Chapitre Ier : De la maitrise de l'énergie
+  - [Article 99](art-099.md)
+- Chapitre II : Du bilan carbone et du bilan énergétique
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+- Chapitre III : De la sécurisation des installations électriques
+- Section 1 : Des installations électriques intérieures et des matériels électriques
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+- Section 2 : De la sécurité et de la protection des ouvrages et équipements
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+- TITRE VIII : DE LA REGULATION DES TARIFS ET DU FINANCEMENT DU SECTEUR
+- Chapitre Ier : De la régulation des tarifs
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+- Chapitre II : Du financement du secteur
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+- TITRE IX : DE LA QUALIIE, DE L'HYGIENE, DE LA SAN TE, t, DE LA SECURI DE LA PROTECTION DE L'ENVIRONNEMENT, DE LA RESPONSABILITE CIVILE INDUSTRIELLE ET DE LA RESPONSABILTIE SOCIETALE DES ENTREPRISES
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+- TITRE X : DE LA FISCALITE
+- Chapitre Ier : Régime fiscal, douanier et dispositions financières
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+- TITRE XI : DU CONTROLE, DES MANQUEMENTS, DES SANCTIONS ET DU REGLEMENT DES DIFFERENDS
+- Chapitre Ier : Du contrôle
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+- Chapitre II : Des infractions et des sanctions
+- Section 1 : Des infractions et des sanctions administratives
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+- Section 2 : Des infractions et sanctions pénales
+  - [Article 136](art-136.md)
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+  - [Article 143](art-143.md)
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+- Chapitre III : Du règlement des différends
+  - [Article 146](art-146.md)
+- TITRE XII: DES DISPOSITIONS TRANSITOIRES, DIVERSES ET FINALES
+- Chapitre Ier : Des dispositions transitoires
+  - [Article 147](art-147.md)
+  - [Article 148](art-148.md)
+- Chapitre II : Des dispositions diverses et finales
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
