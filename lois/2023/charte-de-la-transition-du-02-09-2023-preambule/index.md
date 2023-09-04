@@ -1,0 +1,86 @@
+# Charte de la Transition N° Charte de la Transition du 02/09/2023 PRÉAMBULE
+
+- Nature: Charte de la Transition
+- Numéro: Charte
+- Autorité: PRESIDENCE DE LA TRANSITION
+- Publication: Journal officiel n°225 Bis Spécial du 2023-09-04
+- Source: https://www.journal-officiel.ga/20264-charte-de-la-transition/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- TITRE I : VALEURS, PRINCIPES ET MISSIONS DE LA TRANSITION
+- CHAPITRE I : DES VALEURS ET DES PRINCIPES
+  - [Article 1er](art-001.md)
+- CHAPITRE II : DES MISSIONS
+  - [Article 2](art-002.md)
+- CHAPITRE III : DE L'ETAT ET DE LA SOUVERAINETE
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- CHAPITRE IV : DES LIBERTES, DEVOIRS ET DROITS FONDAMENTAUX
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- TITRE II : DES ORGANES DE LA TRANSITION
+  - [Article 34](art-034.md)
+- CHAPITRE I : DU PRESIDENT DE LA TRANSITION
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- CHAPITRE II : DU CONSEIL NATIONAL DE LA TRANSITION
+  - [Article 42](art-042.md)
+- CHAPITRE III : DU GOUVERNEMENT DE LA TRANSITION
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+- CHAPITRE IV : DU PARLEMENT DE LA TRANSITION
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+- CHAPITRE V : DE LA COUR CONSTITUTIONNELLE DE LA
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+- CHAPITRE VI : DES AUTRES DISPOSITIONS
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+- TITRE IV : DE LA REVISION DE LA CHARTE DE LA TRANSITION
+  - [Article 58](art-058.md)
+- TITRE V : DISPOSITIONS TRANSITOIRES ET FINALES
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
