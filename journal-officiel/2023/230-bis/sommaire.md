@@ -1,0 +1,5 @@
+# Journal officiel n°230 BIS du 2023-10-09
+
+Source : https://www.journal-officiel.ga/20365-journal-officiel-n230-bis/
+
+- PRESIDENCE DE LA TRANSITION — [Décret N° 0019/PT/PR du 08/10/2023 portant modification du décret n°0017/PT/PR du 06 octobre 2023 portant nomination des membres du Sénat de la Transition](../../../decrets/2023/10/0019-pt-pr-portant-modification-du-decret-n-0017-pt-pr-du-06/index.md)
