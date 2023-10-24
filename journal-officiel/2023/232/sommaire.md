@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/20380-journal-officiel-n232/
 
 - MINISTERE DE L'ECONOMIE ET DES PARTICIPATIONS — [Décret N° 0019/PR/MEP du 18/10/2023 portant modification de certaines dispositions du décret n°0422/PR/MDDEPIP du 09 août 2016 portant réorganisation de la Direction Générale des Douanes et Droits Indirects, modifié par le décret n°00387/PR/MER du 13 octobre 2020](../../../decrets/2023/10/0019-pr-mep-portant-modification-de-certaines-dispositions-du/index.md)
+- MINISTERE DE L'ECONOMIE ET DES PARTICIPATIONS — [Décret N° 0021/PR/MEP du 18/10/2023 portant modification de certaines dispositions du décret n°0122/PR/MECIT du 28 février 2012 portant réorganisation de la Direction Générale des Impôts](../../../decrets/2023/10/0021-pr-mep-portant-modification-de-certaines-dispositions-du/index.md)
