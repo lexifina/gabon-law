@@ -1,0 +1,15 @@
+# Délibération N° 016/CNPDCP du 28/03/2023 portant déclaration de la Banque Internationale pour le Commerce et l’Industrie du Gabon relative a la gestion du fichier clients, au contrôle d’accès du personnel et a l’exploitation du système de la vidéosurveillance
+
+- Nature: Délibération
+- Numéro: 016/CNPDCP
+- Date du texte: 2023-03-28
+- Autorité: COMMISSION NATIONALE POUR LA PROTECTION DES DONNEES A CARACTERE PERSONNEL
+- Publication: Journal officiel n°233 du 2023-11-01
+- Source: https://www.journal-officiel.ga/20391-016-cnpdcp-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
