@@ -1,0 +1,13 @@
+# Signatures
+
+Fait à Libreville, le 02 novembre 2023
+
+Par le Président de la Transition,
+
+Chef de l’Etat
+
+Général de Brigade
+
+Brice Clotaire OLIGUI NGUEMA
+
+<section class="
