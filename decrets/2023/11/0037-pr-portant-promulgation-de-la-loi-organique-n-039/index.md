@@ -1,0 +1,13 @@
+# Décret N° 0037/PR du 02/11/2023 portant promulgation de la loi organique n°039/2023 portant modification de certaines dispositions de la loi organique n°016/2001 du 31 décembre 2001 portant Code Forestier
+
+- Nature: Décret
+- Numéro: 0037/PR
+- Date du texte: 2023-11-02
+- Autorité: PRESIDENCE DE LA TRANSITION
+- Publication: Journal officiel n°234 BIS du 2023-11-08
+- Source: https://www.journal-officiel.ga/20411-0037-pr-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
