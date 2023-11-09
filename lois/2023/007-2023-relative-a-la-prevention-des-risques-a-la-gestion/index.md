@@ -1,0 +1,221 @@
+# Loi N° 007/2023 du 02/11/2023 relative à la prévention des risques, à la gestion des catastrophes et des crises humanitaires en République Gabonaise
+
+- Nature: Loi
+- Numéro: 007/2023
+- Date du texte: 2023-11-02
+- Autorité: PARLEMENT DE LA TRANSITION
+- Publication: Journal officiel n°234 TER du 2023-11-09
+- Source: https://www.journal-officiel.ga/20419-007-2023-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des dispositions générales
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Chapitre Ier : Des définitions
+  - [Article 4](art-004.md)
+- Chapitre II : Des responsabilités
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Chapitre III : Des obligations et devoirs en matière de protection civile
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Chapitre IV : Des responsabilités des acteurs de protection civile
+  - [Article 12](art-012.md)
+- Titre II : Du cadre institutionnel, des acteurs, des outils, des instruments communs et des activités de promotion en matière de protection civile
+- Chapitre Ier : Du cadre institutionnel
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Chapitre II : Des acteurs
+  - [Article 16](art-016.md)
+- Chapitre III : Des outils et des instruments communs
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Chapitre IV : Des activités de promotion, de recherche, d'éducation, de renforcement de capacités, de formation et de sensibilisation
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Titre III : De la prévention des risques de catastrophe et des crises humanitaires
+- Chapitre Ier : De la prévention des risques naturels
+  - [Article 30](art-030.md)
+- Section 1 : Des outils et des instruments spécifiques de prévention des risques
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+- Section 2 : Des mesures de prévention
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Section 3 : Des mesures spécifiques de prévention des inondations
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- Section 4 : Les modalités d'élaboration et d'application des Plans de Prévention des Risques
+  - [Article 39](art-039.md)
+- Sous-section 1 : De l'élaboration des plans de prévention des risques
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+- Sous-section 2 : De la réglementation des activités dans les zones et les espaces exposés aux risques
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+- Sous-section 3 : De la mise en œuvre des plans de prévention des risques
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+- Sous-section 4 : De la réglementation des activités dans les zones et les espaces exposés aux risques
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+- Section 4 : De la protection de certaines zones soumises à des contraintes environnementales
+  - [Article 56](art-056.md)
+- Chapitre II : Des risques technologiques
+  - [Article 57](art-057.md)
+- Section 1 : De l'information du public
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+- Section 2 : De l'urbanisation autour des établissements industriels à risques technologiques
+  - [Article 61](art-061.md)
+- Section 3 : Des plans de prévention des risques technologiques
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Section 4 : De la sécurité du personnel des établissements industriels
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+- Section 5 : De l'indemnisation des victimes de catastrophes technologiques
+- Sous-section 1 : De la responsabilité de l'Etat
+  - [Article 77](art-077.md)
+- Sous-section 2 : De la responsabilité des assureurs en matière de risques de catastrophes technologiques et autres mécanismes de partage des risques
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+- Section 6 : Des sanctions administratives
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+- Section 7 : Des dispositions applicables aux catastrophes technologiques
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- Chapitre III : Des risques bâtimentaires et aménagement du territoire
+- Section 1 : Des établissements recevant le public
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+- Section 2 : Des Immeubles de Grande Hauteur
+  - [Article 90](art-090.md)
+- Section 3 : Du respect des normes de construction
+  - [Article 91](art-091.md)
+- Titre IV : De la gestion des catastrophes et crises humanitaires
+- Chapitre Ier : Des dispositions communes
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+- Chapitre II : De l'organisation des secours d'urgence
+  - [Article 98](art-098.md)
+- Section 1 : Du partage des responsabilités
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+- Section 2 : Des modalités d'élaboration et de mise en application des plans de contingence
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+- Chapitre III : De l'organisation de l'assistance humanitaire
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+- Chapitre IV : De la conduite du rétablissement
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+- Chapitre V : De la réquisition
+  - [Article 111](art-111.md)
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+- Chapitre VI : Du déplacement et de la réinstallation des personnes sinistrées
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+- Chapitre VII : De l'indemnisation en matière de risques de catastrophes
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+- Titre V : De la coopération internationale
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+- Titre VI : Des dispositions pénales
+- Chapitre Ier : De la constatation des infractions, de la transaction et des poursuites
+- Section 1 : De la constatation des infractions
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+  - [Article 136](art-136.md)
+- Section 2 : De la transaction
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+- Section 3 : Des poursuites
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+- Chapitre II : Des infractions et des sanctions
+- Section 1 : Des infractions
+  - [Article 142](art-142.md)
+- Section 2 : Des sanctions
+  - [Article 143](art-143.md)
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+  - [Article 147](art-147.md)
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+- Titre VII : Des dispositions diverses et finales
+  - [Article 156](art-156.md)
+  - [Article 157](art-157.md)
+  - [Article 158](art-158.md)
