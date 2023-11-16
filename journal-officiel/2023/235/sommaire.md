@@ -1,0 +1,5 @@
+# Journal officiel n°235 du 2023-11-16
+
+Source : https://www.journal-officiel.ga/20429-journal-officiel-n235-/
+
+- MINISTERE DE L'ENSEIGNEMENT SUPERIEUR, DE LA RECHERCHE SCIENTIFIQUE ET DE L'INNOVATION TECHNOLOGIQUE — [Arrêté N° 000008/MCPMEPMIAGR du 07/11/2023 accordant une dispense à la succursale NORDEN TRANSSHIPMENT SERVICES GABON conformément à l'article 120 de l'Acte Uniforme OHADA relatif au droit des sociétés commerciales et du groupement d'intérêt économique](../../../arretes/2023/11/000008-mcpmepmiagr-accordant-une-dispense-a-la-succursale-norden/index.md)
