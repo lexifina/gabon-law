@@ -1,0 +1,203 @@
+# Résolution N° Seconde session ordinaire 2023 du 09/11/2023 portant règlement de l’Assemblée Nationale de la Transition
+
+- Nature: Résolution
+- Numéro: Seconde
+- Autorité: ASSEMBLEE NATIONALE DE LA TRANSITION
+- Publication: Journal officiel n°236 TER du 2023-11-28
+- Source: https://www.journal-officiel.ga/20458-seconde-session-ordinaire-2023/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Titre I : Organisation et fonctionnement de l’Assemblée Nationale de la Transition
+- Chapitre I : Organes de l’Assemblée Nationale de la Transition
+  - [Article 5](art-005.md)
+- Section 1 : Bureau de l’Assemblée Nationale de la Transition
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- Section 2 : Conférence des présidents
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Section 3 : Commissions Générales Permanentes
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Section 4 : Séance plénière
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+- Chapitre II : Fonctionnement de l’Assemblée Nationale de la Transition
+- Section 1 : Régime des sessions
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+- Section 2 : Autonomie administrative et financière
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Section 3 : Publicité des séances
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+- Section 4 : Excuses
+  - [Article 44](art-044.md)
+- Section 5 : Tenue des séances
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+- Section 6 : Modes de votation
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+- Section 7 : Discipline
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Section 8 : Immunité
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+- Titre II : Procédure législative
+- Chapitre I : Dépôt des projets, des propositions de loi et de résolutions
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+- Chapitre II : Travaux législatifs des commissions
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+- Chapitre III : Exercice du droit d’amendement
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+- Chapitre IV : Ordre du jour de l’Assemblée
+  - [Article 91](art-091.md)
+- Chapitre V : Débats
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+- Chapitre VI : Rapports avec le Sénat de la Transition
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+- Chapitre VII : Procédure de révision de la Charte de la Transition et de la Constitution du 26 mars 1991
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+- Titre III : Contrôle parlementaire et évaluation du plan d’actions et de la feuille de route de la transition
+- Chapitre I : Présentation du plan d’actions et de la feuille de route du gouvernement de la transition
+  - [Article 112](art-112.md)
+- Chapitre II : Messages et communications
+  - [Article 113](art-113.md)
+- Chapitre III : Motions de censure, interpellations, questions écrites, orales et d’actualité
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+- Chapitre IV : Commissions d’enquête et commissions de contrôle
+  - [Article 121](art-121.md)
+- Chapitre V : Information des commissions
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+- Chapitre VI : Contrôle budgétaire
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+- Chapitre VII : Evaluation du plan d’actions et de la feuille de route de la transition
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+  - [Article 136](art-136.md)
+- Chapitre VIII : Mise en jeu de la responsabilité du Gouvernement de la Transition
+  - [Article 137](art-137.md)
+- Titre IV : Révision du Règlement de l’Assemblée Nationale de la Transition
+  - [Article 138](art-138.md)
+- Titre V : Dispositions diverses
+- Chapitre I : Avantages et attributs des Députes
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+  - [Article 143](art-143.md)
+- Chapitre II : Règlement administratif et cérémonial
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+- Chapitre III : Relations internationales et interparlementaires
+  - [Article 147](art-147.md)
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+- Titre VI : Dispositions transitoires et finales
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+  - [Article 155](art-155.md)
