@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/20608-journal-officiel-n3-bis/
 
 - PARLEMENT DE LA TRANSITION — [Loi N° 007/2023 du 16/01/2024 autorisant le Président de la République à légiférer par ordonnances pendant l'intersession parlementaire](../../../lois/2024/007-2023-autorisant-le-president-de-la-republique-a/index.md)
+- PRESIDENCE DE LA TRANSITION — [Décret N° 0033/PR du 16/01/2024 portant promulgation de la loi n°007/2023 autorisant le Président de la Transition, Président de la République, Chef de l'Etat à légiférer par ordonnances pendant l'intersession parlementaire](../../../decrets/2024/01/0033-pr-portant-promulgation-de-la-loi-n-007-2023/index.md)
