@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/20696-journal-officiel-n5-bis/
 
 - AUTORITE POUR LA PROTECTION DES DONNEES PERSONNELLES ET DE LA VIE PRIVEE — [Délibération N° 003/APDPVP du 09/10/2023 portant déclaration de la Société DAVUM GABON relative à la gestion des fichiers du personnel et des clients](../../../autres/2023/deliberation-003-apdpvp-portant-declaration-de-la-societe-davum-gabon/index.md)
+- AUTORITE POUR LA PROTECTION DES DONNEES PERSONNELLES ET DE LA VIE PRIVEE — [Délibération N° 004/APDPVP du 09/10/2023 portant déclaration de la Société BLE DORE relative à l’exploitation du système de la vidéosurveillance](../../../autres/2023/deliberation-004-apdpvp-portant-declaration-de-la-societe-ble-dore/index.md)
