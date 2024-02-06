@@ -1,0 +1,5 @@
+# Journal officiel n°5 BIS du 2024-02-06
+
+Source : https://www.journal-officiel.ga/20696-journal-officiel-n5-bis/
+
+- AUTORITE POUR LA PROTECTION DES DONNEES PERSONNELLES ET DE LA VIE PRIVEE — [Délibération N° 003/APDPVP du 09/10/2023 portant déclaration de la Société DAVUM GABON relative à la gestion des fichiers du personnel et des clients](../../../autres/2023/deliberation-003-apdpvp-portant-declaration-de-la-societe-davum-gabon/index.md)
