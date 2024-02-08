@@ -1,0 +1,149 @@
+# Décret N° 0051/PR/MCP du 07/02/2024 fixant le régime général des pensions de l'État
+
+- Nature: Décret
+- Numéro: 0051/PR/MCP
+- Date du texte: 2024-02-07
+- Autorité: MINISTERE DES COMPTES PUBLICS
+- Publication: Journal officiel n°6 TER du 2024-02-08
+- Source: https://www.journal-officiel.ga/20652-0051-pr-mcp-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : Des dispositions générales
+- Section 1 : Des définitions
+  - [Article 2](art-002.md)
+- Section 2 : Des assujettis au régime général des pensions de l'État
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Chapitre II : Du financement du régime général des pensions de l'État
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Chapitre III : De la constitution du droit à pension
+- Section 1 : Du droit constitué
+  - [Article 17](art-017.md)
+- Section 2 : De la constitution du droit par les services effectifs
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Section 3 : Des bonifications
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Sous-section 1 : De l'ouverture du droit à pension
+  - [Article 29](art-029.md)
+- Sous-section 2 : Du rachat des cotisations pour pension
+  - [Article 30](art-030.md)
+- Section 4 : De la coordination des carrières
+  - [Article 31](art-031.md)
+- Chapitre IV : De la liquidation de la pension
+  - [Article 32](art-032.md)
+- Section 1 : De la détermination des annuités
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Section 2 : De la détermination de la base de liquidation
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Section 3 : Du minimum garanti
+  - [Article 38](art-038.md)
+- Chapitre V : De la jouissance de la pension
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Chapitre VI : De l'invalidité et de l'incapacité
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+- Section 1 : De l'incapacité totale due à une invalidité totale
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+- Section 2 : De l'incapacité totale ou partielle due à une invalidité partielle
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+- Chapitre VII : De la réversion au profit des ayants cause
+  - [Article 53](art-053.md)
+- Section 1 : De la pension de conjoint survivant
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+- Section 2 : De la pension d'ascendant survivant
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+- Section 3 : De la pension d'orphelin
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+- Chapitre VIII : De la concession, de la révision, de la revalorisation, de la déchéance et de la suspension
+- Section 1 : De la concession de la pension et de la rente d'invalidité
+  - [Article 67](art-067.md)
+- Section 2 : De la révision de la pension de retraite ou de la rente d'invalidité
+  - [Article 68](art-068.md)
+- Section 3 : De la revalorisation
+  - [Article 69](art-069.md)
+- Section 4 : De la déchéance des droits à pension ou de la rente d'invalidité
+  - [Article 70](art-070.md)
+- Section 5 : De la suspension du droit à pension ou à une rente d'invalidité
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+- Chapitre IX : Du cumul
+- Section 1 : Du cumul d'une pension et d'une rémunération d'activité
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+- Section 2 : Du cumul des pensions
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+- Chapitre X : Du paiement des pensions
+- Section 1 : Des modalités de paiement des pensions
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+- Section 2 : Des incidents de paiement des pensions
+  - [Article 83](art-083.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- Section 3 : Des avances sur pension
+  - [Article 87](art-087.md)
+- Chapitre XI : Des sanctions
+  - [Article 88](art-088.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+- Chapitre XII : Des dispositions transitoires et finales
+- Section 1 : Des dispositions relatives aux pensions concédées
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+- Section 2 : Des dispositions relatives aux agents ayant atteint la limite d'âge entre le 1er août 2015 et le 30 juillet 2029
+  - [Article 94](art-094.md)
+- Section 3 : Des dispositions relatives à certaines catégories de pensionnés
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+- Section 4 : Des dispositions finales
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
