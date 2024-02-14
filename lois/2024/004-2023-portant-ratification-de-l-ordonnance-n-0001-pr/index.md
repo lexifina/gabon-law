@@ -1,0 +1,51 @@
+# Loi N° 004/2023 du 31/01/2024 portant ratification de l'ordonnance n°0001/PR/2023 du 30 septembre 2023 portant création, attributions et organisation du Contrôle Général d'Etat
+
+- Nature: Loi
+- Numéro: 004/2023
+- Date du texte: 2024-01-31
+- Autorité: PARLEMENT DE LA TRANSITION
+- Publication: Journal officiel n°6 QUATER du 2024-02-14
+- Source: https://www.journal-officiel.ga/20675-004-2023-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+- Section 1 : Du Comité de Validation
+  - [Article 7 nouveau](art-007.md)
+- Section 2 : Des Services d'Inspections
+  - [Article 8 nouveau](art-008.md)
+- Section 3 : Des Services d'Appui
+  - [Article 9 nouveau](art-009.md)
+- Section 4 : Du Contrôle Budgétaire
+  - [Article 10 nouveau](art-010.md)
+- Section 5 : De l'Agence Comptable
+  - [Article 11 nouveau](art-011.md)
+- Chapitre III : Des prérogatives et des modalités d'exercice des missions
+  - [Article 12 nouveau](art-012.md)
+  - [Article 13 nouveau](art-013.md)
+  - [Article 14 nouveau](art-014.md)
+  - [Article 15 nouveau](art-015.md)
+  - [Article 16 nouveau](art-016.md)
+  - [Article 17 nouveau](art-017.md)
+  - [Article 18 nouveau](art-018.md)
+  - [Article 19 nouveau](art-019.md)
+  - [Article 20 nouveau](art-020.md)
+  - [Article 21 nouveau](art-021.md)
+  - [Article 22 nouveau](art-022.md)
+- Chapitre IV : Du statut et des avantages des membres
+  - [Article 23 nouveau](art-023.md)
+  - [Article 24 nouveau](art-024.md)
+  - [Article 25 nouveau](art-025.md)
+  - [Article 26 nouveau](art-026.md)
+- Chapitre V : Des personnels
+  - [Article 27 nouveau](art-027.md)
+- Chapitre VI : Des moyens
+  - [Article 28 nouveau](art-028.md)
+- Chapitre VII : Des dispositions diverses et finales
+  - [Article 29 nouveau](art-029.md)
+  - [Article 30 nouveau](art-030.md)
+  - [Article 31 nouveau](art-031.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
