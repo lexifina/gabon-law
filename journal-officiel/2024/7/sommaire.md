@@ -1,0 +1,5 @@
+# Journal officiel n°7 du 2024-02-16
+
+Source : https://www.journal-officiel.ga/20668-journal-officiel-n7/
+
+- COMMISSION NATIONALE POUR LA PROTECTION DES DONNEES A CARACTERE PERSONNEL — [Délibération N° 032/CNPDCP du 12/04/2023 portant déclaration de la société Mayumba potasse relative à la gestion du fichier du personnel](../../../autres/2023/deliberation-032-cnpdcp-portant-declaration-de-la-societe-mayumba-potasse/index.md)
