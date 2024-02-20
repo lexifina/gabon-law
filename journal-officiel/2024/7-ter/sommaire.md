@@ -1,0 +1,5 @@
+# Journal officiel n°7 TER du 2024-02-20
+
+Source : https://www.journal-officiel.ga/20682-journal-officiel-n7-ter/
+
+- MINISTERE DE LA PLANIFICATION ET DE LA PROSPECTIVE — [Décret N° 0066/PR/MPP du 14/02/2024 portant attributions et organisation du Ministère de la Planification et de la Prospective](../../../decrets/2024/02/0066-pr-mpp-portant-attributions-et-organisation-du-ministere/index.md)
