@@ -1,0 +1,1004 @@
+# Loi N° 005/2023 du 22/02/2024 déterminant les ressources et les charges de l’Etat de l’année 2024
+
+- Nature: Loi
+- Numéro: 005/2023
+- Date du texte: 2024-02-22
+- Autorité: PARLEMENT DE LA TRANSITION
+- Publication: Journal officiel n°4 BIS SPéCIAL du 2024-01-29
+- Source: https://www.journal-officiel.ga/20633-005-2023-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PREMIERE PARTIE : DES CONDITIONS GENERALES DE L’EQUILIBRE BUDGETAIRE ET FINANCIER
+- TITRE I : DES DISPOSITIONS RELATIVES AUX RESSOURCES
+- CHAPITRE PREMIER : DES IMPOTS ET RESSOURCES AUTORISES
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- LIVRE 1 : IMPOTS SUR LES BENEFICES ET REVENUS
+- TITRE 1 : IMPOTS SUR LES SOCIETES
+- Chapitre 2 : Bénéfices imposables
+- Section 3 : Charges déductibles
+- Sous-section 1 : Frais généraux
+- Paragraphe 1 : Rémunérations et prestations diverses
+- Paragraphe 2 : Dépenses locatives
+- Sous-section 4 : Report des déficits
+- Sous-section 5 : Amortissements
+- Chapitre 5 : Obligation des personnes imposables
+- Section 2 : Déclaration annuelle des résultats
+- Chapitre 6 : Paiement de l’impôt
+- Section 1 : Modalités de recouvrement
+- TITRE 2 : IMPOT SUR LE REVENU DES PERSONNES PHYSIQUES (IRPP)
+- Chapitre 1 : Dispositions générales
+- Section 1 : Personnes imposables
+- Chapitre 2 : Revenus imposables
+- Sous-section 5 : Bénéfices professionnels
+- Paragraphe 2 : Régimes d’imposition
+- Paragraphe 3 : Détermination des bénéfices imposables
+- Section 3 : Revenu global
+- Sous-section 1 - Revenu imposable
+- Chapitre 3 : Obligations déclaratives
+- Chapitre 4 : Calcul de l’impôt
+- Section 2 : Impôt minimum forfaitaire et minimum de perception
+- Chapitre 5 : Modalités de recouvrement de l’impôt
+- Section 2 : Précompte de l’IRPP
+- Titre 3 : Dispositions communes à l’IS et à l’IRPP
+- Chapitre 4 : Régime fiscal des opérations de crédit-bail
+- Chapitre 5 : Retenue à la source sur les non-résidents
+- LIVRE 2 : TAXES SUR LE CHIFFRE D’AFFAIRES
+- TITRE 1 : TAXE SUR LA VALEUR AJOUTEE (TVA)
+- Chapitre 1 : Champ d’application
+- Section 1 : Personnes imposables
+- Section 3 : Exonérations
+- Section 4 : Territorialité
+- Chapitre 2 : Modalités de calcul
+- Section 2 : Base d’imposition
+- Section 3 : Taux
+- Section 4 : Déductions
+- Sous-section 1 : Principe
+- Sous-section 3 : Limitation du droit à déduction : le prorata
+- Chapitre 3 : Modalités pratiques
+- Section 2 : Liquidation et recouvrement
+- Section 3 : Retenue à la source
+- TITRE 2 : DROITS D’ACCISES
+- Chapitre 1 : Champ d’application et taux des droits d’accises
+- Chapitre 1 : Dispositions Générales
+- Section 1 : Propriétés et personnes imposables
+- Sous-section 1 : Biens et ouvrages imposables
+  - [Article 281](art-281.md)
+- Sous-section 2 : Personnes imposables
+  - [Article 283](art-283.md)
+- Sous-section 3 : Lieu d’imposition
+- Section 2 : Exemptions
+- Sous-section 1 : Exemptions permanentes
+- Sous-section 2 : Exemptions temporaires
+- Section 3 : Modalités de calcul
+- Sous-section 1 : Détermination de la valeur locative globale brute
+- Sous-section 2 : Détermination de la valeur locative globale nette imposable
+- Sous-section 3 : Liquidation et détermination de la CFU
+- Section 4 : Remises et modérations pour pertes de revenus
+- Section 5 : Obligations des contribuables
+- Sous-section 1 : Obligations déclaratives
+- Sous-section 3 : Précompte et paiement
+- TITRE 3 : TAXES SPECIFIQUES
+- Chapitre 1 : Fiscalité forestière
+- Section 2 : Taxe de Superficie
+- TITRE 4 : TAXES DIVERSES
+- Chapitre 3 : Redevance d’usure de la route (RUR)
+- Section 1 : Champ d’application
+- Section 3 : Obligations comptables spécifiques
+- Chapitre 4 : Taxe sur les contrats d’assurances
+- Section 1 : Champ d’application et base d’imposition
+- Section 2 : Taux
+- Section 3 : Obligations déclaratives et modalités de perception
+- Chapitre 6 : Taxe spéciale immobilière sur les loyers (TSIL)
+- Section 2 : Exemptions
+- TITRE 1 : DROITS D’ENREGISTREMENT
+- Chapitre 8 : De la fixation des droits
+- Section 2 : Actes soumis aux droits proportionnels
+- Sous-section 1 : Actes soumis aux droits proportionnels de 1%
+- Sous-section 2 : Actes soumis au droit proportionnel de 3%
+- LIVRE 5 : PROCEDURES FISCALES
+- TITRE 1 : ASSIETTE DE L’IMPOT
+- Chapitre unique : Obligations des contribuables
+- Section 1 : Obligations déclaratives
+- Sous-section 1 : Principe général
+- Section 3 : Obligations au paiement de l’impôt
+- TITRE 2 : CONTROLE DE L’IMPOT
+- Chapitre 1 : Droit de contrôle
+- Section 4 : Limites du droit de contrôle
+- Sous-section 1 : Droit de reprise de l’Administration
+- TITRE 3 : RECOUVREMENT DE L’IMPOT
+- Chapitre 2 : Modalités de recouvrement
+- Section 1 : Avis de mise en demeure
+- Chapitre 4 : Garanties de recouvrement
+- Section 1 : Privilèges du Trésor
+- TITRE 4 : SANCTIONS
+- Chapitre 1 : Sanctions fiscales
+- Section 2 : Pénalités de recouvrement
+- Sous-section 2 : Non-dépôt ou dépôt hors-délais d’une demande d’immatriculation et défaut d’adhésion ou d’utilisation des téléprocédures
+- TITRE 5 : CONTENTIEUX DE L’IMPOT
+- Chapitre 1 : Contentieux de l’impôt
+- Section 1 : Procédure préalable auprès de l’Administration
+- Sous-section 6 : Décision de l’Administration
+- Paragraphe 1 : Sursis de paiement
+- TITRE 6 : ADMINISTRATION ELECTRONIQUE
+- Chapitre unique : Validité des documents électroniques
+- Section 1 : correspondances électroniques et tout acte de procédure
+- Chapitre 3 : Droits de sortie sur les produits transformés du bois
+  - [Article 5](art-005.md)
+  - [Article 10 nouveau](art-010.md)
+  - [Article 7](art-007.md)
+- Section 1 : De la Redevance de Navigation Intérieure (RNI)
+- Chapitre 1er : Des dispositions Générales
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Chapitre 2 : Du champ d’application et des exemptions
+  - [Article 10](art-010-2.md)
+  - [Article 11](art-011.md)
+- Chapitre 3 : Du fait générateur et de l’exigibilité
+  - [Article 12](art-012.md)
+- Chapitre 4 : Du tarif
+  - [Article 13](art-013.md)
+- Chapitre 5 : Des obligations déclaratives et des modalités de perception
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Chapitre 6 : Des sanctions et du contentieux
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- Section 2 : Des autres dispositions
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- CHAPITRE 2 : DE L’EVALUATION DES RECETTES BUDGETAIRES
+  - [Article 26](art-026.md)
+- Titre 1 : Recettes fiscales
+- Titre 2 : Dons, legs et fonds de concours
+- Titre 3 : Cotisations sociales
+- Titre 4 : Autres recettes
+- TITRE 1 : RECETTES FISCALES
+- TITRE 2 : DONS, LEGS ET FONDS DE CONCOURS
+- TITRE 3 : COTISATIONS SOCIALES
+- TITRE 4 : AUTRES RECETTES
+- CHAPITRE 3 : DE L’AFFECTATION DES RECETTES
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- CHAPITRE 4 : DES PRELEVEMENTS SUR LES RECETTES
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- TITRE II : DES PLAFONDS ET DISPOSITIONS RELATIVES AUX DEPENSES
+  - [Article 43](art-043.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- TITRE III : DE L’EQUILIBRE FINANCIER DES RESSOURCES ET DES CHARGES
+- CHAPITRE PREMIER : DE L’EQUILIBRE BUDGETAIRE GENERAL
+  - [Article 44](art-044.md)
+- Titre 1. Recettes fiscales
+- Titre 1. Charges financières de la dette
+- Titre 2. Dons, legs, et fonds de concours
+- Titre 2. Dépenses de personnel
+- Titre 3. Cotisations sociales
+- Titre 3. Dépenses de biens et services
+- Titre 4. Autres recettes
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 2 : Dons, legs et fonds de concours
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 4 : Autres recettes
+- Titre 3. Cotisations sociales
+- Titre 4. Dépenses de transfert
+- Titre 6. Autres dépenses
+- Titre 3. Cotisations sociales
+- Titre 4. Dépenses de transfert
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 4. Autres recettes
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 4. Autres recettes
+- Titre 4. Autres recettes
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 4. Autres recettes
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 4. Autres recettes
+  - [Article 45](art-045.md)
+- CHAPITRE 2 : DES CESSIONS D’ACTIFS, EMPRUNTS ET TRESORERIE DE L’ETAT
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+- Titre 1 : Recettes fiscales
+- Titre 1. Charges financières de la dette
+- Titre 2 : Dons, legs et fonds de concours
+- Titre 2. Dépenses de personnel
+- Titre 3 : Cotisations sociales
+- Titre 3. Dépenses de biens et services
+- Titre 4 : Autres recettes
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 2 : Dons, legs et fonds de concours
+- Titre 4. Dépenses de transfert
+- Titre 3. Cotisations sociales
+- Titre 5. Dépenses d’investissement
+- Titre 4. Autres recettes
+- Titre 6. Autres dépenses
+- CHAPITRE 3 : DU PLAFOND DES DETTES FINANCIERES DE L’ETAT
+  - [Article 49](art-049.md)
+- CHAPITRE 4 : DES MODALITES RELATIVES A LA RESERVE OBLIGATOIRE ET A L’UTILISATION DES SURPLUS
+  - [Article 50](art-050.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 51](art-051.md)
+- TITRE I : DE LA REPARTITION DES CREDITS DES MISSIONS
+- CHAPITRE PREMIER : DES CREDITS DU BUDGET DE L’ETAT PAR MISSION
+  - [Article 52](art-052.md)
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 4. Dépenses de transfert
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 4. Dépenses de transfert
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 4. Dépenses de transfert
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 1. Charges financières de la dette
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 3. Dépenses de biens et services
+- Titre 6. Autres dépenses
+- Titre 4. Dépenses de transfert
+- Titre 4. Dépenses de transfert
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 4. Dépenses de transfert
+- Titre 6. Autres dépenses
+- Titre 4. Dépenses de transfert
+- Titre 6. Autres dépenses
+- Titre 4. Dépenses de transfert
+- Titre 4. Dépenses de transfert
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 4. Dépenses de transfert
+- Titre 4. Dépenses de transfert
+- Titre 4. Dépenses de transfert
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 53](art-053.md)
+- CHAPITRE 2 : DES PLAFONDS DES AUTORISATIONS D’EMPLOIS
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+- TITRE II : DES GARANTIES CONSENTIES PAR L’ETAT
+  - [Article 56](art-056.md)
+- TITRE III : DES CONVENTIONS DE PRETS AVEC LES BAILLEURS DE FONDS
+  - [Article 57](art-057.md)
+- TITRE IV : DES DONS
+  - [Article 58](art-058.md)
+- TITRE V : DES FONDS DE CONCOURS
+  - [Article 59](art-059.md)
+- TITRE VI : DES PRETS ET AVANCES
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+- TITRE VII : DES DISPOSITIONS DIVERSES ET FINALES
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
