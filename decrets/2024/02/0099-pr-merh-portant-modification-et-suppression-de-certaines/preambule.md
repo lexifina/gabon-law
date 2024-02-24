@@ -1,0 +1,11 @@
+# Préambule et visas
+
+Le Président de la Transition, Président de la République, Chef de l'État ;
+
+Vu la Charte de la Transition, révisée par la loi n°001/2023 du 6 octobre 2023 ; Vu la loi n°3/91 du 26 mars 1991 portant Constitution de la République Gabonaise ; Vu la loi organique n°20/2014 du 21 mai 2015 relative aux lois de finances et à l'exécution du budget, ensemble les textes modificatifs subséquents; Vu la loi n°11/82 du 24 janvier 1983 portant régime juridique des établissements publics, des sociétés d'Etat, des sociétés d'économie mixte et des sociétés à participation financière publique, ensemble les textes modificatifs subséquents ; Vu la loi n°12/82 du 24 janvier 1983 portant organisation de la tutelle de l'État sur les établissements publics, des sociétés d'Etat, des sociétés d'économie mixte et des sociétés à participation financière publique, ensemble les textes modificatifs subséquents ; Vu la loi n°3/88 du 31 juillet 1990 fixant les conditions générales d'emploi des agents contractuels de l'État, ensemble les textes modificatifs subséquents ; Vu la loi n°14/95 du 23 novembre 1995 portant création, composition et fixant les attributions et le fonctionnement du Conseil National de l'Eau et de l'Électricité ; Vu la loi n°1/2005 du 4 février 2005 portant Statut Général de la Fonction Publique, ensemble les textes modificatifs subséquents ; Vu la loi n°14/2005 du 8 août 2005 portant Code de Déontologie de la Fonction Publique ; Vu la loi n° 20/2005 du 3 janvier 2006 fixant les règles de création, d'organisation et de gestion des Services de l'État, ensemble les textes modificatifs subséquents ; Vu la loi n°022/2021 du 19 novembre 2021 portant Code du Travail en République Gabonaise ;
+
+Vu le décret n°0658/PR/MERH du 21 avril 2011 portant réorganisation du Conseil National de l'Eau et de l'Électricité ; Vu le décret n°0149/PR/MEE du 10 mai 2017 portant attributions et réorganisation du Ministère de l'Eau et de l'Energie ; Vu le décret n°0007/PT du 7 septembre 2023 portant nomination du Premier Ministre, Chef du Gouvernement de la Transition ; Vu le décret n°0009/PT/PM du 8 septembre 2023 portant composition du Gouvernement de la Transition, ensemble les textes modificatifs subséquents ;
+
+Le Conseil d'Etat consulté ; Le Conseil des Ministres entendu ;
+
+DECRETE :
