@@ -1,0 +1,56 @@
+# Décret N° 0121/PR/MEP du 21/03/2024 portant organisation de la médiation financière en République Gabonaise
+
+- Nature: Décret
+- Numéro: 0121/PR/MEP
+- Date du texte: 2024-03-21
+- Autorité: MINISTERE DE L'ECONOMIE ET DES PARTICIPATIONS
+- Publication: Journal officiel n°12 QUATER du 2024-03-29
+- Source: https://www.journal-officiel.ga/20834-0121-pr-mep-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : Des dispositions générales
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+- Chapitre II : Des principes directeurs de la médiation financière
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Chapitre III : De la désignation et de la rémunération des médiateurs financiers
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Chapitre IV : Des interdictions et des incompatibilités
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Chapitre V : Du début de la procédure de médiation financière
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Chapitre VI : Du déroulement de la procédure de médiation financière
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Chapitre VII : De la fin de la procédure de médiation financière
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Chapitre VII : De l'exécution de l'accord issu de la médiation financière
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+- Chapitre IX : Du contrôle de la médiation financière
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Chapitre X : Des dispositions finales
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
