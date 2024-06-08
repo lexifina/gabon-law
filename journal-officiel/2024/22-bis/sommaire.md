@@ -1,0 +1,5 @@
+# Journal officiel n°22 BIS du 2024-06-08
+
+Source : https://www.journal-officiel.ga/21038-journal-officiel-n22-bis/
+
+- MINISTERE DE L’INTERIEUR ET DE LA SECURITE — [Arrêté N° 0001020/MIS du 06/06/2024 fixant la période de révision de la liste électorale](../../../arretes/2024/06/0001020-mis-fixant-la-periode-de-revision-de-la-liste/index.md)
