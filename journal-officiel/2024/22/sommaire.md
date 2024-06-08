@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/21042-journal-officiel-n22/
 
 - MINISTERE DE LA SANTE ET DES AFFAIRES SOCIALES — [Arrêté N° 000071/MSAS/CAB-M/AM du 16/05/2024 fixant les conditions d’implantation des officines de pharmacie en République Gabonaise](../../../arretes/2024/05/000071-msas-cab-m-am-fixant-les-conditions-d-implantation-des/index.md)
+- MINISTERE DE LA SANTE ET DES AFFAIRES SOCIALES — [Arrêté N° 000256/MSAS/CAB-M du 15/11/2022 portant contrôle de qualité des médicaments et des autres produits de santé en République Gabonaise](../../../arretes/2022/11/000256-msas-cab-m-portant-controle-de-qualite-des-medicaments-et/index.md)
