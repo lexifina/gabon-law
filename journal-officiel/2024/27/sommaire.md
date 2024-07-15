@@ -1,0 +1,5 @@
+# Journal officiel n°27 du 2024-07-15
+
+Source : https://www.journal-officiel.ga/21106-journal-officiel-n27/
+
+- Ministère des Mines — [Décret N° 0276/PR/MM du 02/07/2024 fixant le régime des Substances Souveraines dans le secteur minier](../../../decrets/2024/07/0276-pr-mm-fixant-le-regime-des-substances-souveraines-dans/index.md)
