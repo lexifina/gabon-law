@@ -1,0 +1,52 @@
+# Décret N° 0292/PR/MS du 21/07/2024 portant attributions et organisation de la Direction Générale de la Planification, de l'Évaluation des Partenariats
+
+- Nature: Décret
+- Numéro: 0292/PR/MS
+- Date du texte: 2024-07-21
+- Autorité: MINISTERE DE LA SANTE
+- Publication: Journal officiel n°29 du 2024-08-01
+- Source: https://www.journal-officiel.ga/21149-0292-pr-ms-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : Des attributions
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Chapitre II : De l'organisation
+  - [Article 4](art-004.md)
+- Section 1 : Des services d'appui
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Section 2 : Des directions
+  - [Article 9](art-009.md)
+- Sous-section 1 : De la Direction des Études et de l'Évaluation des Politiques et Plans de Santé
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- Sous-section 2 : De la Direction de l'Information, de la Planification et de la Prospective
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- Sous-section 3 : De la Direction des Partenariats
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Sous-section 4 : De la Direction des Infrastructures Sanitaires et des Équipements Biomédicaux
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Chapitre III : De dispositions diverses et finales
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
