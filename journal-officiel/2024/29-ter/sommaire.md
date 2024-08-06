@@ -1,0 +1,5 @@
+# Journal officiel n°29 TER du 2024-08-06
+
+Source : https://www.journal-officiel.ga/21163-journal-officiel-n29-ter/
+
+- PARLEMENT DE LA TRANSITION — [Loi N° 005/2024 du 06/08/2024 portant ratification de l’ordonnance n°0006/PR/2024 du 26 février 2024 autorisant l’Etat gabonais à contracter un emprunt d’un montant de vingt milliards (20.000.000.000) de FCFA auprès de la Banque de Développement des Etats de l’Afrique Centrale (BDEAC)](../../../lois/2024/005-2024-portant-ratification-de-l-ordonnance-n-0006-pr/index.md)
