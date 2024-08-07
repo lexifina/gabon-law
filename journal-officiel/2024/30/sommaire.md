@@ -1,0 +1,5 @@
+# Journal officiel n°30 du 2024-08-07
+
+Source : https://www.journal-officiel.ga/21183-journal-officiel-n30/
+
+- PARLEMENT DE LA TRANSITION — [Loi N° 013/2024 du 01/08/2024 autorisant la ratification de l’Accord entre la République Gabonaise et la République Populaire de Chine en vue d’éviter la double imposition et de prévenir l’évasion fiscale en matière d’impôts sur le revenu](../../../lois/2024/013-2024-autorisant-la-ratification-de-l-accord-entre-la/index.md)
