@@ -1,0 +1,5 @@
+# Journal officiel n°30 QUINQUIES du 2024-08-13
+
+Source : https://www.journal-officiel.ga/21209-journal-officiel-n30-quinquies/
+
+- MINISTÈRE DE LA FONCTION PUBLIQUE ET DU RENFORCEMENT DES CAPACITES — [Décret N° 0305/PR/MFPRC du 02/08/2024 portant approbation des statuts de l’École de Préparation aux Carrières Administratives](../../../decrets/2024/08/0305-pr-mfprc-portant-approbation-des-statuts-de-l-ecole-de/index.md)
