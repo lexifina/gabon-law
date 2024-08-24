@@ -1,0 +1,6 @@
+# Journal officiel n°32 du 2024-08-24
+
+Source : https://www.journal-officiel.ga/21265-journal-officiel-n32/
+
+- MINISTERE DE L’HABITAT, DE L’URBANISME ET DU CADASTRE —  N° 0347/PR/MHUC du 12/08/2024 portant approbation du schéma directeur d'aménagement et d’urbanisme de la ville de Koula-Moutou (non repris)
+- MINISTERE DE L’HABITAT, DE L’URBANISME ET DU CADASTRE — [Décret N° 0348/PR/MHUC du 12/08/2024 portant approbation du schéma directeur d'aménagement et d’urbanisme de la ville de Makokou](../../../decrets/2024/08/0348-pr-mhuc-portant-approbation-du-schema-directeur-d/index.md)
