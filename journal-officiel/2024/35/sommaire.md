@@ -1,0 +1,7 @@
+# Journal officiel n°35 du 2024-09-15
+
+Source : https://www.journal-officiel.ga/21312-journal-officiel-n35/
+
+- COUR CONSTITUTIONNELLE DE LA TRANSITION — Décision N° 021/CCT du 12/09/2024 relative à la requête présentée par messieurs Daniel MENGARA, Henry OMVA, Marc Ulrick MALEKOU MA MALEKOU, Alain Wilfrid BOUCKA, Thierry ONDO ASSOUMOU et madame Alice ADIBET tendant à voir la Cour Constitutionnelle invalider la désignation du Général de Brigade Brice Clotaire OLIGUI NGUEMA au poste de Président de la Transition (jurisprudence, dépôt séparé)
+- COUR CONSTITUTIONNELLE DE LA TRANSITION — Décision N° 022/CCT du 12/09/2024 relative à la requête présentée par messieurs Marc Ulrick MALEKOU MA MALEKOU, Jean Victor MOUANGA MBADINGA, Thierry ONDO ASSOUMOU, JoaVanilly BIVIGOU NGUIMBI, mesdames Cendrine KIBA LEKOLO GNAMANGO et Germaine Sophie SAULNEROND tendant à voir la Cour Constitutionnelle statuer sur quelques dispositions de la loi n°019/2024 du 5 août 2024 modifiant certaines dispositions de la loi n°07/96 du 12 mars 1996 portant dispositions communes à toutes les élections politiques (jurisprudence, dépôt séparé)
+- MINISTERE DU COMMERCE, DES PETITES ET MOYENNES ENTREPRISES, DES PETITES ET MOYENNES INDUSTRIES, CHARGE DES ACTIVITES GENERATRICES DE REVENUS — [Arrêté N° 000872/MCPMEPMIAGR du 09/07/2024 portant attribution de l'Agrément PME à l'entreprise PRODERGIE GABON](../../../arretes/2024/07/000872-mcpmepmiagr-portant-attribution-de-l-agrement-pme-a-l/index.md)
