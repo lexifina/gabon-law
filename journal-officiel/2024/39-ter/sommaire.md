@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/21374-journal-officiel-n39-ter/
 
 - MINISTERE DE L'INTERIEUR ET DE LA SECURITE — [Décret N° 0406/PR/MIS du 21/10/2024 fixant les modalités des bulletins de vote pour le référendum](../../../decrets/2024/10/0406-pr-mis-fixant-les-modalites-des-bulletins-de-vote-pour/index.md)
 - MINISTERE DE L'INTERIEUR ET DE LA SECURITE — [Décret N° 0407/PR/MIS du 21/10/2024 portant convocation du référendum](../../../decrets/2024/10/0407-pr-mis-portant-convocation-du-referendum/index.md)
+- MINISTERE DE L'INTERIEUR ET DE LA SECURITE — [Décret N° 0408/PR/MIS du 21/10/2024 soumettant un projet de Constitution à référendum](../../../decrets/2024/10/0408-pr-mis-soumettant-un-projet-de-constitution-a-referendum/index.md)
