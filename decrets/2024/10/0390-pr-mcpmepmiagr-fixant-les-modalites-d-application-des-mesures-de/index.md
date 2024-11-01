@@ -1,0 +1,56 @@
+# Décret N° 0390/PR/MCPMEPMIAGR du 16/10/2024 fixant les modalités d'application des mesures de prévention contre le commerce illicite des produits de tabac en République Gabonaise
+
+- Nature: Décret
+- Numéro: 0390/PR/MCPMEPMIAGR
+- Date du texte: 2024-10-16
+- Autorité: MINISTERE DU COMMERCE, DES PETITES ET MOYENNES ENTREPRISES, DES PETITES ET MOYENNES INDUSTRIES, CHARGE DES ACTIVITES GENERATRICES DE REVENUS
+- Publication: Journal officiel n°41 du 2024-11-01
+- Source: https://www.journal-officiel.ga/21407-0390-pr-mcpmepmiagr-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Chapitre Ier : Des définitions
+  - [Article 4](art-004.md)
+- Chapitre II : Du cadre institutionnel
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- Chapitre III : Du régime des importations et de la commercialisation
+- Section 1 : De la licence d'importation et de la licence de commercialisation
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Section 2 : De l'autorisation de fabrication, de transport et de mise sur le marché
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Chapitre IV : Des outils de suivi
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Chapitre V : Des inspections, des contrôles et des sanctions
+- Section 1 : De inspections et contrôles
+  - [Article 30](art-030.md)
+- Section 2 : Des sanctions
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+- Chapitre VI : Des dispositions transitoires, diverses et finales
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
