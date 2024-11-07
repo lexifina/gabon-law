@@ -1,0 +1,108 @@
+# Décret N° 0389/PR/MERH du 16/10/2024 portant approbation des statuts de la Société de Patrimoine du Service Public de l'Eau Potable, de l'Energie Électrique et de l'Assainissement
+
+- Nature: Décret
+- Numéro: 0389/PR/MERH
+- Date du texte: 2024-10-16
+- Autorité: MINISTERE DE L'ENERGIE ET DES RESSOURCES HYDRAULIQUES
+- Publication: Journal officiel n°41 TER du 2024-11-07
+- Source: https://www.journal-officiel.ga/21433-0389-pr-merh-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Titre I : Des dispositions générales
+  - [Article 1er](art-001-2.md)
+  - [Article 2](art-002-2.md)
+- Titre II : De l'organisation et du fonctionnement
+  - [Article 3](art-003-2.md)
+- Chapitre Ier : Du Conseil d'Administration
+  - [Article 4](art-004-2.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Chapitre II : De la Direction Générale
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Section 1 : Des Services d'appui
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Section 2 : Des directions
+  - [Article 27](art-027.md)
+- Sous-section 1 : De la Direction des Exploitations
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+- Sous-section 2 : De la Direction de l'Eau et de l'Assainissement
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+- Sous-section 4 : De la Direction Financière et Comptable
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+- Sous-section 5 : De la Direction des Affaires Juridiques
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+- Sous-section 6 : De la Direction du Budget et du Contrôle de Gestion
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+- Sous-section 7 : De la Direction des Systèmes d'Information
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+- Sous-section 8 : De la Direction des Ressources Humaines
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+- Section 3 : Des délégations provinciales
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+- Chapitre III : De l'Agence Comptable
+  - [Article 63](art-063.md)
+- Titre III : Des personnels
+  - [Article 64](art-064.md)
+- Titre IV : Des Ressources financières et du Régime Comptable
+- Chapitre Ier : Des ressources financières
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+- Chapitre II : Du régime comptable
+  - [Article 67](art-067.md)
+- Titre V : Des dispositions diverses et finales
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
