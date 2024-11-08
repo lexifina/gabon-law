@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/21417-journal-officiel-n42/
 
 - MINISTERE DE L’INTERIEUR — [Arrêté N° 0002019/MIS du 06/11/2024 portant modification de certaines dispositions de l'arrêté n°0001860/MIS du 25 octobre 2024 fixant composition des commissions électorales locales et consulaires pour le Référendum Constitutionnel 2024](../../../arretes/2024/11/0002019-mis-portant-modification-de-certaines-dispositions-de/index.md)
+- MINISTERE DE L’INTERIEUR — [Arrêté N° 0002022/MIS du 06/11/2024 modifiant l'arrêté n°0001894/MIS du 28 octobre 2024 portant création, organisation et fonctionnement de la Commission Nationale de Coordination et de Supervision de l'organisation du Référendum Constitutionnel de 2024](../../../arretes/2024/11/0002022-mis-modifiant-l-arrete-n-0001894-mis-du-28-octobre/index.md)
