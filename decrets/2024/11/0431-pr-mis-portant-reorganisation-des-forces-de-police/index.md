@@ -1,0 +1,220 @@
+# Décret N° 0431/PR/MIS du 25/11/2024 portant réorganisation des Forces de Police Nationale
+
+- Nature: Décret
+- Numéro: 0431/PR/MIS
+- Date du texte: 2024-11-25
+- Autorité: MINISTERE DE L'INTERIEUR ET DE LA SECURITE
+- Publication: Journal officiel n°45 du 2024-12-01
+- Source: https://www.journal-officiel.ga/21444-0431-pr-mis-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Titre I : Du Commandement en Chef
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Chapitre Ier : De la Direction des Services Administratifs
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- Chapitre II : De la Direction des Relations Extérieures
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Chapitre III : De la Direction du Service de Santé
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Chapitre IV : De la Direction Nationale AFRIPOL
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Chapitre V : De la Direction Nationale INTERPOL
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Chapitre VI : De l’Unité Spéciale d’Interventions
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Chapitre VII : Du Centre Opérationnel de Commandement, de Coordination et d’Alerte
+  - [Article 27](art-027.md)
+- Chapitre VIII : Des Services Techniques
+  - [Article 28](art-028.md)
+- Titre II : Des Services Spécialisés
+  - [Article 29](art-029.md)
+- Chapitre Ier : De l'Inspection Technique des Services
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+- Section 1 : Du Secrétariat de Coordination
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+- Section 2 : De la Direction des Enquêtes Administratives, Judiciaires et Militaires
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+- Section 3 : De la Direction des Conseils et du Contrôle des Services
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- Section 4 : De la Direction des Investigations Financières
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+- Section 5 : De la Direction du Contrôle des Matériels, des Infrastructures et des Équipements
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- Chapitre II : De l'Office Central Antidrogues
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Section 1 : De la Direction des Enquêtes
+  - [Article 47](art-047.md)
+- Section 2 : De la Direction de la Formation et des Relations Extérieures
+  - [Article 48](art-048.md)
+- Section 3 : De la Direction des Antennes
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+- Section 4 : Du Secrétariat de Coordination
+  - [Article 51](art-051.md)
+- Chapitre III : De la Direction Générale de la Documentation et de l'Immigration
+  - [Article 52](art-052.md)
+- Titre III : Des États-Majors
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+- Chapitre Ier : De l’État-major de la Coordination Opérationnelle
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+- Section 1 : De la Direction des Plans et Emploi
+  - [Article 59](art-059.md)
+- Section 2 : De la Direction des Opérations
+  - [Article 60](art-060.md)
+- Section 3 : Du Groupement des Personnels Féminins
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+- Section 4 : De la Compagnie du Quartier Général
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+- Section 5 : Du Secrétariat de Coordination
+  - [Article 66](art-066.md)
+- Chapitre II : De la Préfecture de Police
+  - [Article 67](art-067.md)
+- Section 1 : De la Direction du Personnel
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+- Section 2 : De la Direction des Services Techniques
+  - [Article 70](art-070.md)
+- Section 3 : De la Direction de la Sécurité Publique
+  - [Article 71](art-071.md)
+- Section 4 : De la Direction de la Voie Publique
+  - [Article 72](art-072.md)
+- Section 5 : De la Direction de la Sûreté Urbaine
+  - [Article 73](art-073.md)
+- Section 6 : Du Secrétariat de Coordination
+  - [Article 74](art-074.md)
+- Chapitre III : De l’État-major des Polices Urbaines
+  - [Article 75](art-075.md)
+- Section 1 : Des Directions Provinciales de la Sécurité Publique
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+- Section 2 : De la Direction du Personnel
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+- Section 3 : Du Secrétariat de Coordination
+  - [Article 82](art-082.md)
+- Chapitre IV : De l’État-major des Polices d’Investigations Judiciaires
+  - [Article 83](art-083.md)
+- Section 1 : De la Direction des Enquêtes Criminelles
+  - [Article 84](art-084.md)
+- Section 2 : De la Direction des Enquêtes Économiques et Financières
+  - [Article 85](art-085.md)
+- Section 3 : De la Direction de la Police Technique et Scientifique
+  - [Article 86](art-086.md)
+- Section 4 : De la Direction des Antennes
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+- Section 5 : De la Brigade des Recherches et d’Interventions
+  - [Article 89](art-089.md)
+- Section 6 : Du Secrétariat de Coordination
+  - [Article 90](art-090.md)
+- Chapitre V : De l’État-major des Polices d’Interventions
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+- Titre IV : Des Services Communs
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+- Chapitre Ier : De la Direction Générale des Ressources Humaines
+  - [Article 92](art-092-2.md)
+  - [Article 93](art-093-2.md)
+- Section 1 : De la Direction Centrale des Ressources Humaines
+  - [Article 94](art-094-2.md)
+  - [Article 95](art-095-2.md)
+  - [Article 96](art-096-2.md)
+- Section 2 : De la Direction Centrale des Affaires Sociales
+  - [Article 97](art-097-2.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+- Section 3 : De la Direction de l’Informatique et des Archives Générales
+  - [Article 100](art-100.md)
+- Section 4 : Du Secrétariat de Coordination
+  - [Article 101](art-101.md)
+- Chapitre II : De la Direction Générale de la Formation
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+- Section 1 : De la Direction de la Formation Initiale
+  - [Article 104](art-104.md)
+- Section 2 : De la Direction du Perfectionnement
+  - [Article 105](art-105.md)
+- Section 3 : Des écoles et centres d’instruction
+  - [Article 106](art-106.md)
+- Section 4 : De la Direction des Sports
+  - [Article 107](art-107.md)
+- Section 5 : Du Secrétariat de Coordination
+  - [Article 108](art-108.md)
+- Chapitre III : De la Direction Générale des Services Techniques
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+- Section 1 : De la Direction des Services Techniques
+  - [Article 111](art-111.md)
+- Section 2 : De la Direction des Études, de la Programmation et des Infrastructures
+  - [Article 112](art-112.md)
+- Section 3 : De la Direction de l’Équipement, du Matériel et du Patrimoine
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+- Section 4 : Du Secrétariat de Coordination
+  - [Article 115](art-115.md)
+- Chapitre IV : De la Direction Générale des Affaires Financières
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+- Section 1 : De la Direction du Budget et des Finances
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+- Section 2 : De la Direction du Contrôle Budgétaire
+  - [Article 120](art-120.md)
+  - [Article 121](art-121.md)
+- Section 3 : Du Secrétariat de Coordination
+  - [Article 122](art-122.md)
+- Titre V : Des dispositions diverses et finales
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
