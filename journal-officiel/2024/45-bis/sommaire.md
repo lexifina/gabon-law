@@ -1,0 +1,5 @@
+# Journal officiel n°45 BIS du 2024-12-04
+
+Source : https://www.journal-officiel.ga/21450-journal-officiel-n45-bis/
+
+- MINISTERE DE L’ECONOMIE ET DES PARTICIPATIONS — [Décret N° 0433/PR/MEP du 25/11/2024 portant création, attributions et organisation de la Commission pour le contrôle, l’audit et la vérification des participations et de la dette de l’État](../../../decrets/2024/11/0433-pr-mep-portant-creation-attributions-et-organisation-de/index.md)
