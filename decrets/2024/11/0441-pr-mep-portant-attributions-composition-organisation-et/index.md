@@ -1,0 +1,77 @@
+# Décret N° 0441/PR/MEP du 25/11/2024 portant attributions, composition, organisation et fonctionnement de l’Agence Nationale d’Investigation Financière
+
+- Nature: Décret
+- Numéro: 0441/PR/MEP
+- Date du texte: 2024-11-25
+- Autorité: MINISTERE DE L’ECONOMIE ET DES PARTICIPATIONS
+- Publication: Journal officiel n°46 du 2024-12-08
+- Source: https://www.journal-officiel.ga/21462-0441-pr-mep/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+- Chapitre Ier : Des attributions
+  - [Article 3](art-003.md)
+- Chapitre II : De la composition
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Chapitre III : De l’Organisation
+  - [Article 8](art-008.md)
+- Section 1 : Des Services d’appui
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- Section 2 : Des Départements
+  - [Article 14](art-014.md)
+- Sous-section 1 : Du Département Analyses et Enquêtes
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Sous-section 2 : Du département Juridique
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Sous-section 3 : Du département Études et Coopération Opérationnelle
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Chapitre IV : Du fonctionnement
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- Chapitre V : Du budget et privilèges
+- Section 1 : Du budget
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Section 2 : Des privilèges
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Chapitre VI : Des Dispositions diverses et finales
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
