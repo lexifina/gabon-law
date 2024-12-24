@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/21493-journal-officiel-n48/
 
 - MINISTERE DE LA REFORME DES INSTITUTIONS — [Décret N° 0460/PT-PR/MRI du 20/12/2024 portant création et fixant les attributions, la composition et le fonctionnement de la Commission Nationale pour l'élaboration de l'avant-projet de Code électoral](../../../decrets/2024/12/0460-pt-pr-mri-portant-creation-et-fixant-les-attributions-la/index.md)
+- MINISTERE DE LA JUSTICE GARDE DES SCEAUX — [Arrêté N° 0124/MJGS du 17/12/2024 fixant la composition du collège électoral en vue du renouvellement du bureau de la Chambre Nationale des Huissiers de Justice](../../../arretes/2024/12/0124-mjgs-fixant-la-composition-du-college-electoral-en-vue/index.md)
