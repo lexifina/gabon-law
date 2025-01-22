@@ -1,0 +1,494 @@
+# Loi organique N° 001/2025 du 19/01/2025 portant Code Electoral en République Gabonaise
+
+- Nature: Loi organique
+- Numéro: 001/2025
+- Date du texte: 2025-01-19
+- Autorité: PARLEMENT DE LA TRANSITION
+- Publication: Journal officiel n°51 TER du 2025-01-22
+- Source: https://www.journal-officiel.ga/21554-001-2025-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+- LIVRE I : DES DISPOSITIONS COMMUNES
+- TITRE I : DES DISPOSITIONS GENERALES
+- CHAPITRE I : DES DEFINITIONS
+  - [Article 3](art-003.md)
+- CHAPITRE II : DES PRINCIPES
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- CHAPITRE III : DES ORGANES CHARGES DE L’ADMINISTRATION DES ELECTIONS
+  - [Article 12](art-012.md)
+- Section 1 : Du Ministère de l’Intérieur
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- Section 2 : De la Commission Nationale d’Organisation et de Coordination des Elections et du Référendum
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Section 3 : Des commissions électorales locales
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- CHAPITRE IV : DE L’AUTORITE DE CONTROLE DES ELECTIONS ET DU REFERENDUM
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- CHAPITRE V : DES CONDITIONS REQUISES POUR ETRE ELECTEUR
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- TITRE II : DES CIRCONSCRIPTIONS ELECTORALES
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+- TITRE III : DES LISTES ELECTORALES
+- CHAPITRE IER : DE L’ETABLISSEMENT DES LISTES ELECTORALES
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+- CHAPITRE II : DES CONDITIONS D’INSCRIPTION
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+- CHAPITRE III : DU CONTROLE DES INSCRIPTIONS SUR LES LISTES ELECTORALES
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+- TITRE IV : DE LA CARTE D’ELECTEUR
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- TITRE V : DES ELIGIBILITES, INELIGIBILITES ET INCOMPATIBILITES
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+- TITRE VI : DE LA DECLARATION DE CANDIDATURE
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+- TITRE VII : DES BULLETINS DE VOTE
+  - [Article 89](art-089.md)
+- TITRE VIII : DE LA CAMPAGNE ELECTORALE ET REFERENDAIRE
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+- TITRE IX : DU FINANCEMENT ET DU PLAFONNEMENT DES DÉPENSES DE CAMPAGNE
+- CHAPITRE 1ER : DU FINANCEMENT DES CAMPAGNES.
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+- CHAPITRE II : DU PLAFONNEMENT DES DEPENSES ET DE LA TENUE DES COMPTES DE CAMPAGNE
+  - [Article 108](art-108.md)
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+- TITRE X : DU VOTE
+- CHAPITRE IER : DU COLLEGE ELECTORAL
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+- CHAPITRE II : DES BUREAUX DE VOTE
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+- CHAPITRE III : DE L’OBSERVATION DES OPERATIONS ELECTORALES ET REFERENDAIRES
+  - [Article 124](art-124.md)
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+- CHAPITRE IV : DE L’ORGANISATION DES OPERATIONS ELECTORALES
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+  - [Article 136](art-136.md)
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+- CHAPITRE V : DE L’EXERCICE DU DROIT DE VOTE PAR L’ELECTEUR PRESENT AU BUREAU DE VOTE
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+  - [Article 143](art-143.md)
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+- CHAPITRE VI : DU VOTE PAR PROCURATION
+  - [Article 146](art-146.md)
+  - [Article 147](art-147.md)
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+- CHAPITRE VIII : DU RECENSEMENT DES VOTES
+- Section 1 : Au niveau local
+  - [Article 157](art-157.md)
+  - [Article 158](art-158.md)
+  - [Article 159](art-159.md)
+- Section 2 : Au niveau central
+  - [Article 160](art-160.md)
+  - [Article 161](art-161.md)
+- Section 3 : Transmission des procès-verbaux des bureaux de vote aux commissions électorales
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+  - [Article 164](art-164.md)
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+- LIVRE II : DES DISPOSITIONS SPECIFIQUES
+- TITRE I : DES DISPOSITIONS RELATIVES A L’ELECTION DU PRESIDENT DE LA REPUBLIQUE
+- CHAPITRE I : DES CONDITIONS D’ELIGIBILITE ET DES INCOMPATIBILITES
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+  - [Article 169](art-169.md)
+  - [Article 170](art-170.md)
+  - [Article 171](art-171.md)
+  - [Article 172](art-172.md)
+  - [Article 173](art-173.md)
+  - [Article 174](art-174.md)
+  - [Article 175](art-175.md)
+  - [Article 176](art-176.md)
+  - [Article 177](art-177.md)
+- CHAPITRE II : DE LA CIRCONSCRIPTION ELECTORALE
+  - [Article 178](art-178.md)
+- CHAPITRE III : DE LA DECLARATION DE CANDIDATURE
+  - [Article 179](art-179.md)
+- CHAPITRE IV : DE LA CAMPAGNE ELECTORALE
+  - [Article 180](art-180.md)
+- CHAPITRE V : DU PLAFONNEMENT DES DEPENSES ET DE LA TENUE DES COMPTES DE CAMPAGNE
+  - [Article 181](art-181.md)
+  - [Article 182](art-182.md)
+- CHAPITRE VI : DU COLLEGE ELECTORAL
+  - [Article 183](art-183.md)
+  - [Article 184](art-184.md)
+- CHAPITRE VII : DE LA DETERMINATION DE L’ELU
+  - [Article 185](art-185.md)
+  - [Article 186](art-186.md)
+  - [Article 187](art-187.md)
+- TITRE II : DES DISPOSITIONS RELATIVES A L’ELECTION DES DEPUTES
+- CHAPITRE I : DES ELIGIBILITES, INELIGIBILITES ET INCOMPATIBILITES
+  - [Article 188](art-188.md)
+  - [Article 189](art-189.md)
+  - [Article 190](art-190.md)
+  - [Article 191](art-191.md)
+  - [Article 192](art-192.md)
+  - [Article 193](art-193.md)
+  - [Article 194](art-194.md)
+  - [Article 195](art-195.md)
+  - [Article 196](art-196.md)
+  - [Article 197](art-197.md)
+  - [Article 198](art-198.md)
+  - [Article 199](art-199.md)
+  - [Article 200](art-200.md)
+- CHAPITRE II : DE LA CIRCONSCRIPTION ELECTORALE
+  - [Article 201](art-201.md)
+- CHAPITRE III : DE LA DECLARATION DE CANDIDATURE
+  - [Article 202](art-202.md)
+  - [Article 203](art-203.md)
+  - [Article 204](art-204.md)
+- CHAPITRE IV : DU PLAFONNEMENT DES DEPENSES ET DE LA TENUE DES COMPTES DE CAMPAGNE
+  - [Article 205](art-205.md)
+  - [Article 206](art-206.md)
+- CHAPITRE V : DE LA CAMPAGNE ELECTORALE
+  - [Article 207](art-207.md)
+- CHAPITRE VI : DU COLLEGE ELECTORAL
+  - [Article 208](art-208.md)
+- CHAPITRE VII : DES MODALITES ET DES CONDITIONS D'ELECTION
+  - [Article 209](art-209.md)
+  - [Article 210](art-210.md)
+  - [Article 211](art-211.md)
+  - [Article 212](art-212.md)
+- CHAPITRE VIII : DE LA DETERMINATION DES ELUS
+  - [Article 213](art-213.md)
+  - [Article 214](art-214.md)
+  - [Article 215](art-215.md)
+- CHAPITRE IX : DU NOMBRE ET DE LA REPARTITION DES SIEGES DES DEPUTES
+  - [Article 216](art-216.md)
+- CHAPITRE X : DU REMPLACEMENT DES DEPUTES ET SUPPLEANTS PENDANT LA LEGISLATURE
+  - [Article 217](art-217.md)
+  - [Article 218](art-218.md)
+  - [Article 219](art-219.md)
+  - [Article 220](art-220.md)
+- TITRE III : DES DISPOSITIONS RELATIVES A L’ELECTION DES SENATEURS
+- CHAPITRE I : DE L’ELIGIBILITE, DES INELIGIBILITES ET DES INCOMPATIBILITES
+- Section 1 : De l'éligibilité
+- Section 2 : Des inéligibilités
+  - [Article 222](art-222.md)
+  - [Article 223](art-223.md)
+  - [Article 224](art-224.md)
+- Section 3 : Des incompatibilités
+  - [Article 225](art-225.md)
+  - [Article 226](art-226.md)
+  - [Article 227](art-227.md)
+  - [Article 228](art-228.md)
+  - [Article 229](art-229.md)
+  - [Article 230](art-230.md)
+  - [Article 231](art-231.md)
+  - [Article 232](art-232.md)
+- CHAPITRE II : DE LA CIRCONSCRIPTION ELECTORALE
+  - [Article 233](art-233.md)
+- CHAPITRE III : DE LA DECLARATION DE CANDIDATURE
+  - [Article 234](art-234.md)
+  - [Article 235](art-235.md)
+- CHAPITRE IV : DU PLAFONNEMENT DES DEPENSES ET DE LA TENUE DES COMPTES DE CAMPAGNE
+  - [Article 236](art-236.md)
+  - [Article 237](art-237.md)
+- CHAPITRE V : DE LA CAMPAGNE ELECTORALE
+  - [Article 238](art-238.md)
+- CHAPITRE VI : DU COLLEGE ELECTORAL
+  - [Article 239](art-239.md)
+  - [Article 240](art-240.md)
+- CHAPITRE VII : DES MODALITES ET DES CONDITIONS D’ELECTION
+  - [Article 241](art-241.md)
+  - [Article 242](art-242.md)
+  - [Article 243](art-243.md)
+- CHAPITRE VIII : DE LA DETERMINATION DES ELUS
+  - [Article 244](art-244.md)
+  - [Article 245](art-245.md)
+  - [Article 246](art-246.md)
+- CHAPITRE IX : DU NOMBRE ET DE LA REPARTITION DES SIEGES DES SENATEURS
+  - [Article 247](art-247.md)
+  - [Article 248](art-248.md)
+- CHAPITRE X : DU REMPLACEMENT DES SENATEURS PENDANT LA LEGISLATURE
+  - [Article 249](art-249.md)
+  - [Article 250](art-250.md)
+  - [Article 251](art-251.md)
+  - [Article 252](art-252.md)
+- TITRE IV : DES DISPOSITIONS RELATIVES A L’ELECTION DES MEMBRES DES CONSEILS LOCAUX ET DES MEMBRES DES BUREAUX
+- CHAPITRE I : DE L’ELECTION DES MEMBRES DES CONSEILS LOCAUX
+- Section 1 : Du mode de scrutin et de la durée du mandat
+  - [Article 253](art-253.md)
+  - [Article 254](art-254.md)
+  - [Article 255](art-255.md)
+  - [Article 256](art-256.md)
+  - [Article 257](art-257.md)
+  - [Article 258](art-258.md)
+- Section 2 : Des circonscriptions électorales
+  - [Article 259](art-259.md)
+- Section 3 : De l'éligibilité, des inéligibilités et des incompatibilités
+  - [Article 260](art-260.md)
+  - [Article 261](art-261.md)
+  - [Article 262](art-262.md)
+- Section 4 : De la déclaration de candidature
+  - [Article 263](art-263.md)
+- Section 5 : Du renouvellement général ou partiel des conseils
+  - [Article 264](art-264.md)
+  - [Article 265](art-265.md)
+  - [Article 266](art-266.md)
+  - [Article 267](art-267.md)
+  - [Article 268](art-268.md)
+  - [Article 269](art-269.md)
+  - [Article 270](art-270.md)
+  - [Article 271](art-271.md)
+- Section 6 : De la détermination des élus
+  - [Article 272](art-272.md)
+- CHAPITRE II : DE L’ELECTION DES MEMBRES DES BUREAUX DES CONSEILS LOCAUX
+- Section 1 : De l’élection du président et des vice-présidents du conseil départemental
+  - [Article 273](art-273.md)
+- Section 2 : De l’élection du maire et des adjoints au maire
+  - [Article 274](art-274.md)
+- Section 3 : De l’élection du maire d'arrondissement et des adjoints au maire d’arrondissement
+  - [Article 275](art-275.md)
+  - [Article 276](art-276.md)
+- CHAPITRE III : DU PLAFONNEMENT DES DEPENSES ET DE LA TENUE DES COMPTES DE CAMPAGNE
+  - [Article 277](art-277.md)
+- CHAPITRE IV : DES MODALITES D’ATTRIBUTION DES SIEGES DES CONSEILS LOCAUX
+  - [Article 278](art-278.md)
+  - [Article 279](art-279.md)
+  - [Article 280](art-280.md)
+  - [Article 281](art-281.md)
+  - [Article 282](art-282.md)
+  - [Article 283](art-283.md)
+  - [Article 284](art-284.md)
+- TITRE V : DES DISPOSITIONS RELATIVES AUX OPERATIONS REFERENDAIRES
+- CHAPITRE I : DU REFERENDUM NATIONAL
+- Section 1 : Des dispositions générales
+  - [Article 285](art-285.md)
+  - [Article 286](art-286.md)
+  - [Article 287](art-287.md)
+  - [Article 288](art-288.md)
+  - [Article 289](art-289.md)
+- Section 2 : De la convocation du collège électoral et de l’organisation du scrutin
+  - [Article 290](art-290.md)
+  - [Article 291](art-291.md)
+  - [Article 292](art-292.md)
+  - [Article 293](art-293.md)
+  - [Article 294](art-294.md)
+  - [Article 295](art-295.md)
+- Section 3 : Du recensement des votes
+  - [Article 296](art-296.md)
+  - [Article 297](art-297.md)
+  - [Article 298](art-298.md)
+  - [Article 299](art-299.md)
+  - [Article 300](art-300.md)
+  - [Article 301](art-301.md)
+  - [Article 302](art-302.md)
+- Section 4 : Des dispositions diverses
+  - [Article 303](art-303.md)
+- CHAPITRE II : DU REFERENDUM D’INITIATIVE LOCALE
+- Section 1 : Des dispositions générales
+  - [Article 304](art-304.md)
+  - [Article 305](art-305.md)
+  - [Article 306](art-306.md)
+  - [Article 307](art-307.md)
+  - [Article 308](art-308.md)
+  - [Article 309](art-309.md)
+  - [Article 310](art-310.md)
+  - [Article 311](art-311.md)
+  - [Article 312](art-312.md)
+  - [Article 313](art-313.md)
+- Section 2 : De l’information des citoyens, de la campagne électorale et des opérations de vote
+  - [Article 314](art-314.md)
+  - [Article 315](art-315.md)
+  - [Article 316](art-316.md)
+  - [Article 317](art-317.md)
+  - [Article 318](art-318.md)
+  - [Article 319](art-319.md)
+  - [Article 320](art-320.md)
+- LIVRE III : DES DISPOSITIONS PENALES ET DU CONTENTIEUX
+- TITRE I : DES DISPOSITIONS PENALES
+- CHAPITRE IER : DES DELITS ELECTORAUX ANTERIEURS AUX OPERATIONS DE VOTE
+  - [Article 321](art-321.md)
+  - [Article 322](art-322.md)
+  - [Article 323](art-323.md)
+  - [Article 324](art-324.md)
+  - [Article 325](art-325.md)
+  - [Article 326](art-326.md)
+- CHAPITRE II : DES DELITS ELECTORAUX CONCOMITANTS AUX OPERATIONS DE VOTE
+  - [Article 327](art-327.md)
+  - [Article 328](art-328.md)
+  - [Article 329](art-329.md)
+  - [Article 330](art-330.md)
+  - [Article 331](art-331.md)
+  - [Article 332](art-332.md)
+  - [Article 333](art-333.md)
+- CHAPITRE III : DES INFRACTIONS POSTERIEURES AU VOTE OU SE RAPPORTANT A PLUSIEURS PHASES
+  - [Article 334](art-334.md)
+  - [Article 335](art-335.md)
+  - [Article 336](art-336.md)
+  - [Article 337](art-337.md)
+  - [Article 338](art-338.md)
+  - [Article 339](art-339.md)
+- CHAPITRE IV : DES DISPOSITIONS DE PROCEDURE ET DES DISPOSITIONS CONNEXES
+  - [Article 340](art-340.md)
+  - [Article 341](art-341.md)
+  - [Article 342](art-342.md)
+  - [Article 343](art-343.md)
+  - [Article 344](art-344.md)
+- TITRE II : DU CONTENTIEUX ELECTORAL ET REFERENDAIRE
+- CHAPITRE I : DU CONTENTIEUX DE L’INSCRIPTION SUR LES LISTES ELECTORALES
+  - [Article 345](art-345.md)
+  - [Article 346](art-346.md)
+  - [Article 347](art-347.md)
+  - [Article 348](art-348.md)
+- CHAPITRE II : DU CONTENTIEUX DE LA CANDIDATURE
+  - [Article 349](art-349.md)
+  - [Article 350](art-350.md)
+- CHAPITRE III : DU CONTENTIEUX DES RESULTATS DES ELECTIONS ET DU REFERENDUM
+  - [Article 351](art-351.md)
+  - [Article 352](art-352.md)
+  - [Article 353](art-353.md)
+  - [Article 354](art-354.md)
+  - [Article 355](art-355.md)
+  - [Article 356](art-356.md)
+  - [Article 357](art-357.md)
+  - [Article 358](art-358.md)
+  - [Article 359](art-359.md)
+  - [Article 360](art-360.md)
+  - [Article 361](art-361.md)
+  - [Article 362](art-362.md)
+  - [Article 363](art-363.md)
+  - [Article 364](art-364.md)
+  - [Article 365](art-365.md)
+  - [Article 366](art-366.md)
+  - [Article 367](art-367.md)
+- CHAPITRE IV : DU CONTENTIEUX DES COMPTES DE CAMPAGNE ELECTORALE
+  - [Article 368](art-368.md)
+  - [Article 369](art-369.md)
+  - [Article 370](art-370.md)
+  - [Article 371](art-371.md)
+  - [Article 372](art-372.md)
+  - [Article 373](art-373.md)
+- LIVRE IV : DES DISPOSITIONS TRANSITOIRES, DIVERSES ET FINALES
+- TITRE I : DES DISPOSITIONS TRANSITOIRES
+  - [Article 374](art-374.md)
+  - [Article 375](art-375.md)
+  - [Article 376](art-376.md)
+  - [Article 377](art-377.md)
+- TITRE II : DES DISPOSITIONS FINALES
+  - [Article 378](art-378.md)
+  - [Article 379](art-379.md)
