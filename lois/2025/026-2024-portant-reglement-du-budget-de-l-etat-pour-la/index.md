@@ -1,0 +1,140 @@
+# Loi N° 026/2024 du 01/01/1970 portant règlement du budget de l’Etat pour la gestion de l’année 2022
+
+- Nature: Loi
+- Numéro: 026/2024
+- Autorité: PARLEMENT DE LA TRANSITION
+- Publication: Journal officiel n°53 SEXIES du 2025-02-06
+- Source: https://www.journal-officiel.ga/21613-026-2024/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- PREMIERE PARTIE : DES RESULTATS DE LA COMPTABILITE BUDGETAIRE ET DE LA COMPTABILITE GENERALE ET, DU QUITUS DU GOUVERNEMENT
+- CHAPITRE PREMIER : DU RESULTAT DE LA COMPTABILITE BUDGETAIRE
+  - [Article 2](art-002.md)
+- SECTION 1 : DES REALISATIONS DES RECETTES BUDGETAIRES
+  - [Article 3](art-003.md)
+- Titre 1 : Recettes Fiscales
+- Titre 2 : Dons, Legs et Fonds de Concours
+- Titre 3 : Cotisations Sociales
+- Titre 4 : Autres Recettes
+- TITRE 1 : RECETTES FISCALES
+- TITRE 2 : DONS, LEGS ET FONDS DE CONCOURS
+- TITRE 3 : COTISATIONS SOCIALES
+- TITRE 4 : AUTRES RECETTES
+  - [Article 4](art-004.md)
+- TITRE 1 : RECETTES FISCALES
+- TITRE 2 : DONS, LEGS ET FONDS DE CONCOURS
+- TITRE 3 : COTISATIONS SOCIALES
+- TITRE 4 : AUTRES RECETTES
+  - [Article 5](art-005.md)
+- SECTION 2 : DES PRELEVEMENTS ET DES AFFECTATIONS DES RECETTES BUDGETAIRES
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- SECTION 3 : DES DEPENSES BUDGETAIRES
+  - [Article 10](art-010.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 11](art-011.md)
+- Titre 1. Charges financières de la dette
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- SECTION 4 : DES SOLDES REPORTABLES
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Titre 2 : Dons, legs et fonds de concours
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 4 : Autres recettes
+- Titre 4. Dépenses de transfert
+- Titre 3. Cotisations sociales
+- Titre 6. Autres dépenses
+- Titre 4. Dépenses de transfert
+- Titre 3. Cotisations sociales
+- Titre 2. Dépenses de personnel
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 2. Dépenses de personnel
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d'investissement
+- Titre 6. Autres dépenses
+- Titre 5. Dépenses d'investissement
+- Titre 1. Recettes fiscales
+- Titre 3. Dépenses de biens et services
+- Titre 1. Recettes fiscales
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 4. Autres recettes
+- Titre 3. Dépenses de biens et services
+- Titre 4. Autres recettes
+- Titre 5. Dépenses d’investissement
+- Titre 1. Recettes fiscales
+- Titre 2. Dépenses de personnel
+- Titre 3. Dépenses de biens et services
+- Titre 5. Dépenses d’investissement
+- Titre 6. Autres dépenses
+- Titre 3. Dépenses de biens et services
+- Titre 4. Autres recettes
+- Titre 4. Dépenses de transfert
+- Titre 5. Dépenses d’investissement
+  - [Article 17](art-017.md)
+- CHAPITRE II : DES OPERATIONS DE TRESORERIE ET DE FINANCEMENT
+  - [Article 18](art-018.md)
+- SECTION 1 : DES RESSOURCES DE TRESORERIE ET DE FINANCEMENT
+  - [Article 19](art-019.md)
+- SECTION 2 : DES CHARGES DE TRESORERIE ET DE FINANCEMENT
+  - [Article 20](art-020.md)
+- SECTION 3 : DES CONVENTIONS DE PRET AVEC LES BAILLEURS DE FONDS
+  - [Article 21](art-021.md)
+- CHAPITRE III : DES RESULTATS DE LA COMPTABILITE GENERALE
+- SECTION 1 : DE LA PRESENTATION DU BILAN
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- SECTION 2 : DE LA PRESENTATION DU COMPTE DE RESULTAT
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- CHAPITRE IV : DU QUITUS
+  - [Article 26](art-026.md)
+- DEUXIEME PARTIE : DE LA MODIFICATION DES CREDITS
+- CHAPITRE PREMIER : DE LA RATIFICATION DES MOUVEMENTS DE CREDITS
+  - [Article 27](art-027.md)
+- Titre source
+- Titre destination
+  - [Article 28](art-028.md)
+- Titre
+- Titre
+  - [Article 29](art-029.md)
