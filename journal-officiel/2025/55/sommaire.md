@@ -1,0 +1,5 @@
+# Journal officiel n°55 du 2025-02-16
+
+Source : https://www.journal-officiel.ga/21615-journal-officiel-n55/
+
+- PRESIDENCE DE LA REPUBLIQUE — [Ordonnance N° 005/PR/MEP du 27/01/2025 fixant le régime particulier des pensions de retraite des Gouverneurs de Province](../../../ordonnances/2025/005-pr-mep-fixant-le-regime-particulier-des-pensions-de/index.md)
