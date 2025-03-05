@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/21674-journal-officiel-n57-ter/
 
 - MINISTERE DE L'INTERIEUR ET DE LA SECURITE — [Arrêté N° 000514/MIS du 28/02/2025 fixant les attributions, le nombre et les modalités de fonctionnement des commissions d’enrôlement](../../../arretes/2025/02/000514-mis-fixant-les-attributions-le-nombre-et-les/index.md)
+- MINISTERE DE L'INTERIEUR ET DE LA SECURITE — [Arrêté N° 000515/MIS du 28/02/2025 fixant la composition des commissions locales d’enrôlement](../../../arretes/2025/02/000515-mis-fixant-la-composition-des-commissions-locales-d/index.md)
