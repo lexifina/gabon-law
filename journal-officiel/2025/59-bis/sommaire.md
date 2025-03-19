@@ -1,0 +1,5 @@
+# Journal officiel n°59 BIS du 2025-03-19
+
+Source : https://www.journal-officiel.ga/21705-journal-officiel-n59-bis/
+
+- MINISTERE DE L'INTERIEUR ET DE LA SECURITE — [Arrêté N° 000972/MIS du 18/03/2025 modifiant certaines dispositions de l’arrêté n°000687/MIS du 11 mars 2025 portant nomination des membres et composition des commissions électorales locales pour l’élection du Président de la République](../../../arretes/2025/03/000972-mis-modifiant-certaines-dispositions-de-l-arrete-n/index.md)
