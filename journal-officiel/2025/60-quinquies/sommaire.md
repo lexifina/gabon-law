@@ -4,3 +4,4 @@ Source : https://www.journal-officiel.ga/21745-journal-officiel-n60-quinquies/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0181/PT-PR du 27/03/2025 portant nomination à l’Assemblée Nationale de la Transition](../../../decrets/2025/03/0181-pt-pr-portant-nomination-a-l-assemblee-nationale-de-la/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0167/PR du 26/03/2025 portant promulgation de la loi n°005/2025 du 26 mars 2025 portant règlementation et promotion des activités commerciales en République Gabonaise](../../../decrets/2025/03/0167-pr-portant-promulgation-de-la-loi-n-005-2025-du-26/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0168/PT-PR du 26/03/2025 portant nominations au Sénat de la Transition](../../../decrets/2025/03/0168-pt-pr-portant-nominations-au-senat-de-la-transition/index.md)
