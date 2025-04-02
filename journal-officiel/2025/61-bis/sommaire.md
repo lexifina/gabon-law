@@ -1,0 +1,5 @@
+# Journal officiel n°61 BIS du 2025-04-02
+
+Source : https://www.journal-officiel.ga/21761-journal-officiel-n-61-bis/
+
+- MINISTERE DE LA PLANIFICATION ET DE LA PROSPECTIVE — [Décret N° 0147/PR/MPP du 21/03/2025 modifiant et complétant les dispositions du décret n°0241/PR/MER du 06 septembre 2022 portant organisation d'un recensement général de la population et des logements en République Gabonaise en 2023](../../../decrets/2025/03/0147-pr-mpp-modifiant-et-completant-les-dispositions-du/index.md)
