@@ -1,0 +1,5 @@
+# Journal officiel n°64 TER du 2025-04-24
+
+Source : https://www.journal-officiel.ga/21772-journal-officiel-n64-ter/
+
+- MINISTERE DE LA JUSTICE GARDE DES SCEAUX — [Décret N° 0515/PR/MJGS du 05/10/2015 portant attribution de la nationalité gabonaise par voie de naturalisation](../../../decrets/2015/10/0515-pr-mjgs-portant-attribution-de-la-nationalite-gabonaise/index.md)
