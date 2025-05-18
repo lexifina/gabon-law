@@ -1,0 +1,5 @@
+# Journal officiel n°67 QUATER du 2025-05-18
+
+Source : https://www.journal-officiel.ga/21815-journal-officiel-n67-quater/
+
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0236/PR du 15/05/2025 portant attributions, composition et fonctionnent du Conseil de cabinet du Président de la République](../../../decrets/2025/05/0236-pr-portant-attributions-composition-et-fonctionnent/index.md)
