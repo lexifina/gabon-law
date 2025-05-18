@@ -1,0 +1,75 @@
+# Décret N° 0235/PR du 15/05/2025 portant organisation de la Présidence de la République
+
+- Nature: Décret
+- Numéro: 0235/PR
+- Date du texte: 2025-05-15
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°67 QUATER du 2025-05-18
+- Source: https://www.journal-officiel.ga/21816-0235-pr-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Chapitre Ier : Du Secrétariat Général
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Section 1 : Du cabinet du Secrétaire Général
+  - [Article 11](art-011.md)
+- Section 2 : Des Services Administratifs
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Section 3 : Des Départements techniques
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Chapitre II : Du Cabinet du Président de la République
+  - [Article 22](art-022.md)
+- Section 1 : Du Cabinet Civil
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+- Section 2 : Du Cabinet Privé
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+- Section 3 : Du Cabinet Militaire
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Section 4 : Des Hauts-Représentants Personnels
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Chapitre III : De l’Etat-major Particulier
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Chapitre IV : Du Conseil National de Sécurité
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+- Chapitre V : Du Secrétariat Général du Gouvernement
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+- Chapitre VI : Des dispositions diverses et finales
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
