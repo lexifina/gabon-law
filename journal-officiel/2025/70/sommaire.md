@@ -18,3 +18,4 @@ Source : https://www.journal-officiel.ga/21838-journal-officiel-n70/
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0256/PR du 29/05/2025 fixant les attributions du Ministre des Mines et des Ressources Géologiques](../../../decrets/2025/05/0256-pr-fixant-les-attributions-du-ministre-des-mines-et/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0257/PR du 29/05/2025 fixant les attributions du Ministre du Pétrole et du Gaz](../../../decrets/2025/05/0257-pr-fixant-les-attributions-du-ministre-du-petrole-et/index.md)
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0258/PR du 29/05/2025 fixant les attributions du Ministre de la Santé](../../../decrets/2025/05/0258-pr-fixant-les-attributions-du-ministre-de-la-sante/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0259/PR du 29/05/2025 fixant les attributions du Ministre du Logement, de l'Habitat, de l'Urbanisme et du Cadastre](../../../decrets/2025/05/0259-pr-fixant-les-attributions-du-ministre-du-logement/index.md)
