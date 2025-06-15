@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/21862-journal-officiel-n71/
 
 - PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0263/PR du 29/05/2025 fixant les attributions du Ministre de l’Enseignement Supérieur et de la Recherche Scientifique](../../../decrets/2025/05/0263-pr-fixant-les-attributions-du-ministre-de-l/index.md)
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0265/PR du 29/05/2025 fixant les attributions du Ministre du Travail, du Plein Emploi et du Dialogue Social](../../../decrets/2025/05/0265-pr-fixant-les-attributions-du-ministre-du-travail-du/index.md)
