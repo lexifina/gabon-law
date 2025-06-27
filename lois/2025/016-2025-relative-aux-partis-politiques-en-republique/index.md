@@ -1,0 +1,111 @@
+# Loi N° 016/2025 du 27/06/2025 relative aux partis politiques en République Gabonaise
+
+- Nature: Loi
+- Numéro: 016/2025
+- Date du texte: 2025-06-27
+- Autorité: PARLEMENT DE LA TRANSITION
+- Publication: Journal officiel n°72 TER du 2025-06-27
+- Source: https://www.journal-officiel.ga/22488-016-2025/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- TITRE PREMIER : DES DISPOSITIONS GENERALES
+- Chapitre Ier : Des définitions
+  - [Article 2](art-002.md)
+- Chapitre II : Des principes généraux
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- TITRE II : DE LA FORMATION DES PARTIS POLITIQUES, DE l’ADHESION ET DE LA DEMISSION
+- Chapitre Ier : De la formation des partis politiques
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Chapitre II : De l’adhésion et de la démission
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- TITRE III : DE LA LEGALISATION DES PARTIS POLITIQUES
+- Chapitre Ier : De l’objet et de la procédure de légalisation
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Chapitre II : Du contentieux de la légalisation des partis
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- TITRE IV : DES PRINCIPES D’ORGANISATION ET D’ADMINISTRATION DES PARTIS POLITIQUES
+- Chapitre Ier : Des principes d’organisation des partis politiques
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Chapitre II : Des principes d’administration des partis
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+- TITRE V : DES RESSOURCES ET DU CONTROLE FINANCIER DES PARTIS POLITIQUES
+- Chapitre Ier : Des ressources des partis politiques
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+- Chapitre II : Du contrôle du financement des partis
+  - [Article 50](art-050.md)
+- TITRE VI : DES UNIONS ET DES SCISSIONS DES PARTIS POLITIQUES
+- Chapitre Ier : De l'union des partis politiques
+  - [Article 51](art-051.md)
+- Section 1 : Du groupement des partis politiques
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+- Section 2 : De la fusion des partis politiques
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+- Chapitre II : De la scission des partis politiques
+  - [Article 62](art-062.md)
+- TITRE VII : DU REGLEMENT DES DIFFERENDS AU SEIN DES PARTIS, DES SUSPENSION ET DE LA DISSOLUTION DES PARTIS
+- Chapitre Ier : Du règlement des différends au sein des partis politiques
+  - [Article 63](art-063.md)
+- Chapitre II : Des suspensions des partis politiques
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+- Chapitre III : De la dissolution des partis politiques
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+- TITRE VIII : DES DISPOSITIONS TRANSITOIRES ET FINALES
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
