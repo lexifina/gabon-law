@@ -1,0 +1,5 @@
+# Journal officiel n°76 du 2025-07-23
+
+Source : https://www.journal-officiel.ga/21932-journal-officiel-n76/
+
+- MINISTÈRE DE L’INTÉRIEUR, DE LA SÉCURITÉ ET DE LA DECENTRALISATION — [Arrêté N° 020/MISD du 21/07/2025 modifiant certaines dispositions de l’arrêté n°019/MISD du 21 juillet 2025 portant nomination des membres et composition des commissions électorales locales pour l’élection des députés et l’élection des membres des Conseils départementaux et des Conseils municipaux de l’année 2025](../../../arretes/2025/07/020-misd-modifiant-certaines-dispositions-de-l-arrete-n/index.md)
