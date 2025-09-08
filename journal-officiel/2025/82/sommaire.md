@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/21997-journal-officiel-n82/
 
 - MINISTERE DE L’ENVIRONNEMENT, DE L’ECOLOGIE ET DU CLIMAT — [Arrêté N° 000218/MEEC du 02/09/2025 portant obligation de mise en œuvre des bouchons solidaires sur les bouteilles en plastique à usage unique en République Gabonaise](../../../arretes/2025/09/000218-meec-portant-obligation-de-mise-en-uvre-des-bouchons/index.md)
+- MINISTERE DE L’ENTREPREUNARIAT, DU COMMERCE ET DES PETITES ET MOYENNES ENTREPRISES ET DES PETITES ET MOYENNES INDUSTRIES — [Arrêté N° 000548/MECPMEPMI du 25/06/2025 attribuant l'Agrément PME à l'entreprise OGOOUE TECHNOLOGIES](../../../arretes/2025/06/000548-mecpmepmi-attribuant-l-agrement-pme-a-l-entreprise-ogooue/index.md)
