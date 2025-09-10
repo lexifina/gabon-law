@@ -1,0 +1,5 @@
+# Journal officiel n°82 BIS du 2025-09-10
+
+Source : https://www.journal-officiel.ga/21998-journal-officiel-n82-bis/
+
+- MINISTERE DE L’ENTREPREUNARIAT, DU COMMERCE ET DES PETITES ET MOYENNES ENTREPRISES ET DES PETITES ET MOYENNES INDUSTRIES — [Arrêté N° 000554/MECPMEPMI du 25/06/2025 attribuant l'Agrément PME à l'entreprise SOLUTIONS INTEGREES DE TECHNOLOGIE](../../../arretes/2025/06/000554-mecpmepmi-attribuant-l-agrement-pme-a-l-entreprise/index.md)
