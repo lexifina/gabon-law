@@ -1,0 +1,5 @@
+# Journal officiel n°86 BIS du 2025-10-10
+
+Source : https://www.journal-officiel.ga/22102-journal-officiel-n86-bis/
+
+- PARLEMENT DE LA TRANSITION — [Loi N° 012/2025 du 07/10/2025 portant ratification de l'ordonnance n°0013/PR/MENIC du 23 février 2025 portant création, attributions et organisation de l'Institut de Formation des Professeurs d'Ecoles en République Gabonaise](../../../lois/2025/012-2025-portant-ratification-de-l-ordonnance-n-0013-pr/index.md)
