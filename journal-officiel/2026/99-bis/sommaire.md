@@ -6,3 +6,4 @@ Source : https://www.journal-officiel.ga/22283-journal-officiel-n99-bis/
 - VICE -PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00004/PR du 05/01/2026 portant nomination (Régularisation)](../../../decrets/2026/01/00004-pr-portant-nomination-regularisation/index.md)
 - VICE -PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00005/PR du 05/01/2026 portant nomination (Régularisation)](../../../decrets/2026/01/00005-pr-portant-nomination-regularisation/index.md)
 - VICE -PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00006/PR du 05/01/2026 portant nomination (Régularisation)](../../../decrets/2026/01/00006-pr-portant-nomination-regularisation/index.md)
+- VICE -PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00007/PR du 05/01/2026 portant nomination](../../../decrets/2026/01/00007-pr-portant-nomination/index.md)
