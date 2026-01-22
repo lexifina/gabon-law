@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/22283-journal-officiel-n99-bis/
 
 - MINISTERE DU LOGEMENT, DE l’HABITAT, DE L’URANISME ET DU CADASTRE — [Arrêté N° 000001/MLHUC/CAB-M du 14/01/2026 portant création, attributions, organisation et fonctionnement de la Commission Permanente des Textes du Ministère du Logement, de l'Habitat, de l'Urbanisme et du Cadastre](../../../arretes/2026/01/000001-mlhuc-cab-m-portant-creation-attributions-organisation-et/index.md)
+- VICE -PRESIDENCE DE LA REPUBLIQUE — [Décret N° 00004/PR du 05/01/2026 portant nomination (Régularisation)](../../../decrets/2026/01/00004-pr-portant-nomination-regularisation/index.md)
