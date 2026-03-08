@@ -1,0 +1,15 @@
+# Arrêté N° 000196/MEFDPLVC du 22/12/2025 portant retrait d'agrément de Monsieur El Hadji MAMADOU FAYE en qualité de Directeur Général de la Compagnie Financière Africaine Gabon (COFINA GABON)
+
+- Nature: Arrêté
+- Numéro: 000196/MEFDPLVC
+- Date du texte: 2025-12-22
+- Autorité: MINISTERE DE L’ECONOMIE, DES FINANCES, DE LA DETTE ET DES PARTICIPATIONS, CHARGE DE LA LUTTE CONTRE LA VIE CHERE
+- Publication: Journal officiel n°106 du 2026-03-08
+- Source: https://www.journal-officiel.ga/22336-000196-mefdplvc-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
