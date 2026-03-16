@@ -1,0 +1,76 @@
+# Ordonnance N° 0003/PR/2026 du 26/02/2026 relative à l’archivage électronique en République Gabonaise
+
+- Nature: Ordonnance
+- Numéro: 0003/PR/2026
+- Date du texte: 2026-02-26
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°107 du 2026-03-16
+- Source: https://www.journal-officiel.ga/22348-0003-pr-2026-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : Du champ d'application et des définitions
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- Chapitre II : Des principes généraux
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Chapitre III : Du cadre institutionnel
+  - [Article 11](art-011.md)
+- Chapitre IV : De la constitution et de la conservation des archives électroniques
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+- Section 1 : De la dématérialisation
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Section 2 : De la création du document numérique
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Section 3 : De la conservation des archives électroniques
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Section 4 : De l'authenticité et de la fiabilité des archives numériques ou électroniques
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+- Chapitre V : De la gestion des archives électroniques
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+- Chapitre VI : Des structures d'appui à l'archivage électronique
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+- Chapitre VI : Des dispositions diverses et finales
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
