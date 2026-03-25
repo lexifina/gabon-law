@@ -1,0 +1,130 @@
+# Ordonnance N° 0004/PR/2026 du 26/02/2026 portant Code de la Nationalité Gabonaise
+
+- Nature: Ordonnance
+- Numéro: 0004/PR/2026
+- Date du texte: 2026-02-26
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°108 BIS du 2026-03-25
+- Source: https://www.journal-officiel.ga/22363-0004-pr-2026-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Titre I : Des dispositions générales
+- Chapitre Ier : Des définitions et des dispositions communes
+- Section 1 : Des définitions
+  - [Article 2](art-002.md)
+- Section 2 : Des dispositions communes
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Chapitre II : De l'objet
+  - [Article 8](art-008.md)
+- Chapitre III : Des principes
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Titre II : De la reconnaissance de la nationalité gabonaise à titre de nationalité d'origine
+  - [Article 20](art-020.md)
+- Chapitre Ier : De la nationalité gabonaise à titre de nationalité d'origine par la filiation d'ascendance autochtone
+  - [Article 21](art-021.md)
+- Chapitre II : De la Nationalité gabonaise à titre de nationalité d’origine, par la filiation adoptive
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+- Chapitre III : De la nationalité gabonaise à titre de nationalité d'origine par la naissance sur le territoire de la République Gabonaise
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Titre III : De l'acquisition de la nationalité gabonaise
+  - [Article 36](art-036.md)
+- Chapitre Ier : De l'acquisition de la nationalité gabonaise par le mariage
+- Section 1 : Des principes
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Chapitre II : De l'acquisition de la nationalité gabonaise par la naturalisation
+- Section 1 : Des principes
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+- Section 2 : Des effets propres à la naturalisation
+  - [Article 50](art-050.md)
+- Chapitre III : De l'acquisition de la nationalité gabonaise par la réintégration
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+- Chapitre IV : Des effets communs aux modes d'acquisition de la nationalité gabonaise
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+- Titre IV : De la perte de la nationalité gabonaise
+  - [Article 59](art-059.md)
+- Chapitre Ier : De la perte de la nationalité gabonaise par renonciation
+- Section 1 : de la renonciation volontaire
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+- Section 2 : De la perte de la nationalité gabonaise par renonciation tacite
+  - [Article 64](art-064.md)
+- Chapitre II : De la perte de la nationalité gabonaise par la déchéance
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+- Titre V : Des actes relatifs à l'acquisition de la nationalité gabonaise
+- Chapitre Ier : Des demandes et des notifications
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+- Chapitre II : Du certificat de nationalité
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+- Titre VI : Du contentieux de la nationalité gabonaise
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+- Titre VII : Des dispositions pénales
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+- Titre VIII : Des dispositions diverses, transitoires et finales
+- Chapitre Ier : Des dispositions diverses et transitoires
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+- Chapitre II : Des dispositions finales
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
