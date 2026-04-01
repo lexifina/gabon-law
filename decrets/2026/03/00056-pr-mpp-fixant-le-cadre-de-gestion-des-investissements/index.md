@@ -1,0 +1,109 @@
+# Décret N° 00056/PR/MPP du 18/03/2026 fixant le cadre de Gestion des Investissements Publics
+
+- Nature: Décret
+- Numéro: 00056/PR/MPP
+- Date du texte: 2026-03-18
+- Autorité: MINISTERE DE LA PLANIFICATION ET DE LA PROSPECTIVE
+- Publication: Journal officiel n°109 du 2026-04-01
+- Source: https://www.journal-officiel.ga/22388-00056-pr-mpp-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : Des dispositions Générales
+- Section 1 : Des définitions
+  - [Article 2](art-002.md)
+- Section 2 : De l'objet et du champ d'application
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Chapitre II : De la planification et de la programmation des investissements publics
+- Section 1 : De la procédure
+  - [Article 3](art-003-2.md)
+- Paragraphe 1 : Des Conférences de Programmation des Investissements Publics
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Paragraphe 2 : De la commission d'études sectorielles
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Section 2 : Des outils de sélection des projets d'investissement public
+  - [Article 12](art-012.md)
+- Paragraphe 1 : Du répertoire national des investissements publics
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Paragraphe 2 : De la banque de projets d'investissement public
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Paragraphe 3 : Du programme d'investissement public
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- Chapitre III : De la gestion des crédits d'investissement public
+- Section 1 : Des règles de gestion
+  - [Article 27](art-027.md)
+- Paragraphe 1 : De la gestion en autorisation d'engagement et en crédits de paiement
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Paragraphe 2 : Des mouvements de crédits d'investissement
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- Section 2 : De la procédure d'exécution
+  - [Article 43](art-043.md)
+- Paragraphe 1 : Des investissements exécutés par l'Etat
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+- Paragraphe 2 : Des partenariats publics-privés
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+- Chapitre IV : du suivi-évaluation des investissements publics
+  - [Article 51](art-051.md)
+- Section 1 : De la gouvernance et du suivi des projets d'investissement public
+  - [Article 52](art-052.md)
+- Paragraphe 1 : De la gouvernance des projets d'investissement
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+- Paragraphe 2 : Du suivi des projets d'investissement
+  - [Article 59](art-059.md)
+- Section 2 : De l'évaluation des projets d'investissements publics
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+- Paragraphe 1 : De l'évaluation ex-ante
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 65](art-065.md)
+- Paragraphe 2 : De l'évaluation ex post
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+- Chapitre III : Des dispositions diverses et finales
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
