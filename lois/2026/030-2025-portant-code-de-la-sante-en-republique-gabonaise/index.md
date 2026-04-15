@@ -1,0 +1,1138 @@
+# Loi N° 030/2025 du 05/01/2026 portant Code de la Santé en République Gabonaise
+
+- Nature: Loi
+- Numéro: 030/2025
+- Date du texte: 2026-01-05
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°110 QUINQUIES du 2026-04-15
+- Source: https://www.journal-officiel.ga/22415-030-2025-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- LIVRE I : DES FONDEMENTS DU SYSTEME NATIONAL DE SANTE
+- TITRE I : DE L'ORGANISATION INSTITUTIONNELLE
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+- Chapitre Ier : Du secteur public civil et militaire
+- Section 1 : Du secteur public civil
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Section 2 : Du secteur public militaire
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Chapitre II : Du secteur privé
+- Section 1 : Du secteur privé lucratif
+  - [Article 13](art-013.md)
+- Section 2 : Du secteur privé non lucratif
+  - [Article 14](art-014.md)
+- Chapitre III : De la médecine traditionnelle
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- TITRE II : DES PRINCIPES ET DU FONCTIONNEMENT INSTITUTIONNEL
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- Chapitre Ier : Des principes
+- Section 1 : Des principes relatifs au système de santé
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Section 2 : Des principes relatifs aux droits des usagers
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Section 3 : Des principes relatifs à l'information sanitaire
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+- Chapitre II : Du fonctionnement institutionnel
+  - [Article 49](art-049.md)
+- Section 1 : Du Ministère en charge de la Santé et des services et organes rattachés
+- Sous-section 1 : Du Ministère en charge de la Santé
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+- Sous-section 2 : Du conseil national de la santé
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+- Sous-section 3 : Du service national en charge du médicament et autres produits de santé
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+- Sous-section 4 : De la centrale d'achat des médicaments et autres produits de santé
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+- Sous-section 5 : Des formations sanitaires
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+- Sous-section 6 : Des services de planification sanitaire
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+- Section 2 : Des services et organes d'autres ministères
+  - [Article 65](art-065.md)
+- Sous-section 1 : Des services en charge du contrôle de la sécurité alimentaire
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+- Sous-section 2 : Des services en charge de l'environnement
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+- Sous-section 3 : Des services en charge de l'assurance maladie
+  - [Article 70](art-070.md)
+- Sous-section 4 : Du partenariat public-privé
+  - [Article 71](art-071.md)
+- Sous-section 5 : De la coopération internationale
+  - [Article 72](art-072.md)
+- LIVRE II : DES DISPOSITIONS SECTORIELLES
+- TITRE I : DES ACTIVITES ET DES ETABLISSEMENTS SPECIALISES
+- Chapitre Ier : De la recherche en santé
+- Section 1 : De la recherche biomédicale
+- Sous-section 1 : Des principes généraux
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+- Sous-section 2 : De l'information de la personne qui se prête à une recherche
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+- Sous-section 3 : Du comité national d'éthique pour la recherche et de l'autorité compétente
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+  - [Article 106](art-106.md)
+- Section 2 : Des autres recherches
+  - [Article 107](art-107.md)
+  - [Article 108](art-108.md)
+- Chapitre II : Des analyses biomédicales
+- Section 1 : Des principes généraux
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+  - [Article 116](art-116.md)
+- Section 2 : Des laboratoires d'analyses biomédicales
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+- Section 3 : Du laboratoire national de santé publique
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+- Section 4 : Des autres laboratoires nationaux de référence
+  - [Article 124](art-124.md)
+- Chapitre III : De la transfusion sanguine
+- Section 1 : Des définitions et des principes généraux
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+  - [Article 136](art-136.md)
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+- Section 2 : De l'hémovigilance
+  - [Article 141](art-141.md)
+  - [Article 142](art-142.md)
+  - [Article 143](art-143.md)
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+- Section 3 : Des établissements de transfusion sanguine
+- Sous-section 1 : Du centre national de transfusion sanguine
+  - [Article 146](art-146.md)
+  - [Article 147](art-147.md)
+- Sous-section 2 : Des centres régionaux de transfusion sanguine
+  - [Article 148](art-148.md)
+- Sous-section 3 : Des autres établissements de transfusion sanguine
+  - [Article 149](art-149.md)
+- Section 4 : Du schéma d'organisation de la transfusion sanguine
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+- Chapitre IV : Des activités de prélèvements de cellules et de tissus humains
+- Section 1 : Des principes généraux
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+  - [Article 157](art-157.md)
+  - [Article 158](art-158.md)
+  - [Article 159](art-159.md)
+  - [Article 160](art-160.md)
+  - [Article 161](art-161.md)
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+- Section 2 : Des prélèvements d'organes sur une personne vivante
+  - [Article 164](art-164.md)
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+  - [Article 169](art-169.md)
+- Section 3 : Des prélèvements d'organes sur une personne décédée
+  - [Article 170](art-170.md)
+  - [Article 171](art-171.md)
+  - [Article 172](art-172.md)
+  - [Article 173](art-173.md)
+  - [Article 174](art-174.md)
+- Section 4 : Des prélèvements et de la collecte des cellules et tissus humains
+  - [Article 175](art-175.md)
+  - [Article 176](art-176.md)
+  - [Article 177](art-177.md)
+  - [Article 178](art-178.md)
+  - [Article 179](art-179.md)
+  - [Article 180](art-180.md)
+  - [Article 181](art-181.md)
+  - [Article 182](art-182.md)
+  - [Article 183](art-183.md)
+- Chapitre V : De la fourniture et production de technologies sanitaires
+  - [Article 184](art-184.md)
+  - [Article 185](art-185.md)
+- Chapitre VI : De la Procréation Médicalement Assistée (PMA)
+  - [Article 186](art-186.md)
+- Section 1 : Des principes de la Procréation Médicalement Assistée (PMA)
+  - [Article 187](art-187.md)
+  - [Article 188](art-188.md)
+  - [Article 189](art-189.md)
+  - [Article 190](art-190.md)
+- Section 2 : Des différents procédés de la PMA
+  - [Article 191](art-191.md)
+  - [Article 192](art-192.md)
+- Section 3 : Des contre-indications à la Procréation Médicalement Assistée (PMA)
+  - [Article 193](art-193.md)
+- Section 4 : Des obligations des praticiens et des structures sanitaires autorisés à effectuer la Procréation Médicalement Assistée (PMA)
+  - [Article 194](art-194.md)
+  - [Article 195](art-195.md)
+- Section 5 : Des interdictions à la pratique de la PMA
+  - [Article 196](art-196.md)
+- Section 6 : Des sanctions pénales et administratives relatives à la pratique de la PMA
+- Sous-Section 1 : Des sanctions administratives
+  - [Article 197](art-197.md)
+  - [Article 198](art-198.md)
+  - [Article 199](art-199.md)
+- Sous-section 2 : Des sanctions pénales
+  - [Article 200](art-200.md)
+  - [Article 201](art-201.md)
+  - [Article 202](art-202.md)
+  - [Article 203](art-203.md)
+  - [Article 204](art-204.md)
+  - [Article 205](art-205.md)
+  - [Article 206](art-206.md)
+  - [Article 207](art-207.md)
+  - [Article 208](art-208.md)
+  - [Article 209](art-209.md)
+  - [Article 210](art-210.md)
+  - [Article 211](art-211.md)
+  - [Article 212](art-212.md)
+- TITRE II : DES DISPOSITIONS COMMUNES AUX PROFESSIONS DE SANTE
+- Chapitre Ier : De la représentation des professions libérales
+  - [Article 213](art-213.md)
+  - [Article 214](art-214.md)
+  - [Article 215](art-215.md)
+- Chapitre II : Des professionnels exerçant dans le secteur public
+  - [Article 216](art-216.md)
+- Chapitre III : Des ordres professionnels
+  - [Article 217](art-217.md)
+  - [Article 218](art-218.md)
+  - [Article 219](art-219.md)
+  - [Article 220](art-220.md)
+- Chapitre IV : Des règles communes liées à l'exercice de la profession
+  - [Article 221](art-221.md)
+  - [Article 222](art-222.md)
+  - [Article 223](art-223.md)
+  - [Article 224](art-224.md)
+  - [Article 225](art-225.md)
+  - [Article 226](art-226.md)
+  - [Article 227](art-227.md)
+  - [Article 228](art-228.md)
+  - [Article 229](art-229.md)
+  - [Article 230](art-230.md)
+  - [Article 231](art-231.md)
+  - [Article 232](art-232.md)
+  - [Article 233](art-233.md)
+  - [Article 234](art-234.md)
+  - [Article 235](art-235.md)
+  - [Article 236](art-236.md)
+  - [Article 237](art-237.md)
+  - [Article 238](art-238.md)
+- Chapitre V : De la déontologie
+  - [Article 239](art-239.md)
+  - [Article 240](art-240.md)
+- Chapitre VI : Du développement professionnel continu
+  - [Article 241](art-241.md)
+  - [Article 242](art-242.md)
+  - [Article 243](art-243.md)
+  - [Article 244](art-244.md)
+- Chapitre VII : De l'accréditation
+  - [Article 245](art-245.md)
+  - [Article 246](art-246.md)
+- TITRE III : DES DISPOSITIONS SPECIFIQUES A CHAQUE PROFESSION DE LA SANTE
+  - [Article 247](art-247.md)
+- Chapitre Ier : Des dispositions communes
+  - [Article 248](art-248.md)
+  - [Article 249](art-249.md)
+  - [Article 250](art-250.md)
+  - [Article 251](art-251.md)
+  - [Article 252](art-252.md)
+  - [Article 253](art-253.md)
+- Chapitre II : De l'exercice de la profession de médecin
+  - [Article 254](art-254.md)
+  - [Article 255](art-255.md)
+  - [Article 256](art-256.md)
+  - [Article 257](art-257.md)
+  - [Article 258](art-258.md)
+  - [Article 259](art-259.md)
+  - [Article 260](art-260.md)
+- Chapitre III : De l'exercice de la profession de chirurgien-dentiste
+  - [Article 261](art-261.md)
+  - [Article 262](art-262.md)
+  - [Article 263](art-263.md)
+  - [Article 264](art-264.md)
+  - [Article 265](art-265.md)
+  - [Article 266](art-266.md)
+  - [Article 267](art-267.md)
+- Chapitre IV : De l'exercice de la profession de sage-femme
+  - [Article 268](art-268.md)
+  - [Article 269](art-269.md)
+  - [Article 270](art-270.md)
+  - [Article 271](art-271.md)
+  - [Article 272](art-272.md)
+  - [Article 273](art-273.md)
+  - [Article 274](art-274.md)
+  - [Article 275](art-275.md)
+  - [Article 276](art-276.md)
+  - [Article 277](art-277.md)
+  - [Article 278](art-278.md)
+  - [Article 279](art-279.md)
+  - [Article 280](art-280.md)
+  - [Article 281](art-281.md)
+- Chapitre V : Des dispositions pénales applicables aux professions médicales
+- Section 1 : De l'exercice illégal de la profession
+  - [Article 282](art-282.md)
+  - [Article 283](art-283.md)
+  - [Article 284](art-284.md)
+  - [Article 285](art-285.md)
+  - [Article 286](art-286.md)
+  - [Article 287](art-287.md)
+  - [Article 288](art-288.md)
+- Section 2 : De l’usurpation de titre
+  - [Article 289](art-289.md)
+  - [Article 290](art-290.md)
+  - [Article 291](art-291.md)
+- Section 3 : Des autres dispositions pénales
+  - [Article 292](art-292.md)
+  - [Article 293](art-293.md)
+  - [Article 294](art-294.md)
+  - [Article 295](art-295.md)
+  - [Article 296](art-296.md)
+  - [Article 297](art-297.md)
+  - [Article 298](art-298.md)
+  - [Article 299](art-299.md)
+- Chapitre Ier : Des dispositions générales
+  - [Article 300](art-300.md)
+  - [Article 301](art-301.md)
+  - [Article 302](art-302.md)
+- Chapitre II : De la profession de pharmacien
+- Section 1 : De la qualification de pharmacien
+  - [Article 303](art-303.md)
+- Section 2 : De l'exercice illégal de la profession de pharmacien
+  - [Article 304](art-304.md)
+- Section 3 : Des établissements pharmaceutiques
+- Sous-section 1 : Des dispositions communes
+  - [Article 305](art-305.md)
+  - [Article 306](art-306.md)
+  - [Article 307](art-307.md)
+  - [Article 308](art-308.md)
+  - [Article 309](art-309.md)
+  - [Article 310](art-310.md)
+  - [Article 311](art-311.md)
+  - [Article 312](art-312.md)
+- Sous-section 2 : Des pharmacies d'officine
+  - [Article 313](art-313.md)
+  - [Article 314](art-314.md)
+  - [Article 315](art-315.md)
+  - [Article 316](art-316.md)
+  - [Article 317](art-317.md)
+  - [Article 318](art-318.md)
+  - [Article 319](art-319.md)
+  - [Article 320](art-320.md)
+  - [Article 321](art-321.md)
+  - [Article 322](art-322.md)
+  - [Article 323](art-323.md)
+- Sous-section 3 : Des pharmacies à usage interne
+  - [Article 324](art-324.md)
+- Sous-section 4 : Des établissements d'importation, de vente en gros et de répartition
+  - [Article 325](art-325.md)
+  - [Article 326](art-326.md)
+  - [Article 327](art-327.md)
+  - [Article 328](art-328.md)
+  - [Article 329](art-329.md)
+  - [Article 330](art-330.md)
+  - [Article 331](art-331.md)
+  - [Article 332](art-332.md)
+  - [Article 333](art-333.md)
+  - [Article 334](art-334.md)
+  - [Article 335](art-335.md)
+  - [Article 336](art-336.md)
+- Sous-section 5 : Des dépôts de médicaments
+  - [Article 337](art-337.md)
+  - [Article 338](art-338.md)
+  - [Article 339](art-339.md)
+  - [Article 340](art-340.md)
+  - [Article 341](art-341.md)
+- Sous-section 6 : Des agences de promotion des produits pharmaceutiques
+  - [Article 342](art-342.md)
+  - [Article 343](art-343.md)
+  - [Article 344](art-344.md)
+  - [Article 345](art-345.md)
+- Section 4 : Des dispositions pénales applicables en matière de pharmacie
+  - [Article 346](art-346.md)
+  - [Article 347](art-347.md)
+  - [Article 348](art-348.md)
+  - [Article 349](art-349.md)
+  - [Article 350](art-350.md)
+  - [Article 351](art-351.md)
+  - [Article 352](art-352.md)
+  - [Article 353](art-353.md)
+  - [Article 354](art-354.md)
+- Chapitre III : De la profession de préparateur en pharmacie
+- Section 1 : De la qualification de préparateur en pharmacie
+  - [Article 355](art-355.md)
+  - [Article 356](art-356.md)
+- Section 2 : Des dispositions pénales
+  - [Article 357](art-357.md)
+  - [Article 358](art-358.md)
+  - [Article 359](art-359.md)
+  - [Article 360](art-360.md)
+- Chapitre IV : De la profession d'auxiliaire en pharmacie
+- Section unique : De la qualification d'auxiliaire en pharmacie
+  - [Article 361](art-361.md)
+  - [Article 362](art-362.md)
+  - [Article 363](art-363.md)
+- Chapitre Ier : De la profession infirmière
+  - [Article 364](art-364.md)
+- Section 1 : De la pratique professionnelle des personnels infirmiers
+  - [Article 365](art-365.md)
+  - [Article 366](art-366.md)
+  - [Article 367](art-367.md)
+  - [Article 368](art-368.md)
+  - [Article 369](art-369.md)
+- Section 2 : Des dispositions pénales applicables en matière de profession infirmière
+  - [Article 370](art-370.md)
+  - [Article 371](art-371.md)
+  - [Article 372](art-372.md)
+  - [Article 373](art-373.md)
+  - [Article 374](art-374.md)
+  - [Article 375](art-375.md)
+- Chapitre II : Des dispositions communes concernant les professions paramédicales autres que la profession infirmière
+  - [Article 376](art-376.md)
+  - [Article 377](art-377.md)
+  - [Article 378](art-378.md)
+  - [Article 379](art-379.md)
+  - [Article 380](art-380.md)
+  - [Article 381](art-381.md)
+  - [Article 382](art-382.md)
+  - [Article 383](art-383.md)
+  - [Article 384](art-384.md)
+  - [Article 385](art-385.md)
+- Chapitre III : Des dispositions spécifiques concernant certaines professions paramédicales
+- Section 1 : Des masseurs-kinésithérapeutes
+  - [Article 386](art-386.md)
+  - [Article 387](art-387.md)
+  - [Article 388](art-388.md)
+  - [Article 389](art-389.md)
+- Section 2 : Des pédicures-podologues
+  - [Article 390](art-390.md)
+- Section 3 : Des ergothérapeutes
+  - [Article 391](art-391.md)
+  - [Article 392](art-392.md)
+- Section 4 : Des psychomotriciens
+  - [Article 393](art-393.md)
+  - [Article 394](art-394.md)
+- Section 5 : Des orthophonistes
+  - [Article 395](art-395.md)
+  - [Article 396](art-396.md)
+- Section 6 : Des orthoptistes
+  - [Article 397](art-397.md)
+  - [Article 398](art-398.md)
+- Section 7 : Des manipulateurs d'électroradiologie médicale
+  - [Article 399](art-399.md)
+  - [Article 400](art-400.md)
+- Section 8 : Des techniciens de laboratoire médical
+  - [Article 401](art-401.md)
+  - [Article 402](art-402.md)
+- Section 9 : Des audioprothésistes
+  - [Article 403](art-403.md)
+  - [Article 404](art-404.md)
+  - [Article 405](art-405.md)
+  - [Article 406](art-406.md)
+- Section 10 : Des opticiens lunetiers
+  - [Article 407](art-407.md)
+  - [Article 408](art-408.md)
+  - [Article 409](art-409.md)
+  - [Article 410](art-410.md)
+  - [Article 411](art-411.md)
+- Section 11 : Des Optométristes
+  - [Article 412](art-412.md)
+  - [Article 413](art-413.md)
+  - [Article 414](art-414.md)
+- Section 12 : Des prothésistes ou orthésistes pour l’appareillage des personnes handicapées
+  - [Article 415](art-415.md)
+  - [Article 416](art-416.md)
+  - [Article 417](art-417.md)
+- Section 13 : Des diététiciens
+  - [Article 418](art-418.md)
+  - [Article 419](art-419.md)
+- Section 14 : Des aides-soignants
+  - [Article 420](art-420.md)
+  - [Article 421](art-421.md)
+- Section 15 : Des ambulanciers
+  - [Article 422](art-422.md)
+  - [Article 423](art-423.md)
+- Section 16 : Des sujétions morales, du contrôle et des dispositions pénales concernant les personnels des professions visées au présent chapitre
+  - [Article 424](art-424.md)
+  - [Article 425](art-425.md)
+  - [Article 426](art-426.md)
+  - [Article 427](art-427.md)
+  - [Article 428](art-428.md)
+  - [Article 429](art-429.md)
+  - [Article 430](art-430.md)
+  - [Article 431](art-431.md)
+  - [Article 432](art-432.md)
+  - [Article 433](art-433.md)
+  - [Article 434](art-434.md)
+  - [Article 435](art-435.md)
+  - [Article 436](art-436.md)
+  - [Article 437](art-437.md)
+  - [Article 438](art-438.md)
+- Chapitre Ier : De la médecine traditionnelle
+- Section 1 : De la classification des professions de la médecine traditionnelle
+  - [Article 439](art-439.md)
+- Section 2 : De l’exercice de la profession de tradipraticien
+  - [Article 440](art-440.md)
+  - [Article 441](art-441.md)
+  - [Article 442](art-442.md)
+  - [Article 443](art-443.md)
+  - [Article 444](art-444.md)
+  - [Article 445](art-445.md)
+  - [Article 446](art-446.md)
+  - [Article 447](art-447.md)
+  - [Article 448](art-448.md)
+- Section 3 : De l'exercice illégale de la médecine traditionnelle
+  - [Article 449](art-449.md)
+  - [Article 450](art-450.md)
+  - [Article 451](art-451.md)
+  - [Article 452](art-452.md)
+  - [Article 453](art-453.md)
+- Section 4 : Du Comité National des Praticiens de la Médecine Traditionnelle
+  - [Article 454](art-454.md)
+  - [Article 455](art-455.md)
+  - [Article 456](art-456.md)
+  - [Article 457](art-457.md)
+- Chapitre II : Des médecines alternatives
+  - [Article 458](art-458.md)
+  - [Article 459](art-459.md)
+- Section 1 : Des thérapies manuelles et des pratiques énergétiques
+  - [Article 460](art-460.md)
+- Section 2 : Des approches corps-esprit
+  - [Article 461](art-461.md)
+  - [Article 462](art-462.md)
+  - [Article 463](art-463.md)
+  - [Article 464](art-464.md)
+  - [Article 465](art-465.md)
+  - [Article 466](art-466.md)
+- TITRE IV : DE L'OFFRE DE SOINS
+- Chapitre Ier : Des principes généraux, des fondements, des impératifs liés à l'offre de soins et des normes
+- Section 1 : Des principes généraux
+  - [Article 467](art-467.md)
+  - [Article 468](art-468.md)
+  - [Article 469](art-469.md)
+  - [Article 470](art-470.md)
+- Section 2 : Des fondements
+  - [Article 471](art-471.md)
+  - [Article 472](art-472.md)
+  - [Article 473](art-473.md)
+  - [Article 474](art-474.md)
+  - [Article 475](art-475.md)
+- Section 3 : Des impératifs liés à l'offre de soins
+  - [Article 476](art-476.md)
+  - [Article 477](art-477.md)
+  - [Article 478](art-478.md)
+- Section 4 : Des normes
+  - [Article 479](art-479.md)
+  - [Article 480](art-480.md)
+  - [Article 481](art-481.md)
+  - [Article 482](art-482.md)
+  - [Article 483](art-483.md)
+- Chapitre II : De l'organisation et de la planification de l'offre de soins
+- Section 1 : Au niveau central
+  - [Article 484](art-484.md)
+- Section 2 : Au niveau des directions régionales
+  - [Article 485](art-485.md)
+  - [Article 486](art-486.md)
+  - [Article 487](art-487.md)
+  - [Article 488](art-488.md)
+- Section 3 : Au niveau des établissements hospitaliers
+  - [Article 489](art-489.md)
+  - [Article 490](art-490.md)
+  - [Article 491](art-491.md)
+- LIVRE III : DES DISPOSITIONS ENTERSECTORIELLES
+- TITRE I : DES MENACES ET DES CRISES SANITAIRES GRAVES
+- Chapitre Ier : Des menaces sanitaires
+- Section 1 : Des mesures nationales d'intervention rapide
+  - [Article 492](art-492.md)
+  - [Article 493](art-493.md)
+  - [Article 494](art-494.md)
+  - [Article 495](art-495.md)
+  - [Article 496](art-496.md)
+  - [Article 497](art-497.md)
+  - [Article 498](art-498.md)
+  - [Article 499](art-499.md)
+  - [Article 500](art-500.md)
+  - [Article 501](art-501.md)
+  - [Article 502](art-502.md)
+  - [Article 503](art-503.md)
+  - [Article 504](art-504.md)
+- Section 2 : De l'état d'urgence sanitaire
+  - [Article 505](art-505.md)
+  - [Article 506](art-506.md)
+  - [Article 507](art-507.md)
+  - [Article 508](art-508.md)
+  - [Article 509](art-509.md)
+- Chapitre II : Des dispositions pénales
+  - [Article 510](art-510.md)
+  - [Article 511](art-511.md)
+- TITRE II : DE L'ACTION EN SANTE PUBLIQUE
+  - [Article 512](art-512.md)
+- Chapitre Ier : De la lutte contre les épidémies et certaines maladies transmissibles
+  - [Article 513](art-513.md)
+- Section 1 : Des vaccinations
+  - [Article 514](art-514.md)
+  - [Article 515](art-515.md)
+  - [Article 516](art-516.md)
+  - [Article 517](art-517.md)
+  - [Article 518](art-518.md)
+  - [Article 519](art-519.md)
+  - [Article 520](art-520.md)
+  - [Article 521](art-521.md)
+  - [Article 522](art-522.md)
+  - [Article 523](art-523.md)
+  - [Article 524](art-524.md)
+  - [Article 525](art-525.md)
+  - [Article 526](art-526.md)
+- Section 2 : De la lutte contre le paludisme, la tuberculose, les infections sexuellement transmissibles, l'infection à VIH et les maladies tropicales négligées
+  - [Article 527](art-527.md)
+  - [Article 528](art-528.md)
+  - [Article 529](art-529.md)
+- Section 3 : De la transmission obligatoire des données médicales individuelles à l'autorité sanitaire
+  - [Article 530](art-530.md)
+- Section 4 : Des actions de désinfection
+  - [Article 531](art-531.md)
+  - [Article 532](art-532.md)
+  - [Article 533](art-533.md)
+  - [Article 534](art-534.md)
+- Section 5 : De la lutte contre la propagation internationale des maladies
+  - [Article 535](art-535.md)
+  - [Article 537](art-537.md)
+- Chapitre II : Des dispositions pénales
+  - [Article 538](art-538.md)
+- Chapitre III : De la lutte contre les maladies non transmissibles et les fléaux sociaux
+  - [Article 539](art-539.md)
+  - [Article 540](art-540.md)
+  - [Article 541](art-541.md)
+  - [Article 542](art-542.md)
+- Chapitre IV : De l'hygiène publique et de l'assainissement
+- Section 1 : Du circuit des produits d'hygiène publique
+  - [Article 543](art-543.md)
+  - [Article 544](art-544.md)
+- Section 2 : De la qualité des eaux destinées à la consommation humaine
+  - [Article 545](art-545.md)
+  - [Article 546](art-546.md)
+  - [Article 547](art-547.md)
+  - [Article 548](art-548.md)
+- Section 3 : Du transport, du stockage et de la distribution de l'eau potable
+  - [Article 549](art-549.md)
+  - [Article 550](art-550.md)
+  - [Article 551](art-551.md)
+  - [Article 552](art-552.md)
+- Section 4 : De la surveillance des eaux de consommation humaine
+  - [Article 553](art-553.md)
+  - [Article 554](art-554.md)
+  - [Article 555](art-555.md)
+- Section 5 : Des eaux de baignade
+  - [Article 556](art-556.md)
+  - [Article 557](art-557.md)
+  - [Article 558](art-558.md)
+  - [Article 559](art-559.md)
+  - [Article 560](art-560.md)
+  - [Article 561](art-561.md)
+  - [Article 562](art-562.md)
+- Section 6 : De la protection des eaux de consommation humaine et de baignade
+  - [Article 563](art-563.md)
+  - [Article 564](art-564.md)
+  - [Article 565](art-565.md)
+  - [Article 566](art-566.md)
+- Section 7 : De l'hygiène alimentaire
+- Sous-section 1 : De l'hygiène corporelle des commerçants et employés
+  - [Article 567](art-567.md)
+  - [Article 568](art-568.md)
+- Sous-section 2 : De l'hygiène de fabrication et de préparation des denrées alimentaires
+  - [Article 569](art-569.md)
+  - [Article 570](art-570.md)
+  - [Article 571](art-571.md)
+- Sous-section 3 : De l'hygiène de stockage de denrées alimentaires
+  - [Article 572](art-572.md)
+  - [Article 573](art-573.md)
+  - [Article 574](art-574.md)
+  - [Article 575](art-575.md)
+  - [Article 576](art-576.md)
+  - [Article 577](art-577.md)
+- Sous-section 4 : De l'hygiène des boucheries et poissonneries
+  - [Article 578](art-578.md)
+  - [Article 579](art-579.md)
+- Sous-section 5 : De l'hygiène des boulangeries et pâtisseries
+  - [Article 580](art-580.md)
+- Sous-section 6 : De l’hygiène des emballages
+  - [Article 581](art-581.md)
+- Sous-section 7 : De l'hygiène des denrées alimentaires
+  - [Article 582](art-582.md)
+  - [Article 583](art-583.md)
+  - [Article 584](art-584.md)
+  - [Article 585](art-585.md)
+  - [Article 586](art-586.md)
+  - [Article 587](art-587.md)
+  - [Article 588](art-588.md)
+  - [Article 589](art-589.md)
+  - [Article 590](art-590.md)
+  - [Article 591](art-591.md)
+- Section 8 : De la lutte anti-pollution
+  - [Article 592](art-592.md)
+  - [Article 593](art-593.md)
+  - [Article 594](art-594.md)
+  - [Article 595](art-595.md)
+- Section 9 : De la protection de l’environnement
+  - [Article 596](art-596.md)
+  - [Article 597](art-597.md)
+  - [Article 598](art-598.md)
+  - [Article 599](art-599.md)
+- Section 10 : Des milieux ouverts au public
+  - [Article 600](art-600.md)
+  - [Article 601](art-601.md)
+- Section 11 : De l'hygiène des habitations
+  - [Article 602](art-602.md)
+  - [Article 603](art-603.md)
+  - [Article 604](art-604.md)
+  - [Article 605](art-605.md)
+  - [Article 606](art-606.md)
+- Section 12 : Des unités de soins médicaux
+- Sous-section 1 : Des dispositions concernant les structures
+  - [Article 607](art-607.md)
+  - [Article 608](art-608.md)
+  - [Article 609](art-609.md)
+  - [Article 610](art-610.md)
+  - [Article 611](art-611.md)
+  - [Article 612](art-612.md)
+  - [Article 613](art-613.md)
+  - [Article 614](art-614.md)
+- Sous-section 2 : De la protection du personnel
+  - [Article 615](art-615.md)
+  - [Article 616](art-616.md)
+  - [Article 617](art-617.md)
+- Sous-section 3 : De la protection des malades et des visiteurs
+  - [Article 618](art-618.md)
+  - [Article 619](art-619.md)
+- Section 13 : Des dispositions spécifiques applicables aux établissements scolaires et universitaires
+  - [Article 620](art-620.md)
+  - [Article 621](art-621.md)
+  - [Article 622](art-622.md)
+- Section 14 : Des salons de beauté et des salles de spectacle
+  - [Article 623](art-623.md)
+- Section 15 : Des dispositions spécifiques applicables aux cimetières, aux maisons de pompes funèbres et aux morgues
+- Sous-section 1 : Des cimetières
+  - [Article 624](art-624.md)
+  - [Article 625](art-625.md)
+  - [Article 626](art-626.md)
+- Sous-section 2 : Des maisons de pompes funèbres et des morgues
+  - [Article 627](art-627.md)
+  - [Article 628](art-628.md)
+  - [Article 629](art-629.md)
+- Sous-section 3 : Des aspects structuraux
+  - [Article 630](art-630.md)
+  - [Article 631](art-631.md)
+  - [Article 632](art-632.md)
+  - [Article 633](art-633.md)
+  - [Article 634](art-634.md)
+- Sous-section 4 : De l'accès aux salles des morgues et des maisons de pompes funèbres
+  - [Article 635](art-635.md)
+  - [Article 636](art-636.md)
+  - [Article 637](art-637.md)
+- Sous-section 5 : Du transfert des corps
+  - [Article 638](art-638.md)
+  - [Article 639](art-639.md)
+  - [Article 640](art-640.md)
+  - [Article 641](art-641.md)
+- Sous-section 6 : Des exhumations
+  - [Article 642](art-642.md)
+  - [Article 643](art-643.md)
+- Sous-section 7 : De la protection du personnel des morgues
+  - [Article 611](art-611-2.md)
+- Section 16 : De la thanatopraxie
+  - [Article 645](art-645.md)
+  - [Article 646](art-646.md)
+  - [Article 647](art-647.md)
+- Section 17 : De la crémation
+  - [Article 648](art-648.md)
+  - [Article 649](art-649.md)
+  - [Article 650](art-650.md)
+  - [Article 651](art-651.md)
+  - [Article 652](art-652.md)
+  - [Article 653](art-653.md)
+  - [Article 654](art-654.md)
+  - [Article 655](art-655.md)
+- Section 18 : De l'assainissement
+  - [Article 656](art-656.md)
+  - [Article 657](art-657.md)
+- Section 19 : De la protection des dispositifs publics d'assainissement
+  - [Article 658](art-658.md)
+  - [Article 659](art-659.md)
+- Section 20 : De la surveillance et du contrôle des effluents
+  - [Article 660](art-660.md)
+  - [Article 661](art-661.md)
+- Section 21 : De la police d'hygiène
+  - [Article 662](art-662.md)
+  - [Article 663](art-663.md)
+- Chapitre V : De la gestion des déchets
+- Section 1 : De la gestion des déchets autres que les déchets biomédicaux en milieux rural et urbain
+  - [Article 664](art-664.md)
+  - [Article 665](art-665.md)
+  - [Article 666](art-666.md)
+  - [Article 667](art-667.md)
+  - [Article 668](art-668.md)
+- Section 2 : De la gestion des déchets hospitaliers
+- Sous-section 1 : De la classification
+  - [Article 669](art-669.md)
+  - [Article 670](art-670.md)
+  - [Article 671](art-671.md)
+  - [Article 672](art-672.md)
+- Sous-section 2 : De la gestion des déchets de catégorie A
+  - [Article 673](art-673.md)
+- Sous-section 3 : De la gestion des déchets de catégorie B
+  - [Article 674](art-674.md)
+  - [Article 675](art-675.md)
+  - [Article 676](art-676.md)
+  - [Article 677](art-677.md)
+  - [Article 678](art-678.md)
+  - [Article 679](art-679.md)
+  - [Article 680](art-680.md)
+- Sous-section 4 : De la gestion des déchets de catégorie C
+  - [Article 681](art-681.md)
+  - [Article 682](art-682.md)
+- Sous-section 5 : De l'élimination des déchets biomédicaux
+  - [Article 683](art-683.md)
+  - [Article 684](art-684.md)
+  - [Article 685](art-685.md)
+  - [Article 686](art-686.md)
+  - [Article 687](art-687.md)
+- Section 3 : De la gestion des déchets industriels
+  - [Article 688](art-688.md)
+  - [Article 689](art-689.md)
+  - [Article 690](art-690.md)
+  - [Article 691](art-691.md)
+- Chapitre VI : Des dispositions pénales
+  - [Article 692](art-692.md)
+- TITRE III : DE LA PROTECTION DE LA SANTE DES PERSONNES
+  - [Article 693](art-693.md)
+  - [Article 694](art-694.md)
+  - [Article 695](art-695.md)
+- Chapitre Ier : De la santé maternelle et infantile
+- Section 1 : Des généralités
+  - [Article 696](art-696.md)
+  - [Article 697](art-697.md)
+- Section 2 : De la protection de la mère
+  - [Article 698](art-698.md)
+  - [Article 699](art-699.md)
+  - [Article 700](art-700.md)
+  - [Article 701](art-701.md)
+  - [Article 702](art-702.md)
+- Section 3 : De la protection du nouveau-né et de l'enfant
+  - [Article 703](art-703.md)
+  - [Article 704](art-704.md)
+  - [Article 705](art-705.md)
+  - [Article 706](art-706.md)
+  - [Article 707](art-707.md)
+  - [Article 708](art-708.md)
+  - [Article 709](art-709.md)
+  - [Article 710](art-710.md)
+  - [Article 711](art-711.md)
+  - [Article 712](art-712.md)
+- Section 4 : De la protection des adolescents et des jeunes
+  - [Article 713](art-713.md)
+  - [Article 714](art-714.md)
+  - [Article 715](art-715.md)
+  - [Article 716](art-716.md)
+- Chapitre II : De la santé de la famille
+  - [Article 717](art-717.md)
+  - [Article 718](art-718.md)
+  - [Article 719](art-719.md)
+  - [Article 720](art-720.md)
+- Chapitre III : De la protection de la santé sur les lieux de travail
+  - [Article 721](art-721.md)
+- Section 1 : Des visites médicales systématiques, de l'équipement et des médicaments essentiels
+  - [Article 722](art-722.md)
+  - [Article 723](art-723.md)
+- Section 2 : De la salubrité et de l'hygiène du lieu de travail
+  - [Article 724](art-724.md)
+- Section 3 : Des expositions en milieu professionnel
+  - [Article 725](art-725.md)
+  - [Article 726](art-726.md)
+- Chapitre IV : De la santé mentale
+- Section 1 : De la lutte contre les maladies mentales
+  - [Article 727](art-727.md)
+  - [Article 728](art-728.md)
+  - [Article 729](art-729.md)
+- Section 2 : De la protection et de la prise en charge des malades mentaux
+- Sous-section 1 : De la protection des droits
+  - [Article 730](art-730.md)
+- Sous-section 2 : De la protection de l'ordre public et des malades mentaux
+  - [Article 731](art-731.md)
+  - [Article 732](art-732.md)
+  - [Article 733](art-733.md)
+- Sous-section 3 : De la protection des enfants et des biens des malades mentaux
+  - [Article 734](art-734.md)
+  - [Article 735](art-735.md)
+  - [Article 736](art-736.md)
+- Sous-section 4 : De la prise en charge médicale
+  - [Article 737](art-737.md)
+- Sous-section 5 : Du consentement du malade
+  - [Article 738](art-738.md)
+  - [Article 739](art-739.md)
+  - [Article 740](art-740.md)
+- Sous-section 6 : De la répression en santé mentale
+  - [Article 741](art-741.md)
+  - [Article 742](art-742.md)
+  - [Article 743](art-743.md)
+- Chapitre V : Des soins aux personnes âgées et aux personnes handicapées
+- Section 1 : Des soins aux personnes âgées
+  - [Article 744](art-744.md)
+  - [Article 745](art-745.md)
+  - [Article 746](art-746.md)
+  - [Article 747](art-747.md)
+- Section 2 : Des soins aux personnes handicapées
+  - [Article 748](art-748.md)
+  - [Article 749](art-749.md)
+  - [Article 750](art-750.md)
+  - [Article 751](art-751.md)
+- Section 3 : Des dispositions pénales
+  - [Article 752](art-752.md)
+  - [Article 753](art-753.md)
+- TITRE IV : DES ACTIVITES CONJOINTES EN SANTE
+  - [Article 754](art-754.md)
+  - [Article 755](art-755.md)
+  - [Article 756](art-756.md)
+  - [Article 757](art-757.md)
+- LIVRE IV : DES MEDICAMENTS ET AUTRES PRODUITS DE SANTE ET DE LA PHARMACOPEE TRADITION
+- TITRE I : DES MEDICAMENTS ET AUTRES PRODUITS DE SANTE
+- Chapitre Ier : Des dispositions générales
+  - [Article 758](art-758.md)
+- Section 1 : De l'homologation des médicaments et autres produits de santé
+  - [Article 759](art-759.md)
+  - [Article 760](art-760.md)
+  - [Article 761](art-761.md)
+  - [Article 762](art-762.md)
+  - [Article 763](art-763.md)
+  - [Article 764](art-764.md)
+  - [Article 765](art-765.md)
+  - [Article 766](art-766.md)
+  - [Article 767](art-767.md)
+  - [Article 768](art-768.md)
+  - [Article 769](art-769.md)
+  - [Article 770](art-770.md)
+  - [Article 771](art-771.md)
+  - [Article 772](art-772.md)
+  - [Article 773](art-773.md)
+- Section 2 : De l’autorisation d'importation des médicaments et autres produits de santé
+  - [Article 774](art-774.md)
+  - [Article 775](art-775.md)
+- Section 3 : De l’autorisation d'ouverture et inspection des structures pharmaceutiques
+  - [Article 776](art-776.md)
+  - [Article 777](art-777.md)
+  - [Article 778](art-778.md)
+  - [Article 779](art-779.md)
+  - [Article 780](art-780.md)
+  - [Article 781](art-781.md)
+  - [Article 782](art-782.md)
+  - [Article 783](art-783.md)
+  - [Article 784](art-784.md)
+  - [Article 785](art-785.md)
+  - [Article 786](art-786.md)
+  - [Article 787](art-787.md)
+  - [Article 788](art-788.md)
+  - [Article 789](art-789.md)
+- Chapitre II : Des dispositions spécifiques des activités relatives aux médicaments et autres produits de santé
+- Section 1 : Du monopole du pharmacien
+  - [Article 790](art-790.md)
+- Section 2 : De la classification, de la fabrication et de la délivrance des médicaments de la médecine traditionnelle
+- Sous-section 1 : De la classification
+  - [Article 791](art-791.md)
+- Sous-section 2 : De la fabrication et de la délivrance
+  - [Article 792](art-792.md)
+  - [Article 793](art-793.md)
+  - [Article 794](art-794.md)
+  - [Article 795](art-795.md)
+  - [Article 796](art-796.md)
+  - [Article 797](art-797.md)
+  - [Article 798](art-798.md)
+  - [Article 799](art-799.md)
+- Section 3 : De la surveillance, du contrôle du marché pharmaceutique et de la criminalité pharmaceutique
+  - [Article 800](art-800.md)
+  - [Article 801](art-801.md)
+- Section 4 : Des vigilances
+  - [Article 802](art-802.md)
+  - [Article 803](art-803.md)
+- Section 5 : De l'autorisation des essais cliniques d'un médicament
+  - [Article 804](art-804.md)
+  - [Article 805](art-805.md)
+  - [Article 806](art-806.md)
+  - [Article 807](art-807.md)
+- Section 6 : Du contrôle de la publicité sur les médicaments et autres produits de santé
+  - [Article 808](art-808.md)
+  - [Article 809](art-809.md)
+  - [Article 810](art-810.md)
+  - [Article 811](art-811.md)
+  - [Article 812](art-812.md)
+  - [Article 813](art-813.md)
+  - [Article 814](art-814.md)
+  - [Article 815](art-815.md)
+  - [Article 816](art-816.md)
+- Section 7 : De la protection de la propriété intellectuelle
+  - [Article 817](art-817.md)
+- TITRE II : DES SUBSTANCES ET OBJETS DONT LE COMMERCE EST SOUMIS A RESTRICTION
+  - [Article 818](art-818.md)
+- Chapitre Ier : Des dispositions générales
+  - [Article 819](art-819.md)
+  - [Article 820](art-820.md)
+- Chapitre II : Des substances vénéneuses et des produits sanguins labiles
+- Section 1 : Des substances vénéneuses
+  - [Article 821](art-821.md)
+  - [Article 822](art-822.md)
+  - [Article 823](art-823.md)
+  - [Article 824](art-824.md)
+  - [Article 825](art-825.md)
+  - [Article 826](art-826.md)
+- Section 2 : Des produits sanguins labiles
+  - [Article 827](art-827.md)
+  - [Article 828](art-828.md)
+  - [Article 829](art-829.md)
+  - [Article 830](art-830.md)
+  - [Article 831](art-831.md)
+  - [Article 832](art-832.md)
+- Chapitre III : Des essences pouvant servir à la fabrication des boissons alcoolisées
+- Section unique : Des principes
+  - [Article 833](art-833.md)
+  - [Article 834](art-834.md)
+- Chapitre IV : Des radiations ionisantes et radio éléments artificiels
+- Section unique : Des principes
+  - [Article 835](art-835.md)
+  - [Article 836](art-836.md)
+  - [Article 837](art-837.md)
+  - [Article 838](art-838.md)
+  - [Article 839](art-839.md)
+- Chapitre V : Des appareils biomédicaux vendus au public et des biberons à tube et tétines
+- Section 1 : Des appareils biomédicaux vendus au public
+  - [Article 840](art-840.md)
+  - [Article 841](art-841.md)
+- Section 2 : Des biberons à tube et tétines
+  - [Article 842](art-842.md)
+  - [Article 843](art-843.md)
+- Chapitre VI : Des pesticides
+- Section unique : Des principes
+  - [Article 844](art-844.md)
+  - [Article 845](art-845.md)
+  - [Article 846](art-846.md)
+  - [Article 847](art-847.md)
+  - [Article 848](art-848.md)
+  - [Article 849](art-849.md)
+- Chapitre VII : Des dispositions pénales
+  - [Article 850](art-850.md)
+  - [Article 851](art-851.md)
+- TITRE III : DE LA PHARMACOPEE TRADITIONNELLE
+- Chapitre Ier : Des dispositions générales
+  - [Article 852](art-852.md)
+  - [Article 853](art-853.md)
+  - [Article 854](art-854.md)
+  - [Article 855](art-855.md)
+- Chapitre II : De l'autorisation de mise sur le marché des médicaments ou produits de la pharmacopée traditionnelle
+  - [Article 856](art-856.md)
+  - [Article 857](art-857.md)
+  - [Article 858](art-858.md)
+  - [Article 859](art-859.md)
+  - [Article 860](art-860.md)
+- TITRE IV : DES DISPOSITIONS DIVERSES ET FINALES
+  - [Article 861](art-861.md)
+  - [Article 862](art-862.md)
+  - [Article 863](art-863.md)
+  - [Article 864](art-864.md)
+  - [Article 865](art-865.md)
+  - [Article 866](art-866.md)
+  - [Article 867](art-867.md)
