@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/22419-journal-officiel-n111-ter/
 
 - MINISTERE DE LA JUSTICE, GARDE DES SCEAUX, CHARGE DES DROITS HUMAINS — [Décret N° 00150/PR/MJGSDH du 10/04/2026 portant nomination d'un Notaire et attribution de charge](../../../decrets/2026/04/00150-pr-mjgsdh-portant-nomination-d-un-notaire-et-attribution-de/index.md)
+- MINISTERE DE LA JUSTICE, GARDE DES SCEAUX, CHARGE DES DROITS HUMAINS — [Décret N° 00151/PR/MJGSDH du 10/04/2026 portant nomination d'un Notaire et attribution de charge](../../../decrets/2026/04/00151-pr-mjgsdh-portant-nomination-d-un-notaire-et-attribution-de/index.md)
