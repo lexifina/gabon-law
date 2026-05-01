@@ -1,0 +1,51 @@
+# Décret N° 00196/PR du 29/04/2026 portant création, attributions, organisation et fonctionnement de la Commission chargée de l'organisation des festivités de la Libération
+
+- Nature: Décret
+- Numéro: 00196/PR
+- Date du texte: 2026-04-29
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°113 du 2026-05-01
+- Source: https://www.journal-officiel.ga/22461-00196-pr-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : De la création et des Attributions
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- Chapitre II : De l’organisation et du fonctionnement
+  - [Article 4](art-004.md)
+- Section 1 : De la Coordination Générale
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Paragraphe 1er : Du Coordinateur Général
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- Paragraphe 2 : Les Coordinateurs Généraux adjoints chargés du suivi des investissements
+  - [Article 12](art-012.md)
+- Paragraphe 3 : Du Rapporteur Général
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- Paragraphe 4 : Du Trésorier Général
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Section 2 : Des Coordinations Départementales et Communales
+  - [Article 17](art-017.md)
+- Section 3 : Des Commissions techniques
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- Chapitre III : Du financement des investissements de la fête de la libération
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Chapitre IV : Des dispositions diverses et finales
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
