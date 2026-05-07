@@ -1,0 +1,82 @@
+# Ordonnance N° 0020/PR/2026 du 26/02/2026 portant instauration des mesures relatives à la lutte contre le tabac, la nicotine ou tout autre produit assimilé ou leurs dérivés en République Gabonaise
+
+- Nature: Ordonnance
+- Numéro: 0020/PR/2026
+- Date du texte: 2026-02-26
+- Autorité: PRESIDENCE DE LA REPUBLIQUE
+- Publication: Journal officiel n°113 BIS du 2026-05-07
+- Source: https://www.journal-officiel.ga/22464-0020-pr-2026-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- Chapitre Ier : Des dispositions générales
+- Section 1 : Des définitions
+  - [Article 2](art-002.md)
+- Section 2 : De l’objet
+  - [Article 3](art-003.md)
+- Chapitre II : Du cadre institutionnel
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- Chapitre III : Du conditionnement, de la traçabilité et des mesures d'avertissements sanitaires
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+- Chapitre IV : Des mesures relatives à la publicité, à la promotion, au parrainage, au sponsoring et à la vente du matériel publicitaire
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+- Chapitre V : De l'interdiction de l'usage du tabac dans les lieux publics
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- Chapitre VI : De la commercialisation et de la vente des produits du tabac, de la nicotine ou tout autre produit assimilé ou leurs dérivés
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+- Chapitre VII : Des mesures de prévention contre le commerce illicite
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+- Chapitre VIII : Des mesures de protection des politiques de contrôle du tabac face aux intérêts commerciaux et autres intérêts de l’industrie du tabac et des industries connexes
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Chapitre IX : Des mesures de protection de l’environnement
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Chapitre X : Des dispositions fiscales et douanières
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Chapitre XI : Des sanctions pénales
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+- Chapitre XII : Des dispositions transitoires, diverses et finales
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
