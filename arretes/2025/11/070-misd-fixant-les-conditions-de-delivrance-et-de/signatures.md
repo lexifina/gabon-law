@@ -1,0 +1,9 @@
+# Signatures
+
+Fait à Libreville, le 13 novembre 2025
+
+Le Ministre de l’Intérieur, de la Sécurité Et de la Décentralisation
+
+Hermann IMMONGAULT
+
+<section class="
