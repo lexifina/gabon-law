@@ -1,0 +1,5 @@
+# Journal officiel n°115 TER du 2026-05-20
+
+Source : https://www.journal-officiel.ga/22498-journal-officiel-n115-ter/
+
+- MINISTERE DE LA MER, DE LA PECHE ET DE L’ECONOMIE BLEUE — [Arrêté N° 00008/MMPEB/SG/DGPA du 05/05/2026 fixant les conditions d’importation et d’exportation des espèces aquacoles et des aliments pour poissons](../../../arretes/2026/05/00008-mmpeb-sg-dgpa-fixant-les-conditions-d-importation-et-d/index.md)
