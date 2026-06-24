@@ -1,0 +1,5 @@
+# Journal officiel n°120 du 2026-06-24
+
+Source : https://www.journal-officiel.ga/22543-journal-officiel-n120/
+
+- MINISTERE DE LA JUSTICE, GARDE DES SCEAUX, CHARGE DES DROITS HUMAINS — [Décret N° 0256/PR/MJGSDH/SG/DGAA/SGRH du 12/06/2026 portant radiation et mise à la retraite d'un magistrat](../../../decrets/2026/06/0256-pr-mjgsdh-sg-dgaa-sgrh-portant-radiation-et-mise-a-la-retraite-d-un/index.md)
