@@ -1,0 +1,5 @@
+# Journal officiel n°122 du 2026-07-08
+
+Source : https://www.journal-officiel.ga/22568-journal-officiel-n122/
+
+- MINISTERE DE L’ECONOMIE, DES FINANCES, DE LA DETTE ET DES PARTICIPATIONS, CHARGE DE LA LUTTE CONTRE LA VIE CHERE — [Arrêté N° 111/MEFDPLVC du 08/06/2026 portant retrait d'agrément de Monsieur Matthew AMOABENG en qualité de Directeur Général Adjoint d'AIRTEL MONEY](../../../arretes/2026/06/111-mefdplvc-portant-retrait-d-agrement-de-monsieur-matthew/index.md)
