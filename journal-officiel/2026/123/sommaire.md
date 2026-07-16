@@ -1,0 +1,7 @@
+# Journal officiel n°123 du 2026-07-16
+
+Source : https://www.journal-officiel.ga/22569-journal-officiel-n123/
+
+- MINISTERE DES EAUX ET FORETS, DE L’ENVIRONNEMENT, DU CLIMAT, CHARGE DU CONFLIT HOMME-FAUNE — [Décret N° 0323/PR/MEFECCHF du 17/07/2026 portant déclassement partiel de l’Arboretum RAPONDA WALKER](../../../decrets/2026/07/0323-pr-mefecchf-portant-declassement-partiel-de-l-arboretum/index.md)
+- PRESIDENCE DE LA REPUBLIQUE —  N° 1196/PR/VPG/CABVPG du 13/07/2026 relative à la mise en œuvre du décret n°0314/PR du 29 juin 2026 portant délégation au Vice-Président du Gouvernement (non repris)
+- MINISTERE DE LA JEUNESSE, DES SPORTS, DU RAYONNEMENT CULTUREL ET DES ARTS, CHARGE DE LA VIE ASSOCIATIVE — [Arrêté N° 00013/MJSRCAVA/CAB-M/BUGADA du 28/05/2026 fixant la tarification forfaitaire relative aux redevances du droit d'auteur et des droits voisins](../../../arretes/2026/05/00013-mjsrcava-cab-m-bugada-fixant-la-tarification-forfaitaire-relative-aux/index.md)
