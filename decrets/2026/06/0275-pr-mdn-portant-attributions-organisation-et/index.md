@@ -1,0 +1,288 @@
+# Décret N° 0275/PR/MDN du 22/06/2026 portant attributions, organisation et fonctionnement du Génie Militaire
+
+- Nature: Décret
+- Numéro: 0275/PR/MDN
+- Date du texte: 2026-06-22
+- Autorité: MINISTERE DE LA DEFENSE NATIONALE
+- Publication: Journal officiel n°123 TER du 2026-07-23
+- Source: https://www.journal-officiel.ga/22594-0275-pr-mdn/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+- TITRE IER : DES DISPOSITIONS GENERALES
+- Chapitre Ier : Des définitions
+  - [Article 2](art-002.md)
+- Chapitre II : Des attributions
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+- TITRE II : DE L'ORGANISATION ET DU FONCTIONNEMENT
+  - [Article 6](art-006.md)
+- Chapitre Ier : Du Commandement en Chef
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Section 1 : Du Cabinet
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Sous-section 1 : Du Secrétariat de Coordination
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Sous-section 2 : De la Direction des Relations Extérieures
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Sous-section 3 : De l’Antenne des Contre-Ingérences et de la Sécurité Militaire
+  - [Article 23](art-023.md)
+- Sous-section 4 : De la Direction du Service de Santé du Génie Militaire
+  - [Article 24](art-024.md)
+- Section II : Des Directions Générales
+  - [Article 25](art-025.md)
+- Sous-section 1 : De la Direction Générale de l'Organisation et des Personnels
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+- Paragraphe 1 : De la Direction de l’Organisation et des Personnels
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+- Paragraphe 2 : De la Direction des Affaires Juridiques
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Paragraphe 3 : De la Direction des Affaires Sociales
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- Paragraphe 4 : De la Direction de l’Emploi et des Aptitudes Professionnelles
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+- Sous-Section 2 : De la Direction Générale des Services Administratifs et Financiers
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+- Paragraphe 1 : De la Direction du Budget
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+- Paragraphe 2 : De la Direction des Finances
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+- Paragraphe 3 : De la Direction des Services Administratifs
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+- Paragraphe 4 : De la Direction des Organes de Vie et de Soutien
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+- Sous-Section 3 : De la Direction Générale de la Logistique, du Matériel et de la Maintenance
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+  - [Article 61](art-061.md)
+- Paragraphe 1 : De la Direction Qualité, Hygiène, Sécurité et Environnement
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+- Paragraphe 2 : De la Direction de la Logistique et du Matériel
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+- Paragraphe 3 : De la Direction des Transports et du Contentieux
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+- Paragraphe 4 : De la Direction de la Maintenance et de la Formation Auto-Engins
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+- Paragraphe 5 : De la Direction du Logement, du Casernement et de la Gestion Immobilière
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+- Paragraphe 6 : De la Direction des Essences
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+  - [Article 79](art-079.md)
+- Sous-Section 4 : De la Direction Générale des Etudes et des Infrastructures
+  - [Article 80](art-080.md)
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+- Paragraphe 1 : De la Direction des Etudes
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- Paragraphe 2 : De la Direction de l’Infrastructure
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+- Paragraphe 3 : De la Direction de l’Architecture
+  - [Article 90](art-090.md)
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+- Paragraphe 4 : De la Direction du Laboratoire
+  - [Article 93](art-093.md)
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+- Paragraphe 5 : De la Direction de la Topographie et de la Cartographie
+  - [Article 96](art-096.md)
+  - [Article 97](art-097.md)
+  - [Article 98](art-098.md)
+- Sous-Section 5 : De la Direction Générale des Opérations et des Travaux
+  - [Article 99](art-099.md)
+  - [Article 100](art-100.md)
+  - [Article 101](art-101.md)
+  - [Article 102](art-102.md)
+- Paragraphe 1 : De la Direction des Opérations
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+- Paragraphe 2 : De la Direction des Plans et Emploi
+  - [Article 106](art-106.md)
+  - [Article 107](art-107.md)
+  - [Article 108](art-108.md)
+- Paragraphe 3 : De la Direction des Sports et Loisirs
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+  - [Article 111](art-111.md)
+- Sous-Section 6 : De la Direction Générale des Écoles et des Systèmes d’Information
+  - [Article 112](art-112.md)
+  - [Article 113](art-113.md)
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+- Paragraphe 1 : De la Direction de la Formation et du Perfectionnement
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+- Paragraphe 2 : De la Direction des Etudes et de la Recherche Pédagogique
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+  - [Article 121](art-121.md)
+- Paragraphe 3 : De la Direction de la coopération et des partenariats académiques
+  - [Article 122](art-122.md)
+  - [Article 123](art-123.md)
+  - [Article 124](art-124.md)
+- Paragraphe 4 : De la Direction de la Programmation et Stages
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+- Paragraphe 5 : De la Direction des Transmissions et de l’Informatique
+  - [Article 128](art-128.md)
+  - [Article 129](art-129.md)
+  - [Article 130](art-130.md)
+- Paragraphe 6 : De la Direction des Equipements et de la Maintenance
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+- Section 3 : Des Inspections
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
+- Paragraphe 1 : De l’Inspection des Services Techniques
+  - [Article 136](art-136.md)
+  - [Article 137](art-137.md)
+  - [Article 138](art-138.md)
+- Paragraphe 2 : De l’Inspection des Services Administratifs et Financiers
+  - [Article 139](art-139.md)
+  - [Article 140](art-140.md)
+  - [Article 141](art-141.md)
+- Chapitre II : Des Unités formant Corps
+  - [Article 142](art-142.md)
+- Section 1 : Du Régiment des Travaux du Génie
+  - [Article 143](art-143.md)
+  - [Article 144](art-144.md)
+  - [Article 145](art-145.md)
+  - [Article 146](art-146.md)
+  - [Article 147](art-147.md)
+  - [Article 148](art-148.md)
+  - [Article 149](art-149.md)
+  - [Article 150](art-150.md)
+  - [Article 151](art-151.md)
+  - [Article 152](art-152.md)
+  - [Article 153](art-153.md)
+  - [Article 154](art-154.md)
+  - [Article 155](art-155.md)
+  - [Article 156](art-156.md)
+  - [Article 157](art-157.md)
+  - [Article 158](art-158.md)
+  - [Article 159](art-159.md)
+  - [Article 160](art-160.md)
+  - [Article 161](art-161.md)
+  - [Article 162](art-162.md)
+  - [Article 163](art-163.md)
+  - [Article 164](art-164.md)
+  - [Article 165](art-165.md)
+  - [Article 166](art-166.md)
+  - [Article 167](art-167.md)
+  - [Article 168](art-168.md)
+  - [Article 169](art-169.md)
+  - [Article 170](art-170.md)
+  - [Article 171](art-171.md)
+  - [Article 172](art-172.md)
+  - [Article 173](art-173.md)
+- Section 2 : Des Bataillons de Combat du Génie
+  - [Article 174](art-174.md)
+  - [Article 175](art-175.md)
+  - [Article 176](art-176.md)
+  - [Article 177](art-177.md)
+  - [Article 178](art-178.md)
+  - [Article 179](art-179.md)
+  - [Article 180](art-180.md)
+  - [Article 181](art-181.md)
+  - [Article 182](art-182.md)
+  - [Article 184](art-184.md)
+  - [Article 185](art-185.md)
+  - [Article 186](art-186.md)
+- Section 3 : Des Bataillons du Génie Agricole et des Opérations Minières
+  - [Article 187](art-187.md)
+  - [Article 188](art-188.md)
+  - [Article 189](art-189.md)
+  - [Article 190](art-190.md)
+  - [Article 191](art-191.md)
+  - [Article 192](art-192.md)
+  - [Article 193](art-193.md)
+  - [Article 194](art-194.md)
+  - [Article 195](art-195.md)
+  - [Article 196](art-196.md)
+- Section Environnement et réhabilitation des Sites.
+  - [Article 197](art-197.md)
+- Chapitre III : Des Centres d’Instruction, de Formation et de Perfectionnement du Génie
+  - [Article 198](art-198.md)
+  - [Article 199](art-199.md)
+  - [Article 200](art-200.md)
+- Chapitre IV : Des Régions Militaires du Génie
+  - [Article 201](art-201.md)
+  - [Article 202](art-202.md)
+  - [Article 203](art-203.md)
+  - [Article 204](art-204.md)
+  - [Article 205](art-205.md)
+- TITRE III : DES DISPOSITIONS FINANCIERES
+  - [Article 206](art-206.md)
+  - [Article 207](art-207.md)
+- TITRE IV : DES DISPOSITIONS DIVERSES ET FINALES
+  - [Article 208](art-208.md)
+  - [Article 209](art-209.md)
+  - [Article 210](art-210.md)
+  - [Article 211](art-211.md)
+  - [Article 212](art-212.md)
+  - [Article 213](art-213.md)
+  - [Article 214](art-214.md)
+  - [Article 215](art-215.md)
+  - [Article 216](art-216.md)
+  - [Article 217](art-217.md)
+  - [Article 218](art-218.md)
+  - [Article 219](art-219.md)
+  - [Article 220](art-220.md)
+  - [Article 221](art-221.md)
