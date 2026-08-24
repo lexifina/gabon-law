@@ -1,0 +1,27 @@
+# Préambule et visas
+
+Le Ministre du Commerce, des PME-PMI et de l’Entrepreneuriat des Jeunes ;
+
+Vu la Constitution de la République Gabonaise ;
+
+Vu l’Acte Uniforme OHADA du 30 janvier 2014 relatif au droit des sociétés commerciales et du groupement d’intérêt économique ;
+
+Vu l’Avis nº002/2016, 18 octobre 2016 de la Cour Commune de Justice Africaine (CCJA) ;
+
+Vu le décret n°331/PR/MPMEAC du 28 février 2013 portant attributions et organisation du Ministère des Petites et Moyennes Entreprises, de l’Artisanat et du Commerce ;
+
+Vu le décret n°0145/PR du 8 mai 2014 fixant les attributions du Ministre du Commerce, des Petites et Moyennes Entreprises, de l’Artisanat et du Développement des Services ;
+
+Vu le décret n°258/PR/MCPMEADS du 28 avril 2015 portant réorganisation de la Direction Générale du Commerce ;
+
+Vu le décret n°00006/PT du 07 septembre 2023 portant nomination du Premier Ministre, Chef du Gouvernement de la Transition ;
+
+Vu le décret n°00009/PT/PM du 8 septembre 2023 portant composition du Gouvernement de la Transition, ensemble les textes modificatifs subséquents ;
+
+Vu l’arrêté n°0092/MPMEAC du 19 novembre 2012 fixant les conditions d’attribution de la dispense prévue à l’article 120 de l’acte uniforme OHADA relatif au droit des sociétés commerciales et du groupement d’intérêt économique ;
+
+Vu l’arrêté n°025/MCPMEI/MER du 30 octobre 2020 fixant les conditions d’attribution de la dispense prévue à l’article 120 de l’Acte Uniforme OHADA relatif au droit des sociétés commerciales et du groupement d’intérêt économique ;
+
+Vu la requête introduite par la succursale SABENA TECHNICS HELICOPTERS tendant à l’obtention de la dispense pour succursale de société étrangère ;
+
+ARRETE :
