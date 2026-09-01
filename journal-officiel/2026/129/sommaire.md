@@ -1,0 +1,5 @@
+# Journal officiel n°129 du 2026-09-01
+
+Source : https://www.journal-officiel.ga/22621-journal-officiel-n129/
+
+- MINISTERE DE L’ECONOMIE, DES FINANCES, DE LA DETTE ET DES PARTICIPATIONS, CHARGE DE LA LUTTE CONTRE LA VIE CHERE — [Arrêté N° 105/MEFDPLVC/SG/AJE du 08/06/2026 portant mise sous séquestre des biens meubles et immeubles appartenant à Monsieur APANGA Rodrigue Kevin](../../../arretes/2026/06/105-mefdplvc-sg-aje-portant-mise-sous-sequestre-des-biens-meubles-et/index.md)
