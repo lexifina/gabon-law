@@ -1,0 +1,85 @@
+# Loi N° 0018/2026 du 11/09/2026 portant ratification de l’ordonnance n°020/PR/2026 du 26 février 2026 portant instauration des mesures relatives à la lutte contre le tabac, la nicotine ou tout autre produit assimilé ou dérivé en République Gabonaise
+
+- Nature: Loi
+- Numéro: 0018/2026
+- Date du texte: 2026-09-11
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°132 du 2026-09-24
+- Source: https://www.journal-officiel.ga/22653-0018-2026-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 1er](art-001-2.md)
+- Chapitre Ier : Des dispositions générales
+- Section 1 : Des définitions
+  - [Article 2](art-002-2.md)
+- Section 2 : Des principes
+  - [Article 3](art-003-2.md)
+- Chapitre II : Du champ d'application
+  - [Article 4](art-004.md)
+- Chapitre III : Du cadre institutionnel
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+- Chapitre IV : Des mesures de lutte
+- Section 1 : Du conditionnement, de l'étiquetage et des mesures d'avertissements sanitaires
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Section 2 : Des mesures relatives à la publicité, à la promotion, au parrainage, au sponsoring et à la vente du matériel publicitaire
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+- Section 3 : De l'interdiction de l'usage du tabac dans les lieux publics
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+- Section 4 : De la commercialisation des produits du tabac, de la nicotine ou du vapotage, à fumer
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+- Section 5 : Des mesures de prévention contre le commerce illicite
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+- Section 6 : Des mesures de protection des politiques de contrôle du tabac face aux intérêts commerciaux et autres intérêts de l'industrie du tabac et des industries connexes
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+- Section 7 : Des mesures de protection de l'environnement
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+- Section 8 : Des dispositions fiscales et douanières
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+- Chapitre V : Des sanctions
+  - [Article 43](art-043.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+- Chapitre VI : Des dispositions transitoires, diverses et finales
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 4](art-004-2.md)
+  - [Article 5](art-005-2.md)
