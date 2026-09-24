@@ -1,0 +1,59 @@
+# Loi N° 009/2026 du 11/09/2026 portant ratification de l'ordonnance n°0010/PR/2025 du 30 décembre 2025 portant réglementation des jeux de divertissement, d'argent et de hasard en République Gabonaise
+
+- Nature: Loi
+- Numéro: 009/2026
+- Date du texte: 2026-09-11
+- Autorité: PARLEMENT
+- Publication: Journal officiel n°132 BIS du 2026-09-24
+- Source: https://www.journal-officiel.ga/22655-009-2026-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- CHAPITRE IER : DES DISPOSITIONS GENERALES
+- Section 1 : de l'objet et du champ d'application
+  - [Article 2](art-002-2.md)
+  - [Article 3](art-003-2.md)
+  - [Article 4](art-004.md)
+- Section 2 : Des définitions
+  - [Article 5](art-005.md)
+- CHAPITRE II : DU CADRE INSTITUTIONNEL
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+- CHAPITRE III : DES CONDITIONS D'EXPLOITATION DES JEUX
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+- Section 1 : de la classification des jeux
+  - [Article 10](art-010.md)
+- Section 2 : de l'assurance, du cautionnement et des frais
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+- CHAPITRE IV : DES INTERDICTIONS ET RESTRICTIONS
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+- CHAPITRE V : DES DISPOSITIONS PENALES
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+- CHAPITRE VI : DES DISPOSITIONS DIVERSES, TRANSITOIRES ET FINALES
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 4](art-004-2.md)
+  - [Article 5](art-005-2.md)
