@@ -1,0 +1,5 @@
+# Journal officiel n°133 BIS du 2026-10-06
+
+Source : https://www.journal-officiel.ga/22668-journal-officiel-n133-bis/
+
+- PRESIDENCE DE LA REPUBLIQUE — [Décret N° 0424/PR/CSM/SP du 02/10/2026 portant nominations, affectations et mutations des magistrats](../../../decrets/2026/10/0424-pr-csm-sp-portant-nominations-affectations-et-mutations-des/index.md)
