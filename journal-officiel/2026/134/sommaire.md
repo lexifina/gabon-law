@@ -1,0 +1,5 @@
+# Journal officiel n°134 du 2026-10-08
+
+Source : https://www.journal-officiel.ga/22674-journal-officiel-n134/
+
+- PRESIDENCE DE LA REPUBLIQUE — [Arrêté N° 0037/PR du 14/09/2026 relatif à la lutte contre l'exploitation transfrontalière illégale de faune et de flore sauvages dans la partie gabonaise de la Zone des Trois Frontières](../../../arretes/2026/09/0037-pr-relatif-a-la-lutte-contre-l-exploitation/index.md)
