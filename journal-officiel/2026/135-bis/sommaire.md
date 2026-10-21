@@ -1,0 +1,5 @@
+# Journal officiel n°135 BIS du 2026-10-21
+
+Source : https://www.journal-officiel.ga/22718-journal-officiel-n135-bis/
+
+- MINISTERE DE L'ECONOMIE, DES FINANCES, DE LA DETTE ET DES PARTICIPATIONS, CHARGE DE LA LUTTE CONTRE LA VIE CHERE — [Arrêté N° 188/MEFDPLVC du 15/09/2026 portant ouverture d'une agence de LA PEYRIE EMF au quartier Mont-Bouet](../../../arretes/2026/09/188-mefdplvc-portant-ouverture-d-une-agence-de-la-peyrie-emf/index.md)
