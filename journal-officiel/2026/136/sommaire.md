@@ -3,3 +3,4 @@
 Source : https://www.journal-officiel.ga/22732-journal-officiel-n136/
 
 - PARLEMENT — [Loi N° 007/2026 du 22/10/2026 portant ratification de l'ordonnance n°0018/PR/2026 du 26 février 2026 portant création, attributions, organisation et fonctionnement du Laboratoire National de la Santé Publique](../../../lois/2026/007-2026-portant-ratification-de-l-ordonnance-n-0018-pr/index.md)
+- PARLEMENT — [Loi N° 008/2026 du 22/10/2026 portant ratification de l'ordonnance n°0019/PR/2026 du 26 février 2026 portant création, attributions, organisation et fonctionnement du Centre Hospitalier Universitaire d'Owendo](../../../lois/2026/008-2026-portant-ratification-de-l-ordonnance-n-0019-pr/index.md)
