@@ -19,3 +19,14 @@ wording of the law was not changed. Neither the Journal Officiel nor the Governm
 Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are
 dedicated to the public domain under CC0 1.0 Universal:
 https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Secondary copies (commits with a `Source-status: secondary copy` trailer): acts of Gabon that the journal-officiel.ga
+issues did not supply were taken from
+
+  FAOLEX, the legislative database of the Food and Agriculture Organization of the United Nations
+  (https://faolex.fao.org). FAO's terms allow reproduction and dissemination for non-commercial purposes with
+  acknowledgement of FAO as the source (https://www.fao.org/contact-us/terms/en/); the texts themselves are official
+  acts of Gabon, as above. Source: FAOLEX (FAO).
+
+  WIPO Lex, the database of the World Intellectual Property Organization (https://www.wipo.int/wipolex), terms of use
+  at https://www.wipo.int/tools/en/disclaim.html. Source: WIPO Lex.
